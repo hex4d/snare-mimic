@@ -244,9 +244,9 @@ function stopSong(node, fade = 0) {
     }
   } catch (e) { /* 止め済み */ }
 }
-// 曲の中で、ある小節（アウフタクトの後の1小節目＝0）の頭が何秒か
+// 曲の中で、ある小節（曲の頭＝0小節目）の頭が何秒か
 function songBarSec(ph, bar) {
-  return ph.firstBeat + (ph.pickupBeats + bar * 4) * ph.beatSec;
+  return ph.bar0Sec + bar * 4 * ph.beatSec;
 }
 
 function scheduleSong(r) {
