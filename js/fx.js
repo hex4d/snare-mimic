@@ -5,7 +5,8 @@
 //                      info: { stage, final, bpm, bars }
 //   beat(info)         拍の頭（お手本・プレイ中）。{ index, barHead, mode: 'listen'|'play' }
 //   modelHit(info)     お手本の音が鳴った。{ vel, accent, ghost, grace }
-//   tap(info)          プレイヤーが叩いた。{ vel, accent, ghost, grace, live, pad }（live=false は叩けない時間）
+//   tap(info)          プレイヤーが叩いた。{ vel, accent, ghost, grace, live, pad, verdict, deltaMs }（live=false は叩けない時間）
+//                      verdict はその場の目安：'exact' | 'off' | 'extra' | 'grace'（確定の判定は結果で出る）。deltaMs は近い本体とのずれ（+ は遅い）
 //   result(info)       結果が出た。{ score, passed, final, allClear, counts }
 const reduced = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 let hitTimer = 0;

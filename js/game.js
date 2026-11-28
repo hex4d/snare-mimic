@@ -391,7 +391,15 @@ padEl.addEventListener('pointerdown', (e) => {
   audio.hit(now, vel, audio.bus, acc);
   if (ms >= r.minMs && ms <= r.ph.durMs + 220) r.taps.push({ ms, vel, accent: acc });
   const u = h ? r.ph.units[h.unit] : null;
-  fx.tap({ vel, accent: acc, ghost: !!(u && !h.grace && u.ghost), grace: !!(h && h.grace), live: true, pad: padEl });
+  // その場の目安の判定（確定は結果で行う）：いちばん近い本体とのずれ
+  let near = null;
+  for (const v of r.ph.units) if (!near || Math.abs(v.ms - ms) < Math.abs(near.ms - ms)) near = v;
+  const deltaMs = near ? ms - near.ms : null;
+  let verdict = 'extra';
+  if (h && h.grace) verdict = 'grace';
+  else if (near && Math.abs(deltaMs) <= near.exact) verdict = 'exact';
+  else if (near && Math.abs(deltaMs) <= Math.max(near.good, 55)) verdict = 'off';
+  fx.tap({ vel, accent: acc, ghost: !!(u && !h.grace && u.ghost), grace: !!(h && h.grace), live: true, pad: padEl, verdict, deltaMs });
 });
 padEl.addEventListener('contextmenu', (e) => e.preventDefault());
 
