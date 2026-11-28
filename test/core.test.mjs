@@ -172,3 +172,31 @@ for (const s of SONGS) {
   assert.ok(s.credit.includes('魔王魂'));
 }
 console.log('review2 cases ok');
+
+// 実プレイ2周目：前打音が早め・本体が遅めのフラムを、前打音＋本体として組む
+{
+  const ph = compile(SONGS[0]);
+  const base = compile(byName('FLAM FILL'));
+  const fl = base.units.find(u => u.grace === 'flam');
+  const taps = [];
+  base.units.forEach(u => { if (u === fl) { taps.push({ ms: u.ms - 20.4 }, { ms: u.ms + 26 }); return; } u.graces.forEach(g => taps.push({ ms: g.ms })); taps.push({ ms: u.ms }); });
+  taps.sort((a, b) => a.ms - b.ms);
+  const r = judge(base, taps).results.find(x => x.u === fl);
+  assert.equal(r.graceHit, 1); assert.equal(r.graceAfter, false); assert.equal(Math.round(r.delta), 26);
+}
+// まばらな音は、120ms 近く外しても MISS＋EXTRA にしない
+{
+  const ph = compile(byName('FIRST HIT'));
+  const taps = ph.units.map((u, k) => ({ ms: u.ms + (k === 1 ? 105 : 0) }));
+  const r = judge(ph, taps);
+  assert.equal(r.counts.extra, 0); assert.equal(r.counts.off, 1);
+}
+// フライングで1拍目のアクセントを使っても、本番の1拍目にもう一度アクセントを返す
+{
+  const ph = compile(byName('FIRST HIT'));
+  const consumed = new Array(ph.hits.length).fill(false);
+  pickResponse(ph.hits, consumed, -73);
+  const h = pickResponse(ph.hits, consumed, 19);
+  assert.equal(h.accent, true); assert.equal(h.ms, 0);
+}
+console.log('round2 cases ok');

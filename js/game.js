@@ -442,7 +442,7 @@ window.addEventListener('resize', () => { sizePad(); if (res) drawResult(); });
 // ---- 結果
 function finish(r) {
   const jr = judge(r.ph, r.taps);
-  const passed = jr.score >= PASS_SCORE;
+  const passed = jr.score >= (r.ph.pass || PASS_SCORE);
   const ph = r.ph;
   if (passed) progress.cleared[ph.id] = true;
   progress.best[ph.id] = Math.max(progress.best[ph.id] || 0, jr.score);
@@ -460,7 +460,7 @@ function showResult() {
   const allClear = passed && ph.final;
   const pill = $('resPill');
   pill.className = 'pill ' + (allClear ? 'all' : passed ? 'ok' : 'ng');
-  pill.textContent = allClear ? 'ALL CLEAR' : passed ? 'CLEARED' : `NEED ${PASS_SCORE}+`;
+  pill.textContent = allClear ? 'ALL CLEAR' : passed ? 'CLEARED' : `NEED ${ph.pass || PASS_SCORE}+`;
   const c = jr.counts;
   $('totals').innerHTML = `<span class="j-exact">✓ EXACT ${c.exact}</span><span class="j-off">△ OFF ${c.off}</span><span class="j-miss">× MISS ${c.miss}</span><span class="j-extra">+ EXTRA ${c.extra}</span>`;
   const nextBtn = $('nextBtn');
@@ -472,8 +472,9 @@ function showResult() {
     nextBtn.textContent = 'NEXT';
     nextBtn.disabled = !passed || i >= N - 1;
   }
-  nextBtn.className = 'btn ' + (passed ? 'primary' : 'ghost');
-  retryBtn.className = 'btn ' + (passed ? 'ghost' : 'primary');
+  const hasNext = !nextBtn.disabled;
+  nextBtn.className = 'btn ' + (passed && hasNext ? 'primary' : 'ghost');
+  retryBtn.className = 'btn ' + (passed && hasNext ? 'ghost' : 'primary');
   $('resMinimap').style.display = ph.nBars > 1 ? 'block' : 'none';
   $('prevBar').style.display = $('nextBar').style.display = ph.nBars > 1 ? '' : 'none';
   show('result');

@@ -1,0 +1,1916 @@
+{
+  "info": {
+    "snareKeys": [
+      "run",
+      "res",
+      "audio",
+      "compiled"
+    ],
+    "compiled": [
+      {
+        "idx": 0,
+        "id": "b1",
+        "name": "FIRST HIT",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 80,
+        "nBars": 1,
+        "durMs": 3000,
+        "unitsCount": 6,
+        "hitsCount": 6,
+        "graces": [],
+        "has32nd": false,
+        "hasTriplet": false,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 1,
+        "id": "b2",
+        "name": "ROCK FILL",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 84,
+        "nBars": 1,
+        "durMs": 2857.1428571428573,
+        "unitsCount": 9,
+        "hitsCount": 9,
+        "graces": [],
+        "has32nd": false,
+        "hasTriplet": false,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 2,
+        "id": "b3",
+        "name": "MARCH STEP",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 88,
+        "nBars": 1,
+        "durMs": 2727.272727272727,
+        "unitsCount": 9,
+        "hitsCount": 9,
+        "graces": [],
+        "has32nd": false,
+        "hasTriplet": false,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 3,
+        "id": "b5",
+        "name": "COUNT OFF",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 92,
+        "nBars": 2,
+        "durMs": 5217.391304347826,
+        "unitsCount": 20,
+        "hitsCount": 20,
+        "graces": [],
+        "has32nd": false,
+        "hasTriplet": false,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 4,
+        "id": 1,
+        "name": "BACKBEAT CALL",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 96,
+        "nBars": 1,
+        "durMs": 2500,
+        "unitsCount": 7,
+        "hitsCount": 7,
+        "graces": [],
+        "has32nd": false,
+        "hasTriplet": false,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 5,
+        "id": "b6",
+        "name": "SIXTEEN RUN",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 96,
+        "nBars": 2,
+        "durMs": 5000,
+        "unitsCount": 27,
+        "hitsCount": 27,
+        "graces": [],
+        "has32nd": false,
+        "hasTriplet": false,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 6,
+        "id": "i1",
+        "name": "OFFBEAT",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 100,
+        "nBars": 1,
+        "durMs": 2400,
+        "unitsCount": 5,
+        "hitsCount": 5,
+        "graces": [],
+        "has32nd": false,
+        "hasTriplet": false,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 7,
+        "id": 2,
+        "name": "GHOST FUNK",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 100,
+        "nBars": 2,
+        "durMs": 4800,
+        "unitsCount": 21,
+        "hitsCount": 21,
+        "graces": [],
+        "has32nd": false,
+        "hasTriplet": false,
+        "hasGhost": true,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 8,
+        "id": "i3",
+        "name": "DISPLACED THREES",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 104,
+        "nBars": 2,
+        "durMs": 4615.384615384615,
+        "unitsCount": 29,
+        "hitsCount": 29,
+        "graces": [],
+        "has32nd": false,
+        "hasTriplet": false,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 9,
+        "id": "i4",
+        "name": "SECOND LINE",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 104,
+        "nBars": 2,
+        "durMs": 4615.384615384615,
+        "unitsCount": 20,
+        "hitsCount": 20,
+        "graces": [],
+        "has32nd": false,
+        "hasTriplet": false,
+        "hasGhost": true,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 10,
+        "id": "i5",
+        "name": "STOP AND GO",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 108,
+        "nBars": 2,
+        "durMs": 4444.444444444444,
+        "unitsCount": 16,
+        "hitsCount": 16,
+        "graces": [],
+        "has32nd": false,
+        "hasTriplet": false,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 11,
+        "id": "i6",
+        "name": "PUSH BEAT",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 112,
+        "nBars": 2,
+        "durMs": 4285.714285714286,
+        "unitsCount": 21,
+        "hitsCount": 21,
+        "graces": [],
+        "has32nd": false,
+        "hasTriplet": false,
+        "hasGhost": true,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 12,
+        "id": 3,
+        "name": "TRIPLET ROLL",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 104,
+        "nBars": 1,
+        "durMs": 2307.6923076923076,
+        "unitsCount": 14,
+        "hitsCount": 14,
+        "graces": [],
+        "has32nd": false,
+        "hasTriplet": true,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 13,
+        "id": 4,
+        "name": "FLAM FILL",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 108,
+        "nBars": 1,
+        "durMs": 2222.222222222222,
+        "unitsCount": 15,
+        "hitsCount": 18,
+        "graces": [
+          {
+            "pos": "1.1·1",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "1.2·1",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "1.3·1",
+            "grace": "flam",
+            "count": 1
+          }
+        ],
+        "has32nd": true,
+        "hasTriplet": false,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 14,
+        "id": "a5",
+        "name": "LESSON 25",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 120,
+        "nBars": 2,
+        "durMs": 4000.0000000000005,
+        "unitsCount": 24,
+        "hitsCount": 33,
+        "graces": [
+          {
+            "pos": "1.1·1",
+            "grace": "drag",
+            "count": 2
+          },
+          {
+            "pos": "1.2·1",
+            "grace": "drag",
+            "count": 2
+          },
+          {
+            "pos": "2.1·2",
+            "grace": "drag",
+            "count": 2
+          },
+          {
+            "pos": "2.2·2",
+            "grace": "drag",
+            "count": 2
+          },
+          {
+            "pos": "2.4·2",
+            "grace": "flam",
+            "count": 1
+          }
+        ],
+        "has32nd": true,
+        "hasTriplet": false,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 15,
+        "id": "a3",
+        "name": "SWISS ARMY",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 112,
+        "nBars": 2,
+        "durMs": 4285.714285714286,
+        "unitsCount": 31,
+        "hitsCount": 40,
+        "graces": [
+          {
+            "pos": "1.1·1",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "1.1·4",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "1.2·1",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "1.2·4",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "1.4",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "2.2·1",
+            "grace": "drag",
+            "count": 2
+          },
+          {
+            "pos": "2.3·1",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "2.3·4",
+            "grace": "flam",
+            "count": 1
+          }
+        ],
+        "has32nd": false,
+        "hasTriplet": true,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 16,
+        "id": 5,
+        "name": "STREET CADENCE",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 116,
+        "nBars": 4,
+        "durMs": 8275.862068965518,
+        "unitsCount": 46,
+        "hitsCount": 63,
+        "graces": [
+          {
+            "pos": "1.1·1",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "1.3·1",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "1.4·1",
+            "grace": "drag",
+            "count": 2
+          },
+          {
+            "pos": "2.3·1",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "2.3·2",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "2.4",
+            "grace": "drag",
+            "count": 2
+          },
+          {
+            "pos": "3.3·1",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "3.3·4",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "3.4·3",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "4.1·1",
+            "grace": "ruff",
+            "count": 3
+          },
+          {
+            "pos": "4.3·1",
+            "grace": "drag",
+            "count": 2
+          },
+          {
+            "pos": "4.4",
+            "grace": "flam",
+            "count": 1
+          }
+        ],
+        "has32nd": false,
+        "hasTriplet": true,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 17,
+        "id": 6,
+        "name": "LINEAR BREAK",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 126,
+        "nBars": 2,
+        "durMs": 3809.5238095238096,
+        "unitsCount": 26,
+        "hitsCount": 30,
+        "graces": [
+          {
+            "pos": "2.2·1",
+            "grace": "ruff",
+            "count": 3
+          },
+          {
+            "pos": "2.4·1",
+            "grace": "flam",
+            "count": 1
+          }
+        ],
+        "has32nd": true,
+        "hasTriplet": true,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 18,
+        "id": "x1",
+        "name": "MACHINE GUN",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 132,
+        "nBars": 2,
+        "durMs": 3636.3636363636365,
+        "unitsCount": 34,
+        "hitsCount": 35,
+        "graces": [
+          {
+            "pos": "2.4·3",
+            "grace": "flam",
+            "count": 1
+          }
+        ],
+        "has32nd": true,
+        "hasTriplet": true,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 19,
+        "id": "x3",
+        "name": "GHOST RIOT",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 144,
+        "nBars": 2,
+        "durMs": 3333.3333333333335,
+        "unitsCount": 27,
+        "hitsCount": 27,
+        "graces": [],
+        "has32nd": true,
+        "hasTriplet": false,
+        "hasGhost": true,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 20,
+        "id": "x2",
+        "name": "DRUM CORPS",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 138,
+        "nBars": 4,
+        "durMs": 6956.521739130435,
+        "unitsCount": 55,
+        "hitsCount": 66,
+        "graces": [
+          {
+            "pos": "1.1·1",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "1.2·1",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "2.1·1",
+            "grace": "drag",
+            "count": 2
+          },
+          {
+            "pos": "3.1·1",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "3.1·4",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "3.2·3",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "4.1·1",
+            "grace": "ruff",
+            "count": 3
+          },
+          {
+            "pos": "4.4·1",
+            "grace": "flam",
+            "count": 1
+          }
+        ],
+        "has32nd": true,
+        "hasTriplet": true,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 21,
+        "id": "x4",
+        "name": "TRIPLET STORM",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 150,
+        "nBars": 2,
+        "durMs": 3200,
+        "unitsCount": 39,
+        "hitsCount": 43,
+        "graces": [
+          {
+            "pos": "1.4·1",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "2.4·1",
+            "grace": "ruff",
+            "count": 3
+          }
+        ],
+        "has32nd": true,
+        "hasTriplet": true,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 22,
+        "id": "x5",
+        "name": "BLAST CHAMBER",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 152,
+        "nBars": 4,
+        "durMs": 6315.78947368421,
+        "unitsCount": 57,
+        "hitsCount": 60,
+        "graces": [
+          {
+            "pos": "2.4·2",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "4.1·1",
+            "grace": "drag",
+            "count": 2
+          }
+        ],
+        "has32nd": true,
+        "hasTriplet": true,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 23,
+        "id": 7,
+        "name": "THE GAUNTLET",
+        "isSong": false,
+        "songKeys": null,
+        "bpm": 144,
+        "nBars": 8,
+        "durMs": 13333.333333333334,
+        "unitsCount": 112,
+        "hitsCount": 130,
+        "graces": [
+          {
+            "pos": "3.1·1",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "3.1·4",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "3.2·3",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "3.3·1",
+            "grace": "drag",
+            "count": 2
+          },
+          {
+            "pos": "4.4·1",
+            "grace": "ruff",
+            "count": 3
+          },
+          {
+            "pos": "6.4·1",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "6.4·2",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "6.4·3",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "8.1·1",
+            "grace": "ruff",
+            "count": 3
+          },
+          {
+            "pos": "8.2·1",
+            "grace": "ruff",
+            "count": 3
+          },
+          {
+            "pos": "8.4",
+            "grace": "flam",
+            "count": 1
+          }
+        ],
+        "has32nd": true,
+        "hasTriplet": true,
+        "hasGhost": false,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "name",
+          "bpm",
+          "final",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      },
+      {
+        "idx": 24,
+        "id": "song-shining-star",
+        "name": "SHINING STAR",
+        "isSong": true,
+        "songKeys": [],
+        "bpm": 158,
+        "nBars": 17,
+        "durMs": 25822.78481012658,
+        "unitsCount": 83,
+        "hitsCount": 90,
+        "graces": [
+          {
+            "pos": "1.1",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "8.4·1",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "8.4·2",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "13.1",
+            "grace": "flam",
+            "count": 1
+          },
+          {
+            "pos": "16.1·1",
+            "grace": "drag",
+            "count": 2
+          },
+          {
+            "pos": "17.1",
+            "grace": "flam",
+            "count": 1
+          }
+        ],
+        "has32nd": false,
+        "hasTriplet": true,
+        "hasGhost": true,
+        "hasAccent": true,
+        "allKeys": [
+          "id",
+          "level",
+          "song",
+          "name",
+          "bpm",
+          "title",
+          "artist",
+          "credit",
+          "detail",
+          "page",
+          "bundled",
+          "beatSec",
+          "firstBeat",
+          "pickupBeats",
+          "versions",
+          "leadInBars",
+          "tailSec",
+          "note",
+          "bars",
+          "units",
+          "hits",
+          "msPerTick",
+          "totalTicks",
+          "nBars",
+          "beatMs",
+          "durMs",
+          "tags"
+        ]
+      }
+    ],
+    "tabs": [],
+    "allButtons": [
+      {
+        "cls": "level-tab sel",
+        "id": "",
+        "text": "BEGINNER0 / 6",
+        "dataset": {
+          "level": "beginner"
+        }
+      },
+      {
+        "cls": "level-tab",
+        "id": "",
+        "text": "INTERMEDIATE0 / 6",
+        "dataset": {
+          "level": "intermediate"
+        }
+      },
+      {
+        "cls": "level-tab",
+        "id": "",
+        "text": "ADVANCED0 / 6",
+        "dataset": {
+          "level": "advanced"
+        }
+      },
+      {
+        "cls": "level-tab",
+        "id": "",
+        "text": "EXTREME0 / 6",
+        "dataset": {
+          "level": "extreme"
+        }
+      },
+      {
+        "cls": "level-tab",
+        "id": "",
+        "text": "SONG0 / 1",
+        "dataset": {
+          "level": "song"
+        }
+      },
+      {
+        "cls": "pill-btn sel",
+        "id": "",
+        "text": "011 B",
+        "dataset": {}
+      },
+      {
+        "cls": "pill-btn",
+        "id": "",
+        "text": "021 B",
+        "dataset": {}
+      },
+      {
+        "cls": "pill-btn",
+        "id": "",
+        "text": "031 B",
+        "dataset": {}
+      },
+      {
+        "cls": "pill-btn",
+        "id": "",
+        "text": "042 B",
+        "dataset": {}
+      },
+      {
+        "cls": "pill-btn",
+        "id": "",
+        "text": "051 B",
+        "dataset": {}
+      },
+      {
+        "cls": "pill-btn",
+        "id": "",
+        "text": "062 B",
+        "dataset": {}
+      },
+      {
+        "cls": "btn primary",
+        "id": "startBtn",
+        "text": "START",
+        "dataset": {}
+      }
+    ],
+    "titleHtmlLen": 1507
+  },
+  "domOutline": {
+    "title": {
+      "tag": "SECTION",
+      "id": "title",
+      "cls": "screen active",
+      "children": [
+        {
+          "tag": "DIV",
+          "id": "levels",
+          "cls": "level-tabs",
+          "children": [
+            {
+              "tag": "BUTTON",
+              "cls": "level-tab sel",
+              "children": [
+                {
+                  "tag": "B",
+                  "text": "BEGINNER",
+                  "children": []
+                },
+                {
+                  "tag": "SMALL",
+                  "text": "0 / 6",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "BUTTON",
+              "cls": "level-tab",
+              "children": [
+                {
+                  "tag": "B",
+                  "text": "INTERMEDIATE",
+                  "children": []
+                },
+                {
+                  "tag": "SMALL",
+                  "text": "0 / 6",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "BUTTON",
+              "cls": "level-tab",
+              "children": [
+                {
+                  "tag": "B",
+                  "text": "ADVANCED",
+                  "children": []
+                },
+                {
+                  "tag": "SMALL",
+                  "text": "0 / 6",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "BUTTON",
+              "cls": "level-tab",
+              "children": [
+                {
+                  "tag": "B",
+                  "text": "EXTREME",
+                  "children": []
+                },
+                {
+                  "tag": "SMALL",
+                  "text": "0 / 6",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "BUTTON",
+              "cls": "level-tab",
+              "children": [
+                {
+                  "tag": "B",
+                  "text": "SONG",
+                  "children": []
+                },
+                {
+                  "tag": "SMALL",
+                  "text": "0 / 1",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "DIV",
+          "id": "pills",
+          "cls": "stage-pills",
+          "children": [
+            {
+              "tag": "BUTTON",
+              "cls": "pill-btn sel",
+              "children": [
+                {
+                  "tag": "B",
+                  "text": "01",
+                  "children": []
+                },
+                {
+                  "tag": "SMALL",
+                  "text": "1 B",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "BUTTON",
+              "cls": "pill-btn",
+              "children": [
+                {
+                  "tag": "B",
+                  "text": "02",
+                  "children": []
+                },
+                {
+                  "tag": "SMALL",
+                  "text": "1 B",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "BUTTON",
+              "cls": "pill-btn",
+              "children": [
+                {
+                  "tag": "B",
+                  "text": "03",
+                  "children": []
+                },
+                {
+                  "tag": "SMALL",
+                  "text": "1 B",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "BUTTON",
+              "cls": "pill-btn",
+              "children": [
+                {
+                  "tag": "B",
+                  "text": "04",
+                  "children": []
+                },
+                {
+                  "tag": "SMALL",
+                  "text": "2 B",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "BUTTON",
+              "cls": "pill-btn",
+              "children": [
+                {
+                  "tag": "B",
+                  "text": "05",
+                  "children": []
+                },
+                {
+                  "tag": "SMALL",
+                  "text": "1 B",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "BUTTON",
+              "cls": "pill-btn",
+              "children": [
+                {
+                  "tag": "B",
+                  "text": "06",
+                  "children": []
+                },
+                {
+                  "tag": "SMALL",
+                  "text": "2 B",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "DIV",
+          "id": "band",
+          "cls": "band",
+          "children": [
+            {
+              "tag": "DIV",
+              "id": "band1",
+              "cls": "band-1",
+              "text": "BEG 01 · FIRST HIT ｜ 1 B ｜ 80 BPM",
+              "children": []
+            },
+            {
+              "tag": "DIV",
+              "id": "band2",
+              "cls": "band-2",
+              "children": [
+                {
+                  "tag": "SPAN",
+                  "cls": "tag",
+                  "text": "ACCENT",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "DIV",
+          "id": "songPanel",
+          "cls": "song-panel",
+          "text": "",
+          "children": []
+        },
+        {
+          "tag": "H1",
+          "cls": "logo",
+          "children": [
+            {
+              "tag": "BR",
+              "text": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "DIV",
+          "cls": "snare-art",
+          "children": [
+            {
+              "tag": "IMG",
+              "text": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "P",
+          "cls": "tagline",
+          "children": [
+            {
+              "tag": "SPAN",
+              "text": "Listen. Tap it back.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "BUTTON",
+          "id": "startBtn",
+          "cls": "btn primary",
+          "text": "START",
+          "children": []
+        }
+      ]
+    },
+    "game": {
+      "tag": "SECTION",
+      "id": "game",
+      "cls": "screen",
+      "children": [
+        {
+          "tag": "HEADER",
+          "cls": "topbar",
+          "children": [
+            {
+              "tag": "BUTTON",
+              "id": "homeBtn",
+              "cls": "home",
+              "text": "SNARE MIMIC",
+              "children": []
+            },
+            {
+              "tag": "SPAN",
+              "id": "gameBadge",
+              "cls": "stage-badge",
+              "text": "STAGE 01 / 07",
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "DIV",
+          "id": "heading",
+          "cls": "heading",
+          "children": [
+            {
+              "tag": "DIV",
+              "id": "hSmall",
+              "cls": "h-small",
+              "text": "",
+              "children": []
+            },
+            {
+              "tag": "DIV",
+              "id": "hBig",
+              "cls": "h-big",
+              "text": "",
+              "children": []
+            },
+            {
+              "tag": "DIV",
+              "id": "beatLamps",
+              "cls": "beat-lamps",
+              "children": [
+                {
+                  "tag": "I",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "I",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "I",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "I",
+                  "text": "",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "CANVAS",
+          "id": "lane",
+          "cls": "lane",
+          "text": "",
+          "children": []
+        },
+        {
+          "tag": "DIV",
+          "cls": "meta",
+          "children": [
+            {
+              "tag": "SPAN",
+              "id": "metaBar",
+              "text": "BAR 1 / 1",
+              "children": []
+            },
+            {
+              "tag": "SPAN",
+              "children": [
+                {
+                  "tag": "I",
+                  "id": "beatDot",
+                  "cls": "dot",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "B",
+                  "id": "metaBpm",
+                  "text": "120",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "CANVAS",
+          "id": "minimap",
+          "cls": "minimap",
+          "text": "",
+          "children": []
+        },
+        {
+          "tag": "DIV",
+          "cls": "pad-area",
+          "children": [
+            {
+              "tag": "BUTTON",
+              "id": "pad",
+              "cls": "pad",
+              "children": [
+                {
+                  "tag": "I",
+                  "cls": "membrane",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "I",
+                  "cls": "impact beat",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "I",
+                  "cls": "impact idle",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "I",
+                  "cls": "impact normal",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "I",
+                  "cls": "impact accent",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "I",
+                  "cls": "impact ghost",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "I",
+                  "cls": "impact grace",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "SPAN",
+                  "cls": "impact verdict",
+                  "text": "",
+                  "children": []
+                },
+                {
+                  "tag": "SPAN",
+                  "id": "padLabel",
+                  "text": "WAIT",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "DIV",
+          "id": "banner",
+          "cls": "banner",
+          "children": [
+            {
+              "tag": "DIV",
+              "text": "FINAL STAGE",
+              "children": []
+            },
+            {
+              "tag": "SMALL",
+              "id": "bannerSub",
+              "text": "8 BARS · GOOD LUCK.",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    "result": {
+      "tag": "SECTION",
+      "id": "result",
+      "cls": "screen",
+      "children": [
+        {
+          "tag": "HEADER",
+          "cls": "topbar",
+          "children": [
+            {
+              "tag": "BUTTON",
+              "id": "homeBtn2",
+              "cls": "home",
+              "text": "SNARE MIMIC",
+              "children": []
+            },
+            {
+              "tag": "SPAN",
+              "id": "resBadge",
+              "cls": "stage-badge",
+              "text": "STAGE 01 / 07",
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "DIV",
+          "cls": "res-head",
+          "children": [
+            {
+              "tag": "DIV",
+              "cls": "res-title",
+              "children": [
+                {
+                  "tag": "SPAN",
+                  "text": "RESULT",
+                  "children": []
+                },
+                {
+                  "tag": "EM",
+                  "id": "resPill",
+                  "cls": "pill",
+                  "text": "CLEARED",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "tag": "DIV",
+              "cls": "res-score",
+              "children": [
+                {
+                  "tag": "B",
+                  "id": "resScore",
+                  "text": "0",
+                  "children": []
+                },
+                {
+                  "tag": "SPAN",
+                  "text": "/ 100",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "DIV",
+          "cls": "barnav",
+          "children": [
+            {
+              "tag": "BUTTON",
+              "id": "prevBar",
+              "text": "<",
+              "children": []
+            },
+            {
+              "tag": "SPAN",
+              "id": "barLabel",
+              "text": "BAR 1 / 1",
+              "children": []
+            },
+            {
+              "tag": "BUTTON",
+              "id": "nextBar",
+              "text": ">",
+              "children": []
+            },
+            {
+              "tag": "SPAN",
+              "cls": "replay",
+              "children": [
+                {
+                  "tag": "BUTTON",
+                  "id": "replayYou",
+                  "text": "▶ YOU",
+                  "children": []
+                },
+                {
+                  "tag": "BUTTON",
+                  "id": "replayModel",
+                  "text": "▶ MODEL",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "tag": "CANVAS",
+          "id": "resLane",
+          "cls": "lane",
+          "text": "",
+          "children": []
+        },
+        {
+          "tag": "DIV",
+          "cls": "result-map",
+          "children": [
+            {
+              "tag": "CANVAS",
+              "id": "resMinimap",
+              "cls": "minimap result",
+              "text": "",
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "DIV",
+          "cls": "list-head",
+          "children": [
+            {
+              "tag": "SPAN",
+              "text": "POS",
+              "children": []
+            },
+            {
+              "tag": "SPAN",
+              "text": "TYPE",
+              "children": []
+            },
+            {
+              "tag": "SPAN",
+              "text": "JUDGE",
+              "children": []
+            },
+            {
+              "tag": "SPAN",
+              "text": "DELTA",
+              "children": []
+            }
+          ]
+        },
+        {
+          "tag": "DIV",
+          "id": "list",
+          "cls": "list",
+          "text": "",
+          "children": []
+        },
+        {
+          "tag": "DIV",
+          "id": "totals",
+          "cls": "totals",
+          "text": "",
+          "children": []
+        },
+        {
+          "tag": "DIV",
+          "cls": "actions",
+          "children": [
+            {
+              "tag": "BUTTON",
+              "id": "retryBtn",
+              "cls": "btn ghost",
+              "text": "RETRY",
+              "children": []
+            },
+            {
+              "tag": "BUTTON",
+              "id": "nextBtn",
+              "cls": "btn primary",
+              "text": "NEXT",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "errs": []
+}

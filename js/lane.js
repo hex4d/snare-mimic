@@ -7,7 +7,7 @@ export const C = {
   exact: '#3DDC84', off: '#FFB020', miss: '#FF453A', extra: '#38BDF8',
 };
 const MONO = '"IBM Plex Mono", ui-monospace, Menlo, monospace';
-const Y = { num: 13, bracket: 22, accent: 30, grace: 37, model: 44, you: 78, top: 20, bottom: 94 };
+const Y = { num: 13, bracket: 20, accent: 31, grace: 37, model: 44, you: 78, top: 20, bottom: 94 };
 
 function fit(canvas, h) {
   const dpr = Math.min(window.devicePixelRatio || 1, 3);

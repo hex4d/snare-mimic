@@ -1,0 +1,2914 @@
+{
+  "tier": "intermediate",
+  "tabCount": "INTERMEDIATE6 / 6",
+  "runs": [
+    {
+      "tier": "intermediate",
+      "stagePos": 1,
+      "id": "i1",
+      "name": "OFFBEAT",
+      "bpm": 100,
+      "nBars": 1,
+      "unitsCount": 5,
+      "hitsCount": 5,
+      "profile": "beginner",
+      "seed": 2001,
+      "plannedTaps": 6,
+      "score": 62,
+      "passed": false,
+      "counts": {
+        "exact": 2,
+        "off": 3,
+        "miss": 0,
+        "extra": 1
+      },
+      "tapsCount": 6,
+      "pill": "NEED 70+",
+      "badge": "INT 01 / 06",
+      "scoreText": "62",
+      "totalsText": "✓ EXACT 2△ OFF 3× MISS 0+ EXTRA 1",
+      "stampText": null,
+      "rows": [
+        {
+          "pos": "1.1",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 60,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 86.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·1",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 54.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 10.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -23.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        }
+      ],
+      "extras": [
+        1869
+      ]
+    },
+    {
+      "tier": "intermediate",
+      "stagePos": 1,
+      "id": "i1",
+      "name": "OFFBEAT",
+      "bpm": 100,
+      "nBars": 1,
+      "unitsCount": 5,
+      "hitsCount": 5,
+      "profile": "normal",
+      "seed": 2002,
+      "plannedTaps": 5,
+      "score": 90,
+      "passed": true,
+      "counts": {
+        "exact": 4,
+        "off": 1,
+        "miss": 0,
+        "extra": 0
+      },
+      "tapsCount": 5,
+      "pill": "CLEARED",
+      "badge": "INT 01 / 06",
+      "scoreText": "90",
+      "totalsText": "✓ EXACT 4△ OFF 1× MISS 0+ EXTRA 0",
+      "stampText": null,
+      "rows": [
+        {
+          "pos": "1.1",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 56.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 14.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 28.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 18.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -26.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        }
+      ],
+      "extras": []
+    },
+    {
+      "tier": "intermediate",
+      "stagePos": 1,
+      "id": "i1",
+      "name": "OFFBEAT",
+      "bpm": 100,
+      "nBars": 1,
+      "unitsCount": 5,
+      "hitsCount": 5,
+      "profile": "skilled",
+      "seed": 2003,
+      "plannedTaps": 5,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 5,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "tapsCount": 5,
+      "pill": "CLEARED",
+      "badge": "INT 01 / 06",
+      "scoreText": "100",
+      "totalsText": "✓ EXACT 5△ OFF 0× MISS 0+ EXTRA 0",
+      "stampText": null,
+      "rows": [
+        {
+          "pos": "1.1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 18.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -1.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -9.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -8.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -18.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        }
+      ],
+      "extras": []
+    },
+    {
+      "tier": "intermediate",
+      "stagePos": 2,
+      "id": 2,
+      "name": "GHOST FUNK",
+      "bpm": 100,
+      "nBars": 2,
+      "unitsCount": 21,
+      "hitsCount": 21,
+      "profile": "beginner",
+      "seed": 2101,
+      "plannedTaps": 21,
+      "score": 62,
+      "passed": false,
+      "counts": {
+        "exact": 9,
+        "off": 10,
+        "miss": 2,
+        "extra": 2
+      },
+      "tapsCount": 21,
+      "pill": "NEED 70+",
+      "badge": "INT 02 / 06",
+      "scoreText": "62",
+      "totalsText": "✓ EXACT 9△ OFF 10× MISS 2+ EXTRA 2",
+      "stampText": null,
+      "rows": [
+        {
+          "pos": "1.1·1",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 77.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·2",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 10,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·3",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 22.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2·1",
+          "type": "GHOST",
+          "status": "miss",
+          "delta": null,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2·2",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 37,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·1",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 15.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 28.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·3",
+          "type": "GHOST",
+          "status": "off",
+          "delta": -62.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -27.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·1",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 69.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·2",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 24.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·3",
+          "type": "GHOST",
+          "status": "off",
+          "delta": 60.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·1",
+          "type": "GHOST",
+          "status": "off",
+          "delta": 56.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·2",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 51.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·3",
+          "type": "GHOST",
+          "status": "off",
+          "delta": 64.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·1",
+          "type": "GHOST",
+          "status": "miss",
+          "delta": null,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -26.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·3",
+          "type": "GHOST",
+          "status": "off",
+          "delta": 68.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.4·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -12.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.4·2",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 70,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.4·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 12.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        }
+      ],
+      "extras": [
+        844,
+        3677
+      ]
+    },
+    {
+      "tier": "intermediate",
+      "stagePos": 2,
+      "id": 2,
+      "name": "GHOST FUNK",
+      "bpm": 100,
+      "nBars": 2,
+      "unitsCount": 21,
+      "hitsCount": 21,
+      "profile": "normal",
+      "seed": 2102,
+      "plannedTaps": 22,
+      "score": 93,
+      "passed": true,
+      "counts": {
+        "exact": 19,
+        "off": 2,
+        "miss": 0,
+        "extra": 1
+      },
+      "tapsCount": 22,
+      "pill": "CLEARED",
+      "badge": "INT 02 / 06",
+      "scoreText": "93",
+      "totalsText": "✓ EXACT 19△ OFF 2× MISS 0+ EXTRA 1",
+      "stampText": null,
+      "rows": [
+        {
+          "pos": "1.1·1",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 54.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·2",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 10,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·3",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": -0.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2·1",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": -22,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 13.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·1",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": -7.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -18.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·3",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 6.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 19.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -0.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·2",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 24.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·3",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": -9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·1",
+          "type": "GHOST",
+          "status": "off",
+          "delta": 39.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 28.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·3",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 18,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·1",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": -15.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -3.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·3",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": -1.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.4·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 11,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.4·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -22.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.4·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 12.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        }
+      ],
+      "extras": [
+        3700
+      ]
+    },
+    {
+      "tier": "intermediate",
+      "stagePos": 2,
+      "id": 2,
+      "name": "GHOST FUNK",
+      "bpm": 100,
+      "nBars": 2,
+      "unitsCount": 21,
+      "hitsCount": 21,
+      "profile": "skilled",
+      "seed": 2103,
+      "plannedTaps": 21,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 21,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "tapsCount": 21,
+      "pill": "CLEARED",
+      "badge": "INT 02 / 06",
+      "scoreText": "100",
+      "totalsText": "✓ EXACT 21△ OFF 0× MISS 0+ EXTRA 0",
+      "stampText": null,
+      "rows": [
+        {
+          "pos": "1.1·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 31.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·2",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 10,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·3",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": -0.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2·1",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 24.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -9.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·1",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 15.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -18.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·3",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 6.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -3.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -0.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·2",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 1.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·3",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": -9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·1",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": -7.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 5.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·3",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": -5.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·1",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 7.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 19.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·3",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 21.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.4·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 11,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.4·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 0.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.4·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 4.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        }
+      ],
+      "extras": []
+    },
+    {
+      "tier": "intermediate",
+      "stagePos": 3,
+      "id": "i3",
+      "name": "DISPLACED THREES",
+      "bpm": 104,
+      "nBars": 2,
+      "unitsCount": 29,
+      "hitsCount": 29,
+      "profile": "normal",
+      "seed": 2202,
+      "plannedTaps": 29,
+      "score": 94,
+      "passed": true,
+      "counts": {
+        "exact": 26,
+        "off": 3,
+        "miss": 0,
+        "extra": 0
+      },
+      "tapsCount": 29,
+      "pill": "CLEARED",
+      "badge": "INT 03 / 06",
+      "scoreText": "94",
+      "totalsText": "✓ EXACT 26△ OFF 3× MISS 0+ EXTRA 0",
+      "stampText": null,
+      "rows": [
+        {
+          "pos": "1.1·1",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 44.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·2",
+          "type": "NOTE",
+          "status": "off",
+          "delta": 39.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·3",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 34.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·4",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 52.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2·1",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 24.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 19.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 14.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2·4",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 10,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·1",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 28.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 0.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·3",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -28,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·4",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 13.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 8.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 3.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -1.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4·4",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -6.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·1",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 12.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 30.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·3",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 25.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·4",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -2.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 15.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 10.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·3",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -22.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·1",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -3.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -8.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 32.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·4",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -18.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 22.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        }
+      ],
+      "extras": []
+    },
+    {
+      "tier": "intermediate",
+      "stagePos": 3,
+      "id": "i3",
+      "name": "DISPLACED THREES",
+      "bpm": 104,
+      "nBars": 2,
+      "unitsCount": 29,
+      "hitsCount": 29,
+      "profile": "skilled",
+      "seed": 2203,
+      "plannedTaps": 29,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 29,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "tapsCount": 29,
+      "pill": "CLEARED",
+      "badge": "INT 03 / 06",
+      "scoreText": "100",
+      "totalsText": "✓ EXACT 29△ OFF 0× MISS 0+ EXTRA 0",
+      "stampText": null,
+      "rows": [
+        {
+          "pos": "1.1·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 21.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·3",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 11.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -16.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2·1",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 1.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 19.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -8.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2·4",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 10,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·1",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -18.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -23.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·3",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -4.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·4",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -9.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 8.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 3.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -1.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4·4",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -6.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·1",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -11,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 7.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·3",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -20.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·4",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 20.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -7.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -12.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·3",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·1",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 19.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 14.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 9.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·4",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -18.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -0.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        }
+      ],
+      "extras": []
+    },
+    {
+      "tier": "intermediate",
+      "stagePos": 4,
+      "id": "i4",
+      "name": "SECOND LINE",
+      "bpm": 104,
+      "nBars": 2,
+      "unitsCount": 20,
+      "hitsCount": 20,
+      "profile": "normal",
+      "seed": 2302,
+      "plannedTaps": 23,
+      "score": 81,
+      "passed": true,
+      "counts": {
+        "exact": 15,
+        "off": 5,
+        "miss": 0,
+        "extra": 3
+      },
+      "tapsCount": 23,
+      "pill": "CLEARED",
+      "badge": "INT 04 / 06",
+      "scoreText": "81",
+      "totalsText": "✓ EXACT 15△ OFF 5× MISS 0+ EXTRA 3",
+      "stampText": null,
+      "rows": [
+        {
+          "pos": "1.1·1",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 44.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 34.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 6.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2·1",
+          "type": "NOTE",
+          "status": "off",
+          "delta": 43,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 14.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·1",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 5.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -23.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -4.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·4",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": -9.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 8.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 12.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·2",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": -15.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·3",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 25.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 20.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·1",
+          "type": "GHOST",
+          "status": "off",
+          "delta": 39,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·2",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 34.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·1",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 37.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 4.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.4",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 46.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        }
+      ],
+      "extras": [
+        184,
+        1832,
+        3318
+      ]
+    },
+    {
+      "tier": "intermediate",
+      "stagePos": 4,
+      "id": "i4",
+      "name": "SECOND LINE",
+      "bpm": 104,
+      "nBars": 2,
+      "unitsCount": 20,
+      "hitsCount": 20,
+      "profile": "skilled",
+      "seed": 2303,
+      "plannedTaps": 20,
+      "score": 95,
+      "passed": true,
+      "counts": {
+        "exact": 18,
+        "off": 2,
+        "miss": 0,
+        "extra": 0
+      },
+      "tapsCount": 20,
+      "pill": "CLEARED",
+      "badge": "INT 04 / 06",
+      "scoreText": "95",
+      "totalsText": "✓ EXACT 18△ OFF 2× MISS 0+ EXTRA 0",
+      "stampText": null,
+      "rows": [
+        {
+          "pos": "1.1·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 21.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 11.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -16.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2·1",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 19.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2·2",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 38.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·1",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 5.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 23.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 18.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·4",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 13.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -14.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 12.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·2",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 7.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·3",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 2.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 20.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·1",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": -7.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·2",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 10.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 29.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·1",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 37.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 4.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -0.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        }
+      ],
+      "extras": []
+    },
+    {
+      "tier": "intermediate",
+      "stagePos": 5,
+      "id": "i5",
+      "name": "STOP AND GO",
+      "bpm": 108,
+      "nBars": 2,
+      "unitsCount": 16,
+      "hitsCount": 16,
+      "profile": "normal",
+      "seed": 2402,
+      "plannedTaps": 16,
+      "score": 93,
+      "passed": true,
+      "counts": {
+        "exact": 14,
+        "off": 2,
+        "miss": 0,
+        "extra": 0
+      },
+      "tapsCount": 16,
+      "pill": "CLEARED",
+      "badge": "INT 05 / 06",
+      "scoreText": "93",
+      "totalsText": "✓ EXACT 14△ OFF 2× MISS 0+ EXTRA 0",
+      "stampText": null,
+      "rows": [
+        {
+          "pos": "1.1·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 22.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 23.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·3",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 23.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·4",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 0.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 47.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·1",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -19.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 3.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 4.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·1",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": -63.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -16.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·1",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -3.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 8.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -14.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·1",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 10.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 11.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -11.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        }
+      ],
+      "extras": []
+    },
+    {
+      "tier": "intermediate",
+      "stagePos": 5,
+      "id": "i5",
+      "name": "STOP AND GO",
+      "bpm": 108,
+      "nBars": 2,
+      "unitsCount": 16,
+      "hitsCount": 16,
+      "profile": "skilled",
+      "seed": 2403,
+      "plannedTaps": 16,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 16,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "tapsCount": 16,
+      "pill": "CLEARED",
+      "badge": "INT 05 / 06",
+      "scoreText": "100",
+      "totalsText": "✓ EXACT 16△ OFF 0× MISS 0+ EXTRA 0",
+      "stampText": null,
+      "rows": [
+        {
+          "pos": "1.1·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -8.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -8.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·3",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 15.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·4",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 1.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 16.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·1",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -4.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -4.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 19.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -1.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -24.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·1",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 0.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 0.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·1",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -20.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 3.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 26.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        }
+      ],
+      "extras": []
+    },
+    {
+      "tier": "intermediate",
+      "stagePos": 6,
+      "id": "i6",
+      "name": "PUSH BEAT",
+      "bpm": 112,
+      "nBars": 2,
+      "unitsCount": 21,
+      "hitsCount": 21,
+      "profile": "beginner",
+      "seed": 2501,
+      "plannedTaps": 25,
+      "score": 57,
+      "passed": false,
+      "counts": {
+        "exact": 10,
+        "off": 9,
+        "miss": 2,
+        "extra": 6
+      },
+      "tapsCount": 25,
+      "pill": "NEED 70+",
+      "badge": "INT 06 / 06",
+      "scoreText": "57",
+      "totalsText": "✓ EXACT 10△ OFF 9× MISS 2+ EXTRA 6",
+      "stampText": null,
+      "rows": [
+        {
+          "pos": "1.1·1",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 76.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·2",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 46.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 80.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -19.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 9.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·3",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 14.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·4",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 66.4,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -15.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4·2",
+          "type": "NOTE",
+          "status": "off",
+          "delta": 59.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4·3",
+          "type": "NOTE",
+          "status": "off",
+          "delta": 41.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 0.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·2",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": -12,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·3",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 16.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·1",
+          "type": "ACCENT",
+          "status": "miss",
+          "delta": null,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·2",
+          "type": "GHOST",
+          "status": "off",
+          "delta": -36.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·3",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 15,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -26.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·2",
+          "type": "GHOST",
+          "status": "miss",
+          "delta": null,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·3",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": -61.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·4",
+          "type": "GHOST",
+          "status": "off",
+          "delta": -56.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -22.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        }
+      ],
+      "extras": [
+        1307,
+        2654,
+        3002,
+        3281,
+        3676,
+        3722
+      ]
+    },
+    {
+      "tier": "intermediate",
+      "stagePos": 6,
+      "id": "i6",
+      "name": "PUSH BEAT",
+      "bpm": 112,
+      "nBars": 2,
+      "unitsCount": 21,
+      "hitsCount": 21,
+      "profile": "normal",
+      "seed": 2502,
+      "plannedTaps": 21,
+      "score": 90,
+      "passed": true,
+      "counts": {
+        "exact": 17,
+        "off": 4,
+        "miss": 0,
+        "extra": 0
+      },
+      "tapsCount": 21,
+      "pill": "CLEARED",
+      "badge": "INT 06 / 06",
+      "scoreText": "90",
+      "totalsText": "✓ EXACT 17△ OFF 4× MISS 0+ EXTRA 0",
+      "stampText": null,
+      "rows": [
+        {
+          "pos": "1.1·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 22.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·2",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 38.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 26,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·1",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 42.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 1.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·3",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 29.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -11.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -0.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 4.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4·3",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -12.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 15.7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·2",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 3.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·3",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 8.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·1",
+          "type": "ACCENT",
+          "status": "off",
+          "delta": 42.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·2",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 1.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·3",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 7,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -10.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·2",
+          "type": "GHOST",
+          "status": "off",
+          "delta": 41,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -0.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·4",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 5.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 16.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        }
+      ],
+      "extras": []
+    },
+    {
+      "tier": "intermediate",
+      "stagePos": 6,
+      "id": "i6",
+      "name": "PUSH BEAT",
+      "bpm": 112,
+      "nBars": 2,
+      "unitsCount": 21,
+      "hitsCount": 21,
+      "profile": "skilled",
+      "seed": 2503,
+      "plannedTaps": 21,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 21,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "tapsCount": 21,
+      "pill": "CLEARED",
+      "badge": "INT 06 / 06",
+      "scoreText": "100",
+      "totalsText": "✓ EXACT 21△ OFF 0× MISS 0+ EXTRA 0",
+      "stampText": null,
+      "rows": [
+        {
+          "pos": "1.1·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 7.1,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.1·2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 0,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.2",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 10.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -7.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 9.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·3",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 14.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.3·4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -3.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 7.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4·2",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": 12.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "1.4·3",
+          "type": "NOTE",
+          "status": "exact",
+          "delta": -4.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 0.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·2",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": -12,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.1·3",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": -6.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 4.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·2",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 9.6,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.2·3",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": -8.2,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·1",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": -2.8,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·2",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 2.5,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·3",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 7.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.3·4",
+          "type": "GHOST",
+          "status": "exact",
+          "delta": 13.3,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        },
+        {
+          "pos": "2.4",
+          "type": "ACCENT",
+          "status": "exact",
+          "delta": 0.9,
+          "graceHit": 0,
+          "graceNeed": 0,
+          "graceAfter": false
+        }
+      ],
+      "extras": []
+    }
+  ],
+  "errs": []
+}

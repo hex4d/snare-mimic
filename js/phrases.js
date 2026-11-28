@@ -261,6 +261,8 @@ export function compile(stage) {
     const g = Math.min(gp, gn);
     u.exact = Math.min(35, g * 0.32);
     u.good = Math.max(u.exact, Math.min(90, g * 0.5));
+    // 許容幅の外でも OFF として拾う幅：55ms。まばらな音（隣まで遠い）は 120ms まで広げる
+    u.loose = Math.max(u.good, 55, Math.min(120, g * 0.32));
   });
 
   // 叩いたときに返す音の候補（本体と装飾音を時刻順に並べる）

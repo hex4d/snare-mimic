@@ -21,7 +21,7 @@ const LOOSE = 55; // 許容幅の外でも、この ms までは OFF として�
 
 export function judge(ph, taps, upToMs = Infinity) {
   const finalJudge = upToMs === Infinity;
-  const reachOf = (u) => Math.max(u.good, LOOSE);
+  const reachOf = (u) => u.loose || Math.max(u.good, LOOSE);
   const units = ph.units.filter((u) => u.ms + reachOf(u) <= upToMs);
   const n = units.length;
   // 途中経過では、いまの時刻までの打撃を扱う（まだ閉じていない単位の近くの打撃は、下で EXTRA から外す）
@@ -53,8 +53,8 @@ export function judge(ph, taps, upToMs = Infinity) {
             // 前打音は本体の目標時刻より前に始まり、打撃の間隔は 18ms 以上（同時の二重タップを前打音にしない）
             if (T[j] >= u.ms - 5) break;
             if (T[j + k] - T[j + k - 1] < 18) break;
-            // 目標に近い打撃を前打音へ降格して、後ろの遅い打撃を本体にしない
-            if (mt > u.ms + 15 && Math.abs(T[j + k - 1] - u.ms) < d) continue;
+            // 前打音はどれも本体の目標時刻より前（目標ちょうどの打撃を前打音へ降格しない）
+            if (T[j + k - 1] >= u.ms - 5) continue;
           }
           if (d > reach) continue;
           const cost = c + (d / reach) * 50 + (graceNeeded(u) > k ? (graceNeeded(u) - k) * COST_GRACE : 0);
@@ -128,14 +128,17 @@ export function judge(ph, taps, upToMs = Infinity) {
   return { results, extras, counts, score };
 }
 
-// 叩いた瞬間に返す音を選ぶ。まだ使っていない一番近い音（本体または装飾音）の強弱を返す。
+// 叩いた瞬間に返す音を選ぶ。いちばん近い音（本体または装飾音）の強弱を返す。
+// consumed[i] は、その音を返した打撃との距離（ms）。未使用は false。
+// 先に使われた音でも、今の打撃のほうが近ければもう一度返す
+// （GET READY の終わりのフライングが1拍目のアクセントを先に使ってしまう、を防ぐ）。
 export function pickResponse(hits, consumed, ms, window = 120) {
+  const free = (i, d) => !consumed[i] || d < consumed[i];
   let best = -1;
   let bd = Infinity;
   for (let i = 0; i < hits.length; i++) {
-    if (consumed[i]) continue;
     const d = Math.abs(hits[i].ms - ms);
-    if (d < bd) { bd = d; best = i; }
+    if (free(i, d) && d < bd) { bd = d; best = i; }
     if (hits[i].ms - ms > window) break;
   }
   if (best < 0 || bd > window) return null;
@@ -145,12 +148,12 @@ export function pickResponse(hits, consumed, ms, window = 120) {
   if (h.grace) {
     for (let i = best + 1; i < hits.length; i++) {
       if (hits[i].unit !== h.unit) break;
-      if (!hits[i].grace && !consumed[i]) {
-        if (ms > (h.ms + hits[i].ms) / 2) best = i;
+      if (!hits[i].grace) {
+        if (ms > (h.ms + hits[i].ms) / 2 && free(i, Math.abs(hits[i].ms - ms))) best = i;
         break;
       }
     }
   }
-  consumed[best] = true;
+  consumed[best] = Math.max(0.001, Math.abs(hits[best].ms - ms));
   return hits[best];
 }
