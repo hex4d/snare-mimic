@@ -278,3 +278,6 @@ canvas.minimap.result { height: 44px; }
   #result[data-outcome="final"] .result-map::after, #result[data-outcome="final"] .pill::after { display: none; }
   .btn:active:not(:disabled) { transform: none; }
 }
+
+/* 曲の案内文は語の途中で折り返さない */
+.song-help { word-break: keep-all; overflow-wrap: anywhere; line-break: strict; }

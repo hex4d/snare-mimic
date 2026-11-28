@@ -166,7 +166,13 @@ async function ensureSong(ph) {
 async function startWithSong(i) {
   await audio.unlock();
   const ph = compiled[i];
-  if (ph.song && !(await ensureSong(ph))) {
+  // 音源の取得中は、押したことが分かるようにボタンに LOADING を出す
+  const btns = [$('startBtn'), $('nextBtn')].filter((b) => b && !b.disabled);
+  const labels = btns.map((b) => b.textContent);
+  if (ph.song && !songAudio[ph.id]) btns.forEach((b) => { b.textContent = 'LOADING…'; b.disabled = true; });
+  const ok = !ph.song || (await ensureSong(ph));
+  btns.forEach((b, k) => { b.textContent = labels[k]; b.disabled = false; });
+  if (!ok) {
     stopRun();
     stopReplay();
     sel = i;

@@ -1,0 +1,658 @@
+{
+  "tabInfo": {
+    "beginner": {
+      "band1": "BEG 01  /  1 B  /  80 BPMFIRST HIT",
+      "band1Html": "<small class=\"stage-meta\">BEG 01  /  1 B  /  80 BPM</small><strong class=\"stage-name\">FIRST HIT</strong>",
+      "band2": [
+        "ACCENT"
+      ],
+      "songPanelText": "",
+      "songStateText": null,
+      "pills": [
+        {
+          "text": "011 B",
+          "ariaLabel": "Stage 01, 1 bar",
+          "className": "pill-btn sel"
+        },
+        {
+          "text": "021 B",
+          "ariaLabel": "Stage 02, 1 bar",
+          "className": "pill-btn"
+        },
+        {
+          "text": "031 B",
+          "ariaLabel": "Stage 03, 1 bar",
+          "className": "pill-btn"
+        },
+        {
+          "text": "042 B",
+          "ariaLabel": "Stage 04, 2 bars",
+          "className": "pill-btn"
+        },
+        {
+          "text": "051 B",
+          "ariaLabel": "Stage 05, 1 bar",
+          "className": "pill-btn"
+        },
+        {
+          "text": "062 B",
+          "ariaLabel": "Stage 06, 2 bars",
+          "className": "pill-btn"
+        }
+      ],
+      "startDisabled": false,
+      "tierProgress": [
+        {
+          "level": "beginner",
+          "text": "BEGINNER0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "intermediate",
+          "text": "INTERMEDIATE0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "advanced",
+          "text": "ADVANCED0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "extreme",
+          "text": "EXTREME0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "song",
+          "text": "SONG0 / 1",
+          "progressVar": "0%"
+        }
+      ]
+    },
+    "intermediate": {
+      "band1": "INT 01  /  1 B  /  100 BPMOFFBEAT",
+      "band1Html": "<small class=\"stage-meta\">INT 01  /  1 B  /  100 BPM</small><strong class=\"stage-name\">OFFBEAT</strong>",
+      "band2": [
+        "ACCENT"
+      ],
+      "songPanelText": "",
+      "songStateText": null,
+      "pills": [
+        {
+          "text": "011 B",
+          "ariaLabel": "Stage 01, 1 bar",
+          "className": "pill-btn sel"
+        },
+        {
+          "text": "022 B",
+          "ariaLabel": "Stage 02, 2 bars",
+          "className": "pill-btn"
+        },
+        {
+          "text": "032 B",
+          "ariaLabel": "Stage 03, 2 bars",
+          "className": "pill-btn"
+        },
+        {
+          "text": "042 B",
+          "ariaLabel": "Stage 04, 2 bars",
+          "className": "pill-btn"
+        },
+        {
+          "text": "052 B",
+          "ariaLabel": "Stage 05, 2 bars",
+          "className": "pill-btn"
+        },
+        {
+          "text": "062 B",
+          "ariaLabel": "Stage 06, 2 bars",
+          "className": "pill-btn"
+        }
+      ],
+      "startDisabled": false,
+      "tierProgress": [
+        {
+          "level": "beginner",
+          "text": "BEGINNER0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "intermediate",
+          "text": "INTERMEDIATE0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "advanced",
+          "text": "ADVANCED0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "extreme",
+          "text": "EXTREME0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "song",
+          "text": "SONG0 / 1",
+          "progressVar": "0%"
+        }
+      ]
+    },
+    "advanced": {
+      "band1": "ADV 01  /  1 B  /  104 BPMTRIPLET ROLL",
+      "band1Html": "<small class=\"stage-meta\">ADV 01  /  1 B  /  104 BPM</small><strong class=\"stage-name\">TRIPLET ROLL</strong>",
+      "band2": [
+        "ACCENT",
+        "TRIPLET"
+      ],
+      "songPanelText": "",
+      "songStateText": null,
+      "pills": [
+        {
+          "text": "011 B",
+          "ariaLabel": "Stage 01, 1 bar",
+          "className": "pill-btn sel"
+        },
+        {
+          "text": "021 B",
+          "ariaLabel": "Stage 02, 1 bar",
+          "className": "pill-btn"
+        },
+        {
+          "text": "032 B",
+          "ariaLabel": "Stage 03, 2 bars",
+          "className": "pill-btn"
+        },
+        {
+          "text": "042 B",
+          "ariaLabel": "Stage 04, 2 bars",
+          "className": "pill-btn"
+        },
+        {
+          "text": "054 B",
+          "ariaLabel": "Stage 05, 4 bars",
+          "className": "pill-btn"
+        },
+        {
+          "text": "062 B",
+          "ariaLabel": "Stage 06, 2 bars",
+          "className": "pill-btn"
+        }
+      ],
+      "startDisabled": false,
+      "tierProgress": [
+        {
+          "level": "beginner",
+          "text": "BEGINNER0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "intermediate",
+          "text": "INTERMEDIATE0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "advanced",
+          "text": "ADVANCED0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "extreme",
+          "text": "EXTREME0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "song",
+          "text": "SONG0 / 1",
+          "progressVar": "0%"
+        }
+      ]
+    },
+    "extreme": {
+      "band1": "EXT 01  /  2 B  /  132 BPMMACHINE GUN",
+      "band1Html": "<small class=\"stage-meta\">EXT 01  /  2 B  /  132 BPM</small><strong class=\"stage-name\">MACHINE GUN</strong>",
+      "band2": [
+        "ACCENT",
+        "TRIPLET",
+        "32ND",
+        "FLAM"
+      ],
+      "songPanelText": "",
+      "songStateText": null,
+      "pills": [
+        {
+          "text": "012 B",
+          "ariaLabel": "Stage 01, 2 bars",
+          "className": "pill-btn sel"
+        },
+        {
+          "text": "022 B",
+          "ariaLabel": "Stage 02, 2 bars",
+          "className": "pill-btn"
+        },
+        {
+          "text": "034 B",
+          "ariaLabel": "Stage 03, 4 bars",
+          "className": "pill-btn"
+        },
+        {
+          "text": "042 B",
+          "ariaLabel": "Stage 04, 2 bars",
+          "className": "pill-btn"
+        },
+        {
+          "text": "054 B",
+          "ariaLabel": "Stage 05, 4 bars",
+          "className": "pill-btn"
+        },
+        {
+          "text": "068 B",
+          "ariaLabel": "Stage 06, 8 bars",
+          "className": "pill-btn final"
+        }
+      ],
+      "startDisabled": false,
+      "tierProgress": [
+        {
+          "level": "beginner",
+          "text": "BEGINNER0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "intermediate",
+          "text": "INTERMEDIATE0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "advanced",
+          "text": "ADVANCED0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "extreme",
+          "text": "EXTREME0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "song",
+          "text": "SONG0 / 1",
+          "progressVar": "0%"
+        }
+      ]
+    },
+    "song": {
+      "band1": "SONG  /  16 B  /  158 BPMSHINING STAR",
+      "band1Html": "<small class=\"stage-meta\">SONG  /  16 B  /  158 BPM</small><strong class=\"stage-name\">SHINING STAR</strong>",
+      "band2": [
+        "ACCENT"
+      ],
+      "songPanelText": "シャイニングスター音楽：魔王魂（作詞・作曲：森田交一 歌：詩歩） READY · SHORT 版（同梱） LOAD MP3 魔王魂で入手 サビ16小節に合わせて叩く。ほかの版（フル版・カラオケ版）で遊ぶときは、曲ページからダウンロードして LOAD MP3 で選ぶ。",
+      "songStateText": "READY · SHORT 版（同梱）",
+      "pills": [
+        {
+          "text": "0116 B",
+          "ariaLabel": "Stage 01, 16 bars",
+          "className": "pill-btn sel"
+        }
+      ],
+      "startDisabled": false,
+      "tierProgress": [
+        {
+          "level": "beginner",
+          "text": "BEGINNER0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "intermediate",
+          "text": "INTERMEDIATE0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "advanced",
+          "text": "ADVANCED0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "extreme",
+          "text": "EXTREME0 / 6",
+          "progressVar": "0%"
+        },
+        {
+          "level": "song",
+          "text": "SONG0 / 1",
+          "progressVar": "0%"
+        }
+      ]
+    }
+  },
+  "compiled": [
+    {
+      "idx": 0,
+      "id": "b1",
+      "level": "beginner",
+      "name": "FIRST HIT",
+      "bpm": 80,
+      "nBars": 1,
+      "durMs": 3000,
+      "final": false,
+      "song": false,
+      "unitsCount": 6,
+      "hitsCount": 6
+    },
+    {
+      "idx": 1,
+      "id": "b2",
+      "level": "beginner",
+      "name": "ROCK FILL",
+      "bpm": 84,
+      "nBars": 1,
+      "durMs": 2857.1428571428573,
+      "final": false,
+      "song": false,
+      "unitsCount": 9,
+      "hitsCount": 9
+    },
+    {
+      "idx": 2,
+      "id": "b3",
+      "level": "beginner",
+      "name": "MARCH STEP",
+      "bpm": 88,
+      "nBars": 1,
+      "durMs": 2727.272727272727,
+      "final": false,
+      "song": false,
+      "unitsCount": 9,
+      "hitsCount": 9
+    },
+    {
+      "idx": 3,
+      "id": "b5",
+      "level": "beginner",
+      "name": "COUNT OFF",
+      "bpm": 92,
+      "nBars": 2,
+      "durMs": 5217.391304347826,
+      "final": false,
+      "song": false,
+      "unitsCount": 20,
+      "hitsCount": 20
+    },
+    {
+      "idx": 4,
+      "id": 1,
+      "level": "beginner",
+      "name": "BACKBEAT CALL",
+      "bpm": 96,
+      "nBars": 1,
+      "durMs": 2500,
+      "final": false,
+      "song": false,
+      "unitsCount": 7,
+      "hitsCount": 7
+    },
+    {
+      "idx": 5,
+      "id": "b6",
+      "level": "beginner",
+      "name": "SIXTEEN RUN",
+      "bpm": 96,
+      "nBars": 2,
+      "durMs": 5000,
+      "final": false,
+      "song": false,
+      "unitsCount": 27,
+      "hitsCount": 27
+    },
+    {
+      "idx": 6,
+      "id": "i1",
+      "level": "intermediate",
+      "name": "OFFBEAT",
+      "bpm": 100,
+      "nBars": 1,
+      "durMs": 2400,
+      "final": false,
+      "song": false,
+      "unitsCount": 5,
+      "hitsCount": 5
+    },
+    {
+      "idx": 7,
+      "id": 2,
+      "level": "intermediate",
+      "name": "GHOST FUNK",
+      "bpm": 100,
+      "nBars": 2,
+      "durMs": 4800,
+      "final": false,
+      "song": false,
+      "unitsCount": 21,
+      "hitsCount": 21
+    },
+    {
+      "idx": 8,
+      "id": "i3",
+      "level": "intermediate",
+      "name": "DISPLACED THREES",
+      "bpm": 104,
+      "nBars": 2,
+      "durMs": 4615.384615384615,
+      "final": false,
+      "song": false,
+      "unitsCount": 29,
+      "hitsCount": 29
+    },
+    {
+      "idx": 9,
+      "id": "i4",
+      "level": "intermediate",
+      "name": "SECOND LINE",
+      "bpm": 104,
+      "nBars": 2,
+      "durMs": 4615.384615384615,
+      "final": false,
+      "song": false,
+      "unitsCount": 20,
+      "hitsCount": 20
+    },
+    {
+      "idx": 10,
+      "id": "i5",
+      "level": "intermediate",
+      "name": "STOP AND GO",
+      "bpm": 108,
+      "nBars": 2,
+      "durMs": 4444.444444444444,
+      "final": false,
+      "song": false,
+      "unitsCount": 16,
+      "hitsCount": 16
+    },
+    {
+      "idx": 11,
+      "id": "i6",
+      "level": "intermediate",
+      "name": "PUSH BEAT",
+      "bpm": 112,
+      "nBars": 2,
+      "durMs": 4285.714285714286,
+      "final": false,
+      "song": false,
+      "unitsCount": 21,
+      "hitsCount": 21
+    },
+    {
+      "idx": 12,
+      "id": 3,
+      "level": "advanced",
+      "name": "TRIPLET ROLL",
+      "bpm": 104,
+      "nBars": 1,
+      "durMs": 2307.6923076923076,
+      "final": false,
+      "song": false,
+      "unitsCount": 14,
+      "hitsCount": 14
+    },
+    {
+      "idx": 13,
+      "id": 4,
+      "level": "advanced",
+      "name": "FLAM FILL",
+      "bpm": 108,
+      "nBars": 1,
+      "durMs": 2222.222222222222,
+      "final": false,
+      "song": false,
+      "unitsCount": 15,
+      "hitsCount": 18
+    },
+    {
+      "idx": 14,
+      "id": "a5",
+      "level": "advanced",
+      "name": "LESSON 25",
+      "bpm": 120,
+      "nBars": 2,
+      "durMs": 4000.0000000000005,
+      "final": false,
+      "song": false,
+      "unitsCount": 24,
+      "hitsCount": 33
+    },
+    {
+      "idx": 15,
+      "id": "a3",
+      "level": "advanced",
+      "name": "SWISS ARMY",
+      "bpm": 112,
+      "nBars": 2,
+      "durMs": 4285.714285714286,
+      "final": false,
+      "song": false,
+      "unitsCount": 31,
+      "hitsCount": 40
+    },
+    {
+      "idx": 16,
+      "id": 5,
+      "level": "advanced",
+      "name": "STREET CADENCE",
+      "bpm": 116,
+      "nBars": 4,
+      "durMs": 8275.862068965518,
+      "final": false,
+      "song": false,
+      "unitsCount": 46,
+      "hitsCount": 63
+    },
+    {
+      "idx": 17,
+      "id": 6,
+      "level": "advanced",
+      "name": "LINEAR BREAK",
+      "bpm": 126,
+      "nBars": 2,
+      "durMs": 3809.5238095238096,
+      "final": false,
+      "song": false,
+      "unitsCount": 26,
+      "hitsCount": 30
+    },
+    {
+      "idx": 18,
+      "id": "x1",
+      "level": "extreme",
+      "name": "MACHINE GUN",
+      "bpm": 132,
+      "nBars": 2,
+      "durMs": 3636.3636363636365,
+      "final": false,
+      "song": false,
+      "unitsCount": 34,
+      "hitsCount": 35
+    },
+    {
+      "idx": 19,
+      "id": "x3",
+      "level": "extreme",
+      "name": "GHOST RIOT",
+      "bpm": 144,
+      "nBars": 2,
+      "durMs": 3333.3333333333335,
+      "final": false,
+      "song": false,
+      "unitsCount": 27,
+      "hitsCount": 27
+    },
+    {
+      "idx": 20,
+      "id": "x2",
+      "level": "extreme",
+      "name": "DRUM CORPS",
+      "bpm": 138,
+      "nBars": 4,
+      "durMs": 6956.521739130435,
+      "final": false,
+      "song": false,
+      "unitsCount": 55,
+      "hitsCount": 66
+    },
+    {
+      "idx": 21,
+      "id": "x4",
+      "level": "extreme",
+      "name": "TRIPLET STORM",
+      "bpm": 136,
+      "nBars": 2,
+      "durMs": 3529.411764705882,
+      "final": false,
+      "song": false,
+      "unitsCount": 39,
+      "hitsCount": 43
+    },
+    {
+      "idx": 22,
+      "id": "x5",
+      "level": "extreme",
+      "name": "BLAST CHAMBER",
+      "bpm": 152,
+      "nBars": 4,
+      "durMs": 6315.78947368421,
+      "final": false,
+      "song": false,
+      "unitsCount": 57,
+      "hitsCount": 60
+    },
+    {
+      "idx": 23,
+      "id": 7,
+      "level": "extreme",
+      "name": "THE GAUNTLET",
+      "bpm": 144,
+      "nBars": 8,
+      "durMs": 13333.333333333334,
+      "pass": 80,
+      "final": true,
+      "song": false,
+      "unitsCount": 112,
+      "hitsCount": 130
+    },
+    {
+      "idx": 24,
+      "id": "song-shining-star",
+      "level": "song",
+      "name": "SHINING STAR",
+      "bpm": 158,
+      "nBars": 16,
+      "durMs": 24303.79746835443,
+      "pass": 85,
+      "final": false,
+      "song": true,
+      "unitsCount": 39,
+      "hitsCount": 39
+    }
+  ],
+  "errs": []
+}
