@@ -12,6 +12,10 @@ export function judge(ph, taps, upToMs = Infinity) {
 
   for (const u of ph.units) {
     if (u.ms + u.good > upToMs) break;
+    // 次の単位（装飾音を含む）のほうが近い打撃は、この単位では使わない
+    const nxt = ph.units[u.i + 1];
+    const nextTimes = nxt ? [...nxt.graces.map((g) => g.ms), nxt.ms] : [];
+    const closerToNext = (ms) => nextTimes.some((t) => Math.abs(ms - t) < Math.abs(ms - u.ms));
     const r = { u, status: 'miss', delta: null, tap: -1, graceNeed: u.graces.length, graceHit: 0, graceAfter: false, graceTaps: [] };
 
     let best = -1;
@@ -19,7 +23,7 @@ export function judge(ph, taps, upToMs = Infinity) {
     for (let j = 0; j < taps.length; j++) {
       if (used[j]) continue;
       const d = Math.abs(taps[j].ms - u.ms);
-      if (d <= u.good && d < bd) { bd = d; best = j; }
+      if (d <= u.good && d < bd && !closerToNext(taps[j].ms)) { bd = d; best = j; }
     }
 
     if (best >= 0) {
@@ -28,6 +32,7 @@ export function judge(ph, taps, upToMs = Infinity) {
         for (let j = best + 1; j < taps.length; j++) {
           if (used[j]) continue;
           if (taps[j].ms - taps[best].ms > 60) break;
+          if (closerToNext(taps[j].ms)) break;
           if (Math.abs(taps[j].ms - u.ms) <= u.good) best = j;
         }
       }
@@ -47,7 +52,6 @@ export function judge(ph, taps, upToMs = Infinity) {
           r.graceTaps.push(j);
         }
         if (r.graceHit < u.graces.length) {
-          const nxt = ph.units[u.i + 1];
           for (let j = best + 1; j < taps.length; j++) {
             const t = taps[j];
             if (t.ms - mt > 60) break;
@@ -82,7 +86,8 @@ export function judge(ph, taps, upToMs = Infinity) {
   results.forEach((r) => counts[r.status]++);
   const n = ph.units.length;
   const raw = counts.exact * POINTS.exact + counts.off * POINTS.off - counts.extra * EXTRA_PENALTY;
-  const score = Math.max(0, Math.min(100, Math.round((raw / (n * 100)) * 100)));
+  let score = Math.max(0, Math.min(100, Math.floor((raw / (n * 100)) * 100)));
+  if (score === 100 && (counts.off || counts.miss || counts.extra)) score = 99;
   return { results, extras, counts, score };
 }
 
@@ -97,6 +102,18 @@ export function pickResponse(hits, consumed, ms, window = 120) {
     if (hits[i].ms - ms > window) break;
   }
   if (best < 0 || bd > window) return null;
+  // 単打を少し早めに叩いて装飾音に近くなっても、本体の音（アクセント）を返す
+  // （装飾音と本体の中間より後ろなら本体とみなす）
+  const h = hits[best];
+  if (h.grace) {
+    for (let i = best + 1; i < hits.length; i++) {
+      if (hits[i].unit !== h.unit) break;
+      if (!hits[i].grace && !consumed[i]) {
+        if (ms > (h.ms + hits[i].ms) / 2) best = i;
+        break;
+      }
+    }
+  }
   consumed[best] = true;
   return hits[best];
 }

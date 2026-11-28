@@ -13,6 +13,12 @@ export class Snare {
       this.build();
     }
     if (this.ctx.state !== 'running') await this.ctx.resume();
+    // iOS で経路を確実に起こすため、無音を1回鳴らす
+    const b = this.ctx.createBuffer(1, 1, this.ctx.sampleRate);
+    const src = this.ctx.createBufferSource();
+    src.buffer = b;
+    src.connect(this.ctx.destination);
+    src.start();
   }
 
   build() {
@@ -24,12 +30,12 @@ export class Snare {
     for (let i = 0; i < len; i++) d[i] = Math.random() * 2 - 1;
 
     this.comp = c.createDynamicsCompressor();
-    this.comp.threshold.value = -12;
-    this.comp.ratio.value = 4;
+    this.comp.threshold.value = -5;
+    this.comp.ratio.value = 3;
     this.comp.attack.value = 0.002;
     this.comp.release.value = 0.12;
     this.out = c.createGain();
-    this.out.gain.value = 0.95;
+    this.out.gain.value = 0.8;
     this.comp.connect(this.out).connect(c.destination);
 
     // 小さな部屋の響き

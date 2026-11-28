@@ -58,10 +58,10 @@ export const STAGES = [
     id: 5, name: 'STREET CADENCE', bpm: 116,
     note: 'マーチングのケイデンス。フラム、ドラッグ、ラフが全部出る4小節。',
     bars: [
-      'FA8 n16 n16 | A16 n16 n16 n16 | FA8 n16 n16 | DA8 A8',
+      'FA8 n16 n16 | A16 n16 n16 n16 | FA8 n8 | DA8 A8',
       'A16 n16 n16 A16 | n16 n16 A16 n16 | FA8 FA8 | DA4',
       'n24 n24 n24 A8 | n24 n24 n24 A8 | FA16 n16 n16 FA16 | n16 n16 FA8',
-      'RA8 n16 n16 | RA8 n16 n16 | A16 A16 A16 A16 | FA8 r8',
+      'RA8 n16 n16 | A8 n8 | DA8 A16 A16 | FA8 r8',
     ],
   },
   {
@@ -69,7 +69,7 @@ export const STAGES = [
     note: '裏に食うシンコペーションと32分。休符で息を止める。',
     bars: [
       'A16 r16 n16 A16 | r16 A16 n32 n32 n16 | A16 r16 r16 A16 | n32 n32 n16 A8',
-      'r16 A16 r16 A16 | RA8 n16 A16 | n24 n24 n24 n24 n24 A24 | FA8 A8',
+      'r16 A16 A8 | RA8 n16 A16 | n24 n24 n24 n24 n24 A24 | FA8 A8',
     ],
   },
   {
@@ -78,12 +78,12 @@ export const STAGES = [
     bars: [
       'A16 n16 n16 A16 | n16 n16 A16 n16 | n16 A16 n16 n16 | A16 n16 A16 r16',
       'n32 n32 n16 A16 n16 | r16 A16 n16 n16 | A16 r16 n16 A16 | r16 n16 A8',
-      'FA16 n16 n16 FA16 | n16 n16 FA16 n16 | DA8 n16 n16 | A16 A16 r8',
-      'n24 n24 n24 A24 n24 n24 | A24 n24 n24 A24 n24 n24 | A16 n32 n32 A16 n16 | RA8 A8',
+      'FA16 n16 n16 FA16 | n16 n16 FA8 | DA8 n16 n16 | A16 A16 r8',
+      'n24 n24 n24 A24 n24 n24 | A24 n24 n24 A24 n24 n24 | A16 n32 n32 A8 | RA8 A8',
       'r16 A16 n16 n16 | A16 n16 n16 A16 | r16 n16 A16 n16 | n32 n32 n32 n32 A8',
       'A16 r16 A16 n16 | r16 A16 r16 A16 | n16 n16 A16 r16 | FA16 FA16 FA8',
-      'n32 n32 n16 n32 n32 n16 | A16 n16 n16 A16 | n24 n24 n24 n24 n24 n24 | A16 r16 A16 n16',
-      'RA8 n16 n16 | RA8 n16 n16 | A16 A16 A16 A16 | FA4',
+      'n32 n32 n16 n32 n32 n16 | A16 n16 n16 A16 | n24 n24 n24 n24 n24 n24 | A16 r16 A8',
+      'RA8 n8 | RA8 n16 n16 | A16 A16 A16 A16 | FA4',
     ],
   },
 ];
@@ -150,7 +150,7 @@ export function compile(stage) {
     if (!u.grace) return;
     const n = GRACE_N[u.grace];
     const gapPrev = i ? u.ms - units[i - 1].ms : 1e9;
-    const sp = Math.min(u.grace === 'flam' ? 34 : 30, (gapPrev * 0.7) / (n + 1));
+    const sp = Math.min(u.grace === 'flam' ? 34 : 40, (gapPrev * 0.7) / (n + 1));
     for (let k = n; k >= 1; k--) {
       const ms = u.ms - k * sp;
       u.graces.push({ ms, tick: ms / msPerTick });
@@ -162,7 +162,7 @@ export function compile(stage) {
     const gp = i ? u.ms - units[i - 1].ms : 1e9;
     const gn = i < units.length - 1 ? units[i + 1].ms - u.ms : 1e9;
     const g = Math.min(gp, gn);
-    u.exact = Math.min(35, g * 0.45);
+    u.exact = Math.min(35, g * 0.32);
     u.good = Math.max(u.exact, Math.min(90, g * 0.5));
   });
 

@@ -103,7 +103,9 @@ export function drawLane(canvas, s) {
   g.fillRect(ox, Y.you - 0.5, dw, 1);
 
   // 括弧（3 / 32）
+  const inBar = (tick) => !(s.mode === 'result' && ph.nBars > 1) || (tick >= ws && tick < ws + BAR);
   groups(ph).forEach((gr) => {
+    if (!inBar(gr.first.tick)) return;
     const x1 = X(gr.first.tick) - 3;
     const x2 = X(gr.last.tick) + 3;
     if (x2 < ox - 10 || x1 > ox + dw + 10) return;
@@ -135,7 +137,7 @@ export function drawLane(canvas, s) {
   ph.units.forEach((u) => {
     const x = X(u.tick);
     if (x < ox - 20 || x > ox + dw + 20) return;
-    if (s.mode === 'result' && (u.tick < ws || u.tick >= ws + BAR) && ph.nBars > 1) return;
+    if (!inBar(u.tick)) return;
     const age = s.nowMs - u.ms;
     const glow = u.accent ? 140 : 90;
     const lit = s.mode === 'listen' && age >= 0 && age < glow;
@@ -206,7 +208,7 @@ export function drawLane(canvas, s) {
   if (jr) {
     jr.results.forEach((r) => r.graceTaps.forEach((j) => graceTaps.add(j)));
     jr.results.forEach((r) => {
-      if (r.tap < 0) return;
+      if (r.tap < 0 || !inBar(r.u.tick)) return;
       const xm = X(r.u.tick);
       const xt = X(tickOfMs(taps[r.tap].ms));
       g.strokeStyle = r.status === 'exact' ? C.exact : C.off;
@@ -217,11 +219,21 @@ export function drawLane(canvas, s) {
       g.stroke();
     });
   }
+  const owner = new Map();
+  if (jr) jr.results.forEach((r) => { if (r.tap >= 0) owner.set(r.tap, r.u); r.graceTaps.forEach((j) => owner.set(j, r.u)); });
+  const mainTaps = new Set(jr ? jr.results.map((r) => r.tap) : []);
   taps.forEach((t, j) => {
     const x = X(tickOfMs(t.ms));
     if (x < ox - 20 || x > ox + dw + 20) return;
+    if (s.mode === 'result' && ph.nBars > 1) {
+      const u = owner.get(j);
+      let tk = u ? u.tick : tickOfMs(t.ms);
+      tk = Math.max(0, Math.min(ph.totalTicks - 1, tk));
+      if (!inBar(tk)) return;
+    }
     const next = taps[j + 1];
-    const small = graceTaps.has(j) || (!jr && next && next.ms - t.ms < 55);
+    const settled = graceTaps.has(j) || mainTaps.has(j) || extraSet.has(j);
+    const small = graceTaps.has(j) || (!settled && next && next.ms - t.ms < 55);
     const age = s.nowMs - t.ms;
     const drop = s.mode === 'play' && age >= 0 && age < 70 ? -3 * (1 - age / 70) : 0;
     if (extraSet.has(j)) {

@@ -2,6 +2,7 @@ import { STAGES, compile, BAR, PASS_SCORE } from './phrases.js';
 import { judge, pickResponse } from './judge.js';
 import { Snare } from './audio.js';
 import { drawLane, drawMinimap, windowStart, C } from './lane.js';
+import { fx } from './fx.js';
 
 const $ = (id) => document.getElementById(id);
 const audio = new Snare();
@@ -59,6 +60,7 @@ function goHome() {
   stopReplay();
   renderTitle();
   show('title');
+  fx.phase('title', {});
 }
 
 // ---- お手本 → プレイ
@@ -73,7 +75,8 @@ function startStage(i) {
   stopReplay();
   sel = i;
   const ph = compiled[i];
-  run = { i, ph, taps: [], consumed: new Array(ph.hits.length).fill(false), phase: '', lastBeat: -1 };
+  const firstHit = ph.hits.length ? ph.hits[0].ms : 0;
+  run = { i, ph, taps: [], consumed: new Array(ph.hits.length).fill(false), phase: '', lastBeat: -1, lit: 0, minMs: Math.min(0, firstHit) - 90 };
   badge($('gameBadge'), i);
   $('metaBpm').textContent = ph.bpm;
   $('minimap').classList.toggle('hide', ph.nBars < 2);
@@ -134,10 +137,11 @@ function setHeading(cls, small, big) {
     b.classList.add('pop');
   }
 }
-function setPad(live) {
+function setPad(live, label) {
   const p = $('pad');
   p.classList.toggle('live', live);
-  $('padLabel').textContent = live ? 'TAP' : 'WAIT';
+  const t = label || (live ? 'TAP' : 'WAIT');
+  if ($('padLabel').textContent !== t) $('padLabel').textContent = t;
 }
 
 function frame() {
@@ -145,6 +149,7 @@ function frame() {
   const r = run;
   const { ph } = r;
   if (!r.t) { drawLane($('lane'), { ph, mode: 'idle', winStart: 0, nowMs: -1e9 }); requestAnimationFrame(frame); return; }
+  if (!r.lat && audio.ctx.currentTime < r.t.ci2 - 0.05) r.lat = audio.latency();
   const vn = audio.ctx.currentTime - r.lat;
   const T = r.t;
   const beat = 60 / ph.bpm;
@@ -152,25 +157,30 @@ function frame() {
   let curTick = 0;
   let nowMs = -1e9;
   let beatIdx = -1;
+  let phase;
   if (vn < T.listen) {
+    phase = 'countin-listen';
     const k = Math.max(0, Math.floor((vn - T.ci1) / beat));
     setHeading('count', 'LISTEN IN', vn < T.ci1 ? '' : String(4 - Math.min(3, k)));
     setPad(false);
   } else if (vn < T.ci2) {
     mode = 'listen';
+    phase = 'listen';
     nowMs = (vn - T.listen) * 1000;
     curTick = nowMs / ph.msPerTick;
     beatIdx = Math.floor(nowMs / ph.beatMs);
     setHeading('listen', '', 'LISTEN.');
     setPad(false);
   } else if (vn < T.play) {
+    phase = 'countin-play';
     const k = Math.floor((vn - T.ci2) / beat);
     setHeading('count', 'GET READY', String(4 - Math.min(3, k)));
-    setPad(true);
+    setPad(true, k < 3 ? 'READY' : 'TAP');
     mode = 'play';
     nowMs = (vn - T.play) * 1000;
   } else if (vn < T.end + 0.25) {
     mode = 'play';
+    phase = 'play';
     nowMs = (vn - T.play) * 1000;
     curTick = Math.min(ph.totalTicks, nowMs / ph.msPerTick);
     beatIdx = Math.floor(nowMs / ph.beatMs);
@@ -181,6 +191,21 @@ function frame() {
     return;
   }
 
+  if (phase !== r.phase) {
+    r.phase = phase;
+    fx.phase(phase, { stage: r.i + 1, final: !!ph.final, bpm: ph.bpm, bars: ph.nBars });
+  }
+  if ((mode === 'listen' || phase === 'play') && beatIdx >= 0 && beatIdx !== r.lastBeat && beatIdx < ph.nBars * 4) {
+    r.lastBeat = beatIdx;
+    fx.beat({ index: beatIdx, barHead: beatIdx % 4 === 0, mode });
+  }
+  if (mode === 'listen') {
+    while (r.lit < ph.hits.length && ph.hits[r.lit].ms <= nowMs) {
+      const h = ph.hits[r.lit++];
+      const u = ph.units[h.unit];
+      fx.modelHit({ vel: h.vel, accent: h.accent, ghost: !h.grace && u.ghost, grace: h.grace });
+    }
+  }
   const ws = windowStart(ph, curTick);
   const jr = mode === 'play' && nowMs > 0 ? judge(ph, r.taps, nowMs) : null;
   drawLane($('lane'), {
@@ -200,14 +225,13 @@ const padEl = $('pad');
 padEl.addEventListener('pointerdown', (e) => {
   e.preventDefault();
   if (!audio.ctx) return;
+  if (audio.ctx.state !== 'running') audio.ctx.resume();
   const now = audio.ctx.currentTime;
   const r = run;
   const live = r && r.t && now - r.lat >= r.t.ci2 && now - r.lat < r.t.end;
   if (!live) {
     audio.click(now, false, audio.bus, 0.12);
-    padEl.classList.remove('shake');
-    void padEl.offsetWidth;
-    padEl.classList.add('shake');
+    fx.tap({ vel: 0, accent: false, ghost: false, grace: false, live: false, pad: padEl });
     return;
   }
   const ms = (now - r.lat - r.t.play) * 1000;
@@ -216,24 +240,11 @@ padEl.addEventListener('pointerdown', (e) => {
   const vel = h ? h.vel : 0.62;
   const acc = h ? h.accent : false;
   audio.hit(now, vel, audio.bus, acc);
-  if (ms >= -300 && ms <= r.ph.durMs + 220) r.taps.push({ ms, vel, accent: acc });
-  padFx(acc);
+  if (ms >= r.minMs && ms <= r.ph.durMs + 220) r.taps.push({ ms, vel, accent: acc });
+  const u = h ? r.ph.units[h.unit] : null;
+  fx.tap({ vel, accent: acc, ghost: !!(u && !h.grace && u.ghost), grace: !!(h && h.grace), live: true, pad: padEl });
 });
 padEl.addEventListener('contextmenu', (e) => e.preventDefault());
-
-function padFx(acc) {
-  padEl.classList.add('hit');
-  padEl.classList.toggle('acc', acc);
-  setTimeout(() => padEl.classList.remove('hit', 'acc'), 80);
-  if (reduced) return;
-  const w = document.createElement('div');
-  w.className = 'wave';
-  const rect = padEl.getBoundingClientRect();
-  const area = padEl.parentElement.getBoundingClientRect();
-  Object.assign(w.style, { left: `${rect.left - area.left}px`, top: `${rect.top - area.top}px`, width: `${rect.width}px`, height: `${rect.height}px` });
-  padEl.parentElement.appendChild(w);
-  setTimeout(() => w.remove(), 240);
-}
 
 function sizePad() {
   const area = padEl.parentElement;
@@ -292,12 +303,8 @@ function showResult() {
     if (k < 1) requestAnimationFrame(tick);
   };
   requestAnimationFrame(tick);
-  if (allClear && !reduced) {
-    const rp = $('ripple');
-    rp.classList.remove('go');
-    void rp.offsetWidth;
-    rp.classList.add('go');
-  }
+  fx.phase('result', { stage: i + 1, final: !!ph.final, bpm: ph.bpm, bars: ph.nBars });
+  fx.result({ score: jr.score, passed, final: !!ph.final, allClear, counts: jr.counts });
 }
 
 function rowsForBar(b) {
@@ -398,9 +405,9 @@ function startReplay(who) {
   const { ph, taps } = res;
   const c = audio.ctx;
   const bus = audio.newBus();
-  const t0 = c.currentTime + 0.15;
+  const t0 = c.currentTime + 0.35;
   if (who === 'you') {
-    taps.forEach((t) => audio.hit(t0 + Math.max(0, t.ms) / 1000, t.vel, bus, t.accent));
+    taps.forEach((t) => audio.hit(t0 + t.ms / 1000, t.vel, bus, t.accent));
   } else {
     ph.units.forEach((u) => {
       u.graces.forEach((g) => audio.hit(t0 + g.ms / 1000, 0.34, bus));
@@ -415,7 +422,7 @@ function startReplay(who) {
     if (!res || res.replay !== rp) return;
     const ms = (c.currentTime - rp.lat - t0) * 1000;
     rp.tick = Math.max(0, ms / ph.msPerTick);
-    if (rp.tick > ph.totalTicks + 200) { stopReplay(); drawResult(); return; }
+    if (ms > ph.durMs + 300) { stopReplay(); drawResult(); return; }
     const b = Math.min(ph.nBars - 1, Math.floor(rp.tick / BAR));
     if (b !== res.bar) { res.bar = b; res.selRow = -1; renderList(); }
     drawResult();

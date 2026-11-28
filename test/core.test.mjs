@@ -1,5 +1,5 @@
 import { STAGES, compile } from '../js/phrases.js';
-import { judge } from '../js/judge.js';
+import { judge, pickResponse } from '../js/judge.js';
 import assert from 'node:assert/strict';
 
 for (const s of STAGES) {
@@ -32,3 +32,50 @@ for (const s of STAGES) {
   assert.equal(r.counts.extra, 1);
 }
 console.log('ok');
+
+// レビューの実測例：フラムの次の音を早めに叩いても、フラムが次の音を奪わない
+{
+  const ph = compile(STAGES[3]);
+  const fl = ph.units.find(u => u.pos === '1.3·1');
+  const nx = ph.units[fl.i + 1];
+  const taps = [];
+  ph.units.forEach(u => {
+    if (u === fl) { taps.push({ ms: u.ms - 25 }, { ms: u.ms + 2 }); return; }
+    if (u === nx) { taps.push({ ms: u.ms - 50 }); return; }
+    u.graces.forEach(g => taps.push({ ms: g.ms })); taps.push({ ms: u.ms });
+  });
+  taps.sort((a, b) => a.ms - b.ms);
+  const r = judge(ph, taps);
+  const rf = r.results.find(x => x.u === fl), rn = r.results.find(x => x.u === nx);
+  assert.equal(rf.status, 'exact', JSON.stringify(rf.delta));
+  assert.notEqual(rn.status, 'miss');
+  assert.equal(r.counts.extra, 0);
+}
+// 手前の音を抜いてラフを叩いても、手前の単位がラフの装飾音を奪わない
+{
+  const ph = compile(STAGES[4]);
+  const ru = ph.units.find(u => u.grace === 'ruff' && u.bar === 3);
+  const pv = ph.units[ru.i - 1];
+  const taps = [];
+  ph.units.forEach(u => { if (u === pv) return; u.graces.forEach(g => taps.push({ ms: g.ms })); taps.push({ ms: u.ms }); });
+  const r = judge(ph, taps);
+  assert.equal(r.results.find(x => x.u === pv).status, 'miss');
+  assert.equal(r.results.find(x => x.u === ru).status, 'exact');
+}
+// 打撃の最小間隔（装飾音を含む）：指で叩ける範囲に収める
+for (const s of STAGES) {
+  const ph = compile(s);
+  let min = Infinity;
+  for (let i = 1; i < ph.hits.length; i++) min = Math.min(min, ph.hits[i].ms - ph.hits[i - 1].ms);
+  assert.ok(min >= 25, `${s.name}: min gap ${min.toFixed(1)}ms`);
+}
+// 返す音：フラムを単打で少し早めに叩いたら本体（アクセント）の音
+{
+  const ph = compile(STAGES[3]);
+  const fl = ph.units.find(u => u.grace === 'flam');
+  const consumed = new Array(ph.hits.length).fill(false);
+  const h = pickResponse(ph.hits, consumed, fl.ms - 12);
+  assert.equal(h.grace, false);
+  assert.equal(h.accent, true);
+}
+console.log('review cases ok');
