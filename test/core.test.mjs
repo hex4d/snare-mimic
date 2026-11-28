@@ -1,4 +1,5 @@
-import { STAGES, compile } from '../js/phrases.js';
+import { STAGES, LEVELS, compile } from '../js/phrases.js';
+const byName = (n) => STAGES.find((s) => s.name === n);
 import { judge, pickResponse } from '../js/judge.js';
 import assert from 'node:assert/strict';
 
@@ -35,7 +36,7 @@ console.log('ok');
 
 // レビューの実測例：フラムの次の音を早めに叩いても、フラムが次の音を奪わない
 {
-  const ph = compile(STAGES[3]);
+  const ph = compile(byName('FLAM FILL'));
   const fl = ph.units.find(u => u.pos === '1.3·1');
   const nx = ph.units[fl.i + 1];
   const taps = [];
@@ -53,7 +54,7 @@ console.log('ok');
 }
 // 手前の音を抜いてラフを叩いても、手前の単位がラフの装飾音を奪わない
 {
-  const ph = compile(STAGES[4]);
+  const ph = compile(byName('STREET CADENCE'));
   const ru = ph.units.find(u => u.grace === 'ruff' && u.bar === 3);
   const pv = ph.units[ru.i - 1];
   const taps = [];
@@ -71,7 +72,7 @@ for (const s of STAGES) {
 }
 // 返す音：フラムを単打で少し早めに叩いたら本体（アクセント）の音
 {
-  const ph = compile(STAGES[3]);
+  const ph = compile(byName('FLAM FILL'));
   const fl = ph.units.find(u => u.grace === 'flam');
   const consumed = new Array(ph.hits.length).fill(false);
   const h = pickResponse(ph.hits, consumed, fl.ms - 12);
@@ -79,3 +80,55 @@ for (const s of STAGES) {
   assert.equal(h.accent, true);
 }
 console.log('review cases ok');
+
+// 4段階・各6以上・合計24以上。最後は THE GAUNTLET（激ムズ）
+{
+  for (const L of LEVELS) assert.ok(STAGES.filter(s => s.level === L.id).length >= 6, L.id);
+  assert.ok(STAGES.length >= 24);
+  const last = STAGES[STAGES.length - 1];
+  assert.equal(last.name, 'THE GAUNTLET');
+  assert.equal(last.level, 'extreme');
+  assert.equal(new Set(STAGES.map(s => String(s.id))).size, STAGES.length);
+  // 段階ごとに BPM の幅が上がっていく
+  const range = (id) => STAGES.filter(s => s.level === id).map(s => s.bpm);
+  assert.ok(Math.max(...range('beginner')) <= Math.min(...range('extreme')));
+}
+console.log('levels ok');
+
+// 1周目の実プレイ指摘：32分を少し外しても MISS＋EXTRA の二重罰にしない
+{
+  const ph = compile(byName('THE GAUNTLET'));
+  const target = ph.units.find(u => u.div === '32nd' && u.good < 30 && u.i > 0);
+  const taps = [];
+  ph.units.forEach(u => { u.graces.forEach(g => taps.push({ ms: g.ms })); taps.push({ ms: u === target ? u.ms + 38 : u.ms }); });
+  taps.sort((a, b) => a.ms - b.ms);
+  const r = judge(ph, taps);
+  assert.equal(r.counts.extra, 0);
+  assert.equal(r.results.find(x => x.u === target).status, 'off');
+}
+// 装飾音つきの単位が、次の音の早押し（+42ms）を奪わない
+{
+  const ph = compile(byName('FLAM FILL'));
+  const fl = ph.units.find(u => u.pos === '1.3·1');
+  const nx = ph.units[fl.i + 1];
+  const taps = [];
+  ph.units.forEach(u => {
+    if (u === fl) { taps.push({ ms: u.ms - 25 }, { ms: u.ms + 2 }); return; }
+    if (u === nx) { taps.push({ ms: fl.ms + 42.5 }); return; }
+    u.graces.forEach(g => taps.push({ ms: g.ms })); taps.push({ ms: u.ms });
+  });
+  taps.sort((a, b) => a.ms - b.ms);
+  const r = judge(ph, taps);
+  // フラムは奪われない。次の音（96ms 早い）は許容幅の外なので MISS＋EXTRA でよい
+  assert.equal(r.results.find(x => x.u === fl).status, 'exact');
+}
+// ラフは前打音2つで満たす
+{
+  const ph = compile(byName('STREET CADENCE'));
+  const ru = ph.units.find(u => u.grace === 'ruff');
+  const taps = [];
+  ph.units.forEach(u => { const gs = u === ru ? u.graces.slice(1) : u.graces; gs.forEach(g => taps.push({ ms: g.ms })); taps.push({ ms: u.ms }); });
+  const r = judge(ph, taps);
+  assert.equal(r.results.find(x => x.u === ru).status, 'exact');
+}
+console.log('round1 cases ok');

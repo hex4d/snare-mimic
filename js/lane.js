@@ -7,7 +7,7 @@ export const C = {
   exact: '#3DDC84', off: '#FFB020', miss: '#FF453A', extra: '#38BDF8',
 };
 const MONO = '"IBM Plex Mono", ui-monospace, Menlo, monospace';
-const Y = { num: 13, bracket: 24, accent: 30, grace: 37, model: 44, you: 78, top: 20, bottom: 94 };
+const Y = { num: 13, bracket: 22, accent: 30, grace: 37, model: 44, you: 78, top: 20, bottom: 94 };
 
 function fit(canvas, h) {
   const dpr = Math.min(window.devicePixelRatio || 1, 3);
@@ -44,7 +44,8 @@ export function groups(ph) {
   const out = [];
   let cur = null;
   ph.units.forEach((u) => {
-    if (u.div && cur && cur.div === u.div && u.tick - cur.last.tick === cur.last.dur && Math.floor(u.tick / PPQ) === cur.beat) {
+    if (u.div && cur && cur.div === u.div && u.tick - cur.last.tick === cur.last.dur && Math.floor(u.tick / PPQ) === cur.beat
+      && (u.div !== 'triplet' || u.tick - cur.first.tick < 3 * u.dur)) {
       cur.last = u;
       cur.n++;
     } else {
@@ -87,7 +88,7 @@ export function drawLane(canvas, s) {
     const head = t % BAR === 0;
     g.fillStyle = head ? C.bar : C.beat;
     g.fillRect(x - (head ? 1 : 0.5), Y.top, head ? 2 : 1, Y.bottom - Y.top);
-    if (t < ph.totalTicks) {
+    if (t < ph.totalTicks && x >= ox - 1) {
       g.font = `700 12px ${MONO}`;
       g.fillStyle = head ? C.text : C.muted;
       g.fillText(String(((t % BAR) / PPQ) + 1), x + 4, Y.num);

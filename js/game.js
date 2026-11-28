@@ -1,4 +1,4 @@
-import { STAGES, compile, BAR, PASS_SCORE } from './phrases.js';
+import { STAGES, LEVELS, compile, BAR, PASS_SCORE } from './phrases.js';
 import { judge, pickResponse } from './judge.js';
 import { Snare } from './audio.js';
 import { drawLane, drawMinimap, windowStart, C } from './lane.js';
@@ -24,28 +24,60 @@ function show(id) {
   document.querySelectorAll('.screen').forEach((s) => s.classList.toggle('active', s.id === id));
 }
 const pad2 = (n) => String(n).padStart(2, '0');
+// 難易度の中での番号（1 始まり）と、その難易度のステージ数
+function inLevel(i) {
+  const ph = compiled[i];
+  const list = compiled.filter((p) => p.level === ph.level);
+  return { n: list.indexOf(ph) + 1, of: list.length, level: LEVELS.find((L) => L.id === ph.level) };
+}
 function badge(el, i) {
   const ph = compiled[i];
-  el.textContent = ph.final ? `FINAL ${pad2(i + 1)} / ${pad2(N)}` : `STAGE ${pad2(i + 1)} / ${pad2(N)}`;
+  const { n, of, level } = inLevel(i);
+  el.textContent = ph.final ? `FINAL ${level.short} ${pad2(n)} / ${pad2(of)}` : `${level.short} ${pad2(n)} / ${pad2(of)}`;
   el.classList.toggle('final', !!ph.final);
 }
 
-// ---- タイトル
+// ---- タイトル（難易度のタブ → その難易度のステージ）
 function renderTitle() {
+  let tabs = $('levels');
+  if (!tabs) {
+    tabs = document.createElement('div');
+    tabs.id = 'levels';
+    tabs.className = 'level-tabs';
+    $('pills').before(tabs);
+  }
+  const cur = compiled[sel].level;
+  tabs.innerHTML = '';
+  LEVELS.forEach((L) => {
+    const list = compiled.filter((p) => p.level === L.id);
+    const done = list.filter((p) => progress.cleared[p.id]).length;
+    const b = document.createElement('button');
+    b.className = 'level-tab' + (L.id === cur ? ' sel' : '') + (done === list.length ? ' done' : '');
+    b.dataset.level = L.id;
+    b.innerHTML = `<b>${L.label}</b><small>${done} / ${list.length}</small>`;
+    b.addEventListener('click', () => {
+      if (L.id === cur) return;
+      sel = compiled.findIndex((p) => p.level === L.id);
+      renderTitle();
+    });
+    tabs.appendChild(b);
+  });
   const pills = $('pills');
   pills.innerHTML = '';
+  pills.dataset.level = cur;
   compiled.forEach((ph, i) => {
+    if (ph.level !== cur) return;
     const b = document.createElement('button');
-    b.className = 'pill-btn' + (progress.cleared[ph.id] ? ' cleared' : '') + (i === sel ? ' sel' : '');
-    b.innerHTML = `<b>${pad2(i + 1)}</b><small>${ph.nBars} B</small>`;
+    b.className = 'pill-btn' + (progress.cleared[ph.id] ? ' cleared' : '') + (i === sel ? ' sel' : '') + (ph.final ? ' final' : '');
+    b.innerHTML = `<b>${pad2(inLevel(i).n)}</b><small>${ph.nBars} B</small>`;
     b.addEventListener('click', () => { sel = i; renderTitle(); });
     pills.appendChild(b);
   });
   const ph = compiled[sel];
-  const bars = `${ph.nBars} BAR${ph.nBars > 1 ? 'S' : ''}`;
-  const head = ph.final ? `<span class="fin">FINAL STAGE</span>` : `STAGE ${pad2(sel + 1)}`;
+  const { n, level } = inLevel(sel);
+  const head = ph.final ? `<span class="fin">FINAL</span>` : `${level.short} ${pad2(n)}`;
   const best = progress.best[ph.id] != null ? ` ｜ BEST ${progress.best[ph.id]}` : '';
-  $('band1').innerHTML = `${head} · ${ph.name} ｜ ${bars} ｜ BPM ${ph.bpm}${best}`;
+  $('band1').innerHTML = `${head} · ${ph.name} ｜ ${ph.nBars} B ｜ ${ph.bpm} BPM${best}`;
   $('band2').innerHTML = ph.tags.map((t) => `<span class="tag">${t}</span>`).join('');
 }
 
@@ -76,7 +108,7 @@ function startStage(i) {
   sel = i;
   const ph = compiled[i];
   const firstHit = ph.hits.length ? ph.hits[0].ms : 0;
-  run = { i, ph, taps: [], consumed: new Array(ph.hits.length).fill(false), phase: '', lastBeat: -1, lit: 0, minMs: Math.min(0, firstHit) - 90 };
+  run = { i, ph, taps: [], consumed: new Array(ph.hits.length).fill(false), phase: '', lastBeat: -1, lit: 0, minMs: Math.min(0, firstHit) - 60 };
   badge($('gameBadge'), i);
   $('metaBpm').textContent = ph.bpm;
   $('minimap').classList.toggle('hide', ph.nBars < 2);
@@ -175,7 +207,8 @@ function frame() {
     phase = 'countin-play';
     const k = Math.floor((vn - T.ci2) / beat);
     setHeading('count', 'GET READY', String(4 - Math.min(3, k)));
-    setPad(true, k < 3 ? 'READY' : 'TAP');
+    const liveSoon = (T.play - vn) * 1000 <= -r.minMs + 30;
+    setPad(liveSoon, liveSoon ? 'TAP' : 'READY');
     mode = 'play';
     nowMs = (vn - T.play) * 1000;
   } else if (vn < T.end + 0.25) {
@@ -228,15 +261,16 @@ padEl.addEventListener('pointerdown', (e) => {
   if (audio.ctx.state !== 'running') audio.ctx.resume();
   const now = audio.ctx.currentTime;
   const r = run;
-  const live = r && r.t && now - r.lat >= r.t.ci2 && now - r.lat < r.t.end;
+  const ms0 = r && r.t ? (now - r.lat - r.t.play) * 1000 : -Infinity;
+  const live = r && r.t && ms0 >= r.minMs - 30 && now - r.lat < r.t.end;
   if (!live) {
     audio.click(now, false, audio.bus, 0.12);
     fx.tap({ vel: 0, accent: false, ghost: false, grace: false, live: false, pad: padEl });
     return;
   }
-  const ms = (now - r.lat - r.t.play) * 1000;
+  const ms = ms0;
   // 近いフレーズの音を、その強弱で返す
-  const h = pickResponse(r.ph.hits, r.consumed, ms);
+  const h = ms >= r.minMs ? pickResponse(r.ph.hits, r.consumed, ms) : null;
   const vel = h ? h.vel : 0.62;
   const acc = h ? h.accent : false;
   audio.hit(now, vel, audio.bus, acc);
@@ -333,7 +367,7 @@ function renderList() {
       const { r } = row;
       let sub = '';
       if (r.graceNeed) {
-        const ok = r.graceHit === r.graceNeed && !r.graceAfter;
+        const ok = r.graceOk;
         sub = `<small class="${ok ? '' : 'bad'}">GRACE ${r.graceHit}/${r.graceNeed}${r.graceAfter ? ' · AFTER' : ''}</small>`;
       } else if (r.u.accent && r.u.type !== 'ACCENT') {
         sub = '<small>ACCENT</small>';
