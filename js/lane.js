@@ -7,7 +7,7 @@ export const C = {
   exact: '#3DDC84', off: '#FFB020', miss: '#FF453A', extra: '#38BDF8',
 };
 const MONO = '"IBM Plex Mono", ui-monospace, Menlo, monospace';
-const Y = { num: 13, bracket: 20, accent: 31, grace: 37, model: 44, you: 78, top: 20, bottom: 94 };
+const Y = { num: 11, bracket: 21, accent: 31, grace: 37, model: 44, you: 78, top: 20, bottom: 94 };
 
 function fit(canvas, h) {
   const dpr = Math.min(window.devicePixelRatio || 1, 3);
@@ -92,7 +92,7 @@ export function drawLane(canvas, s) {
       g.font = `700 12px ${MONO}`;
       g.fillStyle = head ? C.text : C.muted;
       g.fillText(String(((t % BAR) / PPQ) + 1), x + 4, Y.num);
-      if (head && ph.nBars > 1) {
+      if (head && ph.nBars > 1 && x < ox + dw - 24) {
         g.font = `700 9px ${MONO}`;
         g.fillStyle = C.dim;
         g.fillText(`B${t / BAR + 1}`, x + 16, Y.num + 1);

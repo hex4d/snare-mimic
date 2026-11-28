@@ -1,0 +1,1720 @@
+{
+  "profile": "normal",
+  "maxAttempts": 5,
+  "stages": [
+    {
+      "idx": 0,
+      "tag": "BEG 01",
+      "level": "beginner",
+      "pos": 1,
+      "id": "b1",
+      "name": "FIRST HIT",
+      "bpm": 80,
+      "nBars": 1,
+      "unitsCount": 6,
+      "hitsCount": 6,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 83,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 4,
+        "off": 2,
+        "miss": 0,
+        "extra": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10001,
+          "score": 83,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 4,
+            "off": 2,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": false,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": "b2",
+          "runLevel": "beginner",
+          "runName": "ROCK FILL"
+        }
+      }
+    },
+    {
+      "idx": 1,
+      "tag": "BEG 02",
+      "level": "beginner",
+      "pos": 2,
+      "id": "b2",
+      "name": "ROCK FILL",
+      "bpm": 84,
+      "nBars": 1,
+      "unitsCount": 9,
+      "hitsCount": 9,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 88,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 7,
+        "off": 2,
+        "miss": 0,
+        "extra": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10101,
+          "score": 88,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 7,
+            "off": 2,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": false,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": "b3",
+          "runLevel": "beginner",
+          "runName": "MARCH STEP"
+        }
+      }
+    },
+    {
+      "idx": 2,
+      "tag": "BEG 03",
+      "level": "beginner",
+      "pos": 3,
+      "id": "b3",
+      "name": "MARCH STEP",
+      "bpm": 88,
+      "nBars": 1,
+      "unitsCount": 9,
+      "hitsCount": 9,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 83,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 6,
+        "off": 3,
+        "miss": 0,
+        "extra": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10201,
+          "score": 83,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 6,
+            "off": 3,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": false,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": "b5",
+          "runLevel": "beginner",
+          "runName": "COUNT OFF"
+        }
+      }
+    },
+    {
+      "idx": 3,
+      "tag": "BEG 04",
+      "level": "beginner",
+      "pos": 4,
+      "id": "b5",
+      "name": "COUNT OFF",
+      "bpm": 92,
+      "nBars": 2,
+      "unitsCount": 20,
+      "hitsCount": 20,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 95,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 18,
+        "off": 2,
+        "miss": 0,
+        "extra": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10301,
+          "score": 95,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 18,
+            "off": 2,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": false,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": 1,
+          "runLevel": "beginner",
+          "runName": "BACKBEAT CALL"
+        }
+      }
+    },
+    {
+      "idx": 4,
+      "tag": "BEG 05",
+      "level": "beginner",
+      "pos": 5,
+      "id": 1,
+      "name": "BACKBEAT CALL",
+      "bpm": 96,
+      "nBars": 1,
+      "unitsCount": 7,
+      "hitsCount": 7,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 82,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 6,
+        "off": 0,
+        "miss": 1,
+        "extra": 1
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10401,
+          "score": 82,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 6,
+            "off": 0,
+            "miss": 1,
+            "extra": 1
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": false,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": "b6",
+          "runLevel": "beginner",
+          "runName": "SIXTEEN RUN"
+        }
+      }
+    },
+    {
+      "idx": 5,
+      "tag": "BEG 06",
+      "level": "beginner",
+      "pos": 6,
+      "id": "b6",
+      "name": "SIXTEEN RUN",
+      "bpm": 96,
+      "nBars": 2,
+      "unitsCount": 27,
+      "hitsCount": 27,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 90,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 22,
+        "off": 5,
+        "miss": 0,
+        "extra": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10501,
+          "score": 90,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 22,
+            "off": 5,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": true,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": "i1",
+          "runLevel": "intermediate",
+          "runName": "OFFBEAT"
+        }
+      }
+    },
+    {
+      "idx": 6,
+      "tag": "INT 01",
+      "level": "intermediate",
+      "pos": 1,
+      "id": "i1",
+      "name": "OFFBEAT",
+      "bpm": 100,
+      "nBars": 1,
+      "unitsCount": 5,
+      "hitsCount": 5,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 90,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 4,
+        "off": 1,
+        "miss": 0,
+        "extra": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10601,
+          "score": 90,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 4,
+            "off": 1,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": false,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": 2,
+          "runLevel": "intermediate",
+          "runName": "GHOST FUNK"
+        }
+      }
+    },
+    {
+      "idx": 7,
+      "tag": "INT 02",
+      "level": "intermediate",
+      "pos": 2,
+      "id": 2,
+      "name": "GHOST FUNK",
+      "bpm": 100,
+      "nBars": 2,
+      "unitsCount": 21,
+      "hitsCount": 21,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 86,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 16,
+        "off": 5,
+        "miss": 0,
+        "extra": 1
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10701,
+          "score": 86,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 16,
+            "off": 5,
+            "miss": 0,
+            "extra": 1
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": false,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": "i3",
+          "runLevel": "intermediate",
+          "runName": "DISPLACED THREES"
+        }
+      }
+    },
+    {
+      "idx": 8,
+      "tag": "INT 03",
+      "level": "intermediate",
+      "pos": 3,
+      "id": "i3",
+      "name": "DISPLACED THREES",
+      "bpm": 104,
+      "nBars": 2,
+      "unitsCount": 29,
+      "hitsCount": 29,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 91,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 25,
+        "off": 4,
+        "miss": 0,
+        "extra": 1
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10801,
+          "score": 91,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 25,
+            "off": 4,
+            "miss": 0,
+            "extra": 1
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": false,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": "i4",
+          "runLevel": "intermediate",
+          "runName": "SECOND LINE"
+        }
+      }
+    },
+    {
+      "idx": 9,
+      "tag": "INT 04",
+      "level": "intermediate",
+      "pos": 4,
+      "id": "i4",
+      "name": "SECOND LINE",
+      "bpm": 104,
+      "nBars": 2,
+      "unitsCount": 20,
+      "hitsCount": 20,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 88,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 18,
+        "off": 1,
+        "miss": 1,
+        "extra": 2
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10901,
+          "score": 88,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 18,
+            "off": 1,
+            "miss": 1,
+            "extra": 2
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": false,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": "i5",
+          "runLevel": "intermediate",
+          "runName": "STOP AND GO"
+        }
+      }
+    },
+    {
+      "idx": 10,
+      "tag": "INT 05",
+      "level": "intermediate",
+      "pos": 5,
+      "id": "i5",
+      "name": "STOP AND GO",
+      "bpm": 108,
+      "nBars": 2,
+      "unitsCount": 16,
+      "hitsCount": 16,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 90,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 13,
+        "off": 3,
+        "miss": 0,
+        "extra": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11001,
+          "score": 90,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 13,
+            "off": 3,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": false,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": "i6",
+          "runLevel": "intermediate",
+          "runName": "PUSH BEAT"
+        }
+      }
+    },
+    {
+      "idx": 11,
+      "tag": "INT 06",
+      "level": "intermediate",
+      "pos": 6,
+      "id": "i6",
+      "name": "PUSH BEAT",
+      "bpm": 112,
+      "nBars": 2,
+      "unitsCount": 21,
+      "hitsCount": 21,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 92,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 18,
+        "off": 3,
+        "miss": 0,
+        "extra": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11101,
+          "score": 92,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 18,
+            "off": 3,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": true,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": 3,
+          "runLevel": "advanced",
+          "runName": "TRIPLET ROLL"
+        }
+      }
+    },
+    {
+      "idx": 12,
+      "tag": "ADV 01",
+      "level": "advanced",
+      "pos": 1,
+      "id": 3,
+      "name": "TRIPLET ROLL",
+      "bpm": 104,
+      "nBars": 1,
+      "unitsCount": 14,
+      "hitsCount": 14,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 82,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 11,
+        "off": 2,
+        "miss": 1,
+        "extra": 1
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11201,
+          "score": 82,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 11,
+            "off": 2,
+            "miss": 1,
+            "extra": 1
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": false,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": 4,
+          "runLevel": "advanced",
+          "runName": "FLAM FILL"
+        }
+      }
+    },
+    {
+      "idx": 13,
+      "tag": "ADV 02",
+      "level": "advanced",
+      "pos": 2,
+      "id": 4,
+      "name": "FLAM FILL",
+      "bpm": 108,
+      "nBars": 1,
+      "unitsCount": 15,
+      "hitsCount": 18,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 83,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 11,
+        "off": 3,
+        "miss": 1,
+        "extra": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11301,
+          "score": 83,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 11,
+            "off": 3,
+            "miss": 1,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": false,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": "a5",
+          "runLevel": "advanced",
+          "runName": "LESSON 25"
+        }
+      }
+    },
+    {
+      "idx": 14,
+      "tag": "ADV 03",
+      "level": "advanced",
+      "pos": 3,
+      "id": "a5",
+      "name": "LESSON 25",
+      "bpm": 120,
+      "nBars": 2,
+      "unitsCount": 24,
+      "hitsCount": 33,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 71,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 12,
+        "off": 11,
+        "miss": 1,
+        "extra": 1
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11401,
+          "score": 71,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 12,
+            "off": 11,
+            "miss": 1,
+            "extra": 1
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": false,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": "a3",
+          "runLevel": "advanced",
+          "runName": "SWISS ARMY"
+        }
+      }
+    },
+    {
+      "idx": 15,
+      "tag": "ADV 04",
+      "level": "advanced",
+      "pos": 4,
+      "id": "a3",
+      "name": "SWISS ARMY",
+      "bpm": 112,
+      "nBars": 2,
+      "unitsCount": 31,
+      "hitsCount": 40,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 78,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 20,
+        "off": 10,
+        "miss": 1,
+        "extra": 2
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11501,
+          "score": 78,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 20,
+            "off": 10,
+            "miss": 1,
+            "extra": 2
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": false,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": 5,
+          "runLevel": "advanced",
+          "runName": "STREET CADENCE"
+        }
+      }
+    },
+    {
+      "idx": 16,
+      "tag": "ADV 05",
+      "level": "advanced",
+      "pos": 5,
+      "id": 5,
+      "name": "STREET CADENCE",
+      "bpm": 116,
+      "nBars": 4,
+      "unitsCount": 46,
+      "hitsCount": 63,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 90,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 37,
+        "off": 9,
+        "miss": 0,
+        "extra": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11601,
+          "score": 90,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 37,
+            "off": 9,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": false,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": 6,
+          "runLevel": "advanced",
+          "runName": "LINEAR BREAK"
+        }
+      }
+    },
+    {
+      "idx": 17,
+      "tag": "ADV 06",
+      "level": "advanced",
+      "pos": 6,
+      "id": 6,
+      "name": "LINEAR BREAK",
+      "bpm": 126,
+      "nBars": 2,
+      "unitsCount": 26,
+      "hitsCount": 30,
+      "passThreshold": 70,
+      "attemptsCount": 2,
+      "retriesCount": 1,
+      "passed": true,
+      "finalScore": 79,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 18,
+        "off": 6,
+        "miss": 2,
+        "extra": 1
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11701,
+          "score": 66,
+          "passed": false,
+          "pill": "NEED 70+",
+          "counts": {
+            "exact": 16,
+            "off": 5,
+            "miss": 5,
+            "extra": 3
+          },
+          "nextDisabled": true,
+          "nextClass": "btn ghost",
+          "retryClass": "btn primary"
+        },
+        {
+          "attempt": 2,
+          "seed": 11702,
+          "score": 79,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 18,
+            "off": 6,
+            "miss": 2,
+            "extra": 1
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": true,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": "x1",
+          "runLevel": "extreme",
+          "runName": "MACHINE GUN"
+        }
+      }
+    },
+    {
+      "idx": 18,
+      "tag": "EXT 01",
+      "level": "extreme",
+      "pos": 1,
+      "id": "x1",
+      "name": "MACHINE GUN",
+      "bpm": 132,
+      "nBars": 2,
+      "unitsCount": 34,
+      "hitsCount": 35,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 75,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 22,
+        "off": 7,
+        "miss": 5,
+        "extra": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11801,
+          "score": 75,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 22,
+            "off": 7,
+            "miss": 5,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": false,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": "x3",
+          "runLevel": "extreme",
+          "runName": "GHOST RIOT"
+        }
+      }
+    },
+    {
+      "idx": 19,
+      "tag": "EXT 02",
+      "level": "extreme",
+      "pos": 2,
+      "id": "x3",
+      "name": "GHOST RIOT",
+      "bpm": 144,
+      "nBars": 2,
+      "unitsCount": 27,
+      "hitsCount": 27,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 85,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 21,
+        "off": 5,
+        "miss": 1,
+        "extra": 1
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11901,
+          "score": 85,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 21,
+            "off": 5,
+            "miss": 1,
+            "extra": 1
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": false,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": "x2",
+          "runLevel": "extreme",
+          "runName": "DRUM CORPS"
+        }
+      }
+    },
+    {
+      "idx": 20,
+      "tag": "EXT 03",
+      "level": "extreme",
+      "pos": 3,
+      "id": "x2",
+      "name": "DRUM CORPS",
+      "bpm": 138,
+      "nBars": 4,
+      "unitsCount": 55,
+      "hitsCount": 66,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 82,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 40,
+        "off": 12,
+        "miss": 3,
+        "extra": 1
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 12001,
+          "score": 82,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 40,
+            "off": 12,
+            "miss": 3,
+            "extra": 1
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": false,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": "x4",
+          "runLevel": "extreme",
+          "runName": "TRIPLET STORM"
+        }
+      }
+    },
+    {
+      "idx": 21,
+      "tag": "EXT 04",
+      "level": "extreme",
+      "pos": 4,
+      "id": "x4",
+      "name": "TRIPLET STORM",
+      "bpm": 150,
+      "nBars": 2,
+      "unitsCount": 39,
+      "hitsCount": 43,
+      "passThreshold": 70,
+      "attemptsCount": 5,
+      "retriesCount": 4,
+      "passed": false,
+      "finalScore": 58,
+      "finalPill": "NEED 70+",
+      "finalCounts": {
+        "exact": 16,
+        "off": 14,
+        "miss": 9,
+        "extra": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 12101,
+          "score": 64,
+          "passed": false,
+          "pill": "NEED 70+",
+          "counts": {
+            "exact": 18,
+            "off": 15,
+            "miss": 6,
+            "extra": 1
+          },
+          "nextDisabled": true,
+          "nextClass": "btn ghost",
+          "retryClass": "btn primary"
+        },
+        {
+          "attempt": 2,
+          "seed": 12102,
+          "score": 53,
+          "passed": false,
+          "pill": "NEED 70+",
+          "counts": {
+            "exact": 17,
+            "off": 9,
+            "miss": 13,
+            "extra": 2
+          },
+          "nextDisabled": true,
+          "nextClass": "btn ghost",
+          "retryClass": "btn primary"
+        },
+        {
+          "attempt": 3,
+          "seed": 12103,
+          "score": 66,
+          "passed": false,
+          "pill": "NEED 70+",
+          "counts": {
+            "exact": 23,
+            "off": 7,
+            "miss": 9,
+            "extra": 1
+          },
+          "nextDisabled": true,
+          "nextClass": "btn ghost",
+          "retryClass": "btn primary"
+        },
+        {
+          "attempt": 4,
+          "seed": 12104,
+          "score": 64,
+          "passed": false,
+          "pill": "NEED 70+",
+          "counts": {
+            "exact": 20,
+            "off": 11,
+            "miss": 8,
+            "extra": 1
+          },
+          "nextDisabled": true,
+          "nextClass": "btn ghost",
+          "retryClass": "btn primary"
+        },
+        {
+          "attempt": 5,
+          "seed": 12105,
+          "score": 58,
+          "passed": false,
+          "pill": "NEED 70+",
+          "counts": {
+            "exact": 16,
+            "off": 14,
+            "miss": 9,
+            "extra": 0
+          },
+          "nextDisabled": true,
+          "nextClass": "btn ghost",
+          "retryClass": "btn primary"
+        }
+      ],
+      "navToNext": {
+        "method": "homeBtn2 (nextBtn disabled)",
+        "isTierBoundary": false
+      }
+    },
+    {
+      "idx": 22,
+      "tag": "EXT 05",
+      "level": "extreme",
+      "pos": 5,
+      "id": "x5",
+      "name": "BLAST CHAMBER",
+      "bpm": 152,
+      "nBars": 4,
+      "unitsCount": 57,
+      "hitsCount": 60,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 80,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 39,
+        "off": 14,
+        "miss": 4,
+        "extra": 1
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 12201,
+          "score": 80,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 39,
+            "off": 14,
+            "miss": 4,
+            "extra": 1
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": false,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": 7,
+          "runLevel": "extreme",
+          "runName": "THE GAUNTLET"
+        }
+      }
+    },
+    {
+      "idx": 23,
+      "tag": "EXT 06",
+      "level": "extreme",
+      "pos": 6,
+      "id": 7,
+      "name": "THE GAUNTLET",
+      "bpm": 144,
+      "nBars": 8,
+      "unitsCount": 112,
+      "hitsCount": 130,
+      "passThreshold": 80,
+      "attemptsCount": 3,
+      "retriesCount": 2,
+      "passed": true,
+      "finalScore": 80,
+      "finalPill": "ALL CLEAR",
+      "finalCounts": {
+        "exact": 80,
+        "off": 22,
+        "miss": 10,
+        "extra": 1
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 12301,
+          "score": 75,
+          "passed": false,
+          "pill": "NEED 80+",
+          "counts": {
+            "exact": 71,
+            "off": 31,
+            "miss": 10,
+            "extra": 4
+          },
+          "nextDisabled": true,
+          "nextClass": "btn ghost",
+          "retryClass": "btn primary"
+        },
+        {
+          "attempt": 2,
+          "seed": 12302,
+          "score": 67,
+          "passed": false,
+          "pill": "NEED 80+",
+          "counts": {
+            "exact": 57,
+            "off": 41,
+            "miss": 14,
+            "extra": 6
+          },
+          "nextDisabled": true,
+          "nextClass": "btn ghost",
+          "retryClass": "btn primary"
+        },
+        {
+          "attempt": 3,
+          "seed": 12303,
+          "score": 80,
+          "passed": true,
+          "pill": "ALL CLEAR",
+          "counts": {
+            "exact": 80,
+            "off": 22,
+            "miss": 10,
+            "extra": 1
+          },
+          "nextDisabled": false,
+          "nextClass": "btn primary",
+          "retryClass": "btn ghost"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "isTierBoundary": true,
+        "stateAfterNext": {
+          "playActive": true,
+          "titleActive": false,
+          "runId": "b1",
+          "runLevel": "beginner",
+          "runName": "FIRST HIT"
+        }
+      }
+    },
+    {
+      "idx": 24,
+      "tag": "SON 01",
+      "level": "song",
+      "pos": 1,
+      "id": "song-shining-star",
+      "name": "SHINING STAR",
+      "bpm": 158,
+      "nBars": 16,
+      "unitsCount": 39,
+      "hitsCount": 39,
+      "passThreshold": 85,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 90,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 32,
+        "off": 7,
+        "miss": 0,
+        "extra": 1
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 12401,
+          "score": 90,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 32,
+            "off": 7,
+            "miss": 0,
+            "extra": 1
+          },
+          "nextDisabled": true,
+          "nextClass": "btn ghost",
+          "retryClass": "btn primary"
+        }
+      ],
+      "navToNext": {
+        "method": "homeBtn2 (end of run)",
+        "nextDisabled": true
+      }
+    }
+  ],
+  "tierTransitions": [
+    {
+      "from": "BEG 06",
+      "to": "intermediate",
+      "via": "nextBtn",
+      "stateAfterNext": {
+        "playActive": true,
+        "titleActive": false,
+        "runId": "i1",
+        "runLevel": "intermediate",
+        "runName": "OFFBEAT"
+      }
+    },
+    {
+      "from": "INT 06",
+      "to": "advanced",
+      "via": "nextBtn",
+      "stateAfterNext": {
+        "playActive": true,
+        "titleActive": false,
+        "runId": 3,
+        "runLevel": "advanced",
+        "runName": "TRIPLET ROLL"
+      }
+    },
+    {
+      "from": "ADV 06",
+      "to": "extreme",
+      "via": "nextBtn",
+      "stateAfterNext": {
+        "playActive": true,
+        "titleActive": false,
+        "runId": "x1",
+        "runLevel": "extreme",
+        "runName": "MACHINE GUN"
+      }
+    },
+    {
+      "from": "EXT 06",
+      "to": "song",
+      "via": "nextBtn",
+      "stateAfterNext": {
+        "playActive": true,
+        "titleActive": false,
+        "runId": "b1",
+        "runLevel": "beginner",
+        "runName": "FIRST HIT"
+      }
+    }
+  ],
+  "errs": [],
+  "titleAfter": {
+    "beginner": {
+      "tierProgress": [
+        {
+          "level": "beginner",
+          "text": "BEGINNER6 / 6"
+        },
+        {
+          "level": "intermediate",
+          "text": "INTERMEDIATE6 / 6"
+        },
+        {
+          "level": "advanced",
+          "text": "ADVANCED6 / 6"
+        },
+        {
+          "level": "extreme",
+          "text": "EXTREME5 / 6"
+        },
+        {
+          "level": "song",
+          "text": "SONG1 / 1"
+        }
+      ],
+      "songStateText": "READY · SHORT 版（同梱）",
+      "pills": [
+        {
+          "text": "011 B",
+          "className": "pill-btn cleared sel"
+        },
+        {
+          "text": "021 B",
+          "className": "pill-btn cleared"
+        },
+        {
+          "text": "031 B",
+          "className": "pill-btn cleared"
+        },
+        {
+          "text": "042 B",
+          "className": "pill-btn cleared"
+        },
+        {
+          "text": "051 B",
+          "className": "pill-btn cleared"
+        },
+        {
+          "text": "062 B",
+          "className": "pill-btn cleared"
+        }
+      ]
+    },
+    "intermediate": {
+      "tierProgress": [
+        {
+          "level": "beginner",
+          "text": "BEGINNER6 / 6"
+        },
+        {
+          "level": "intermediate",
+          "text": "INTERMEDIATE6 / 6"
+        },
+        {
+          "level": "advanced",
+          "text": "ADVANCED6 / 6"
+        },
+        {
+          "level": "extreme",
+          "text": "EXTREME5 / 6"
+        },
+        {
+          "level": "song",
+          "text": "SONG1 / 1"
+        }
+      ],
+      "songStateText": "READY · SHORT 版（同梱）",
+      "pills": [
+        {
+          "text": "011 B",
+          "className": "pill-btn cleared sel"
+        },
+        {
+          "text": "022 B",
+          "className": "pill-btn cleared"
+        },
+        {
+          "text": "032 B",
+          "className": "pill-btn cleared"
+        },
+        {
+          "text": "042 B",
+          "className": "pill-btn cleared"
+        },
+        {
+          "text": "052 B",
+          "className": "pill-btn cleared"
+        },
+        {
+          "text": "062 B",
+          "className": "pill-btn cleared"
+        }
+      ]
+    },
+    "advanced": {
+      "tierProgress": [
+        {
+          "level": "beginner",
+          "text": "BEGINNER6 / 6"
+        },
+        {
+          "level": "intermediate",
+          "text": "INTERMEDIATE6 / 6"
+        },
+        {
+          "level": "advanced",
+          "text": "ADVANCED6 / 6"
+        },
+        {
+          "level": "extreme",
+          "text": "EXTREME5 / 6"
+        },
+        {
+          "level": "song",
+          "text": "SONG1 / 1"
+        }
+      ],
+      "songStateText": "READY · SHORT 版（同梱）",
+      "pills": [
+        {
+          "text": "011 B",
+          "className": "pill-btn cleared sel"
+        },
+        {
+          "text": "021 B",
+          "className": "pill-btn cleared"
+        },
+        {
+          "text": "032 B",
+          "className": "pill-btn cleared"
+        },
+        {
+          "text": "042 B",
+          "className": "pill-btn cleared"
+        },
+        {
+          "text": "054 B",
+          "className": "pill-btn cleared"
+        },
+        {
+          "text": "062 B",
+          "className": "pill-btn cleared"
+        }
+      ]
+    },
+    "extreme": {
+      "tierProgress": [
+        {
+          "level": "beginner",
+          "text": "BEGINNER6 / 6"
+        },
+        {
+          "level": "intermediate",
+          "text": "INTERMEDIATE6 / 6"
+        },
+        {
+          "level": "advanced",
+          "text": "ADVANCED6 / 6"
+        },
+        {
+          "level": "extreme",
+          "text": "EXTREME5 / 6"
+        },
+        {
+          "level": "song",
+          "text": "SONG1 / 1"
+        }
+      ],
+      "songStateText": "READY · SHORT 版（同梱）",
+      "pills": [
+        {
+          "text": "012 B",
+          "className": "pill-btn cleared sel"
+        },
+        {
+          "text": "022 B",
+          "className": "pill-btn cleared"
+        },
+        {
+          "text": "034 B",
+          "className": "pill-btn cleared"
+        },
+        {
+          "text": "042 B",
+          "className": "pill-btn"
+        },
+        {
+          "text": "054 B",
+          "className": "pill-btn cleared"
+        },
+        {
+          "text": "068 B",
+          "className": "pill-btn cleared final"
+        }
+      ]
+    },
+    "song": {
+      "tierProgress": [
+        {
+          "level": "beginner",
+          "text": "BEGINNER6 / 6"
+        },
+        {
+          "level": "intermediate",
+          "text": "INTERMEDIATE6 / 6"
+        },
+        {
+          "level": "advanced",
+          "text": "ADVANCED6 / 6"
+        },
+        {
+          "level": "extreme",
+          "text": "EXTREME5 / 6"
+        },
+        {
+          "level": "song",
+          "text": "SONG1 / 1"
+        }
+      ],
+      "songStateText": "READY · SHORT 版（同梱）",
+      "pills": [
+        {
+          "text": "0116 B",
+          "className": "pill-btn cleared sel"
+        }
+      ]
+    }
+  },
+  "localStorage": {
+    "snare-mimic-v1": "{\"cleared\":{\"1\":true,\"2\":true,\"3\":true,\"4\":true,\"5\":true,\"6\":true,\"7\":true,\"b1\":true,\"b2\":true,\"b3\":true,\"b5\":true,\"b6\":true,\"i1\":true,\"i3\":true,\"i4\":true,\"i5\":true,\"i6\":true,\"a5\":true,\"a3\":true,\"x1\":true,\"x3\":true,\"x2\":true,\"x5\":true,\"song-shining-star\":true},\"best\":{\"1\":82,\"2\":86,\"3\":82,\"4\":83,\"5\":90,\"6\":79,\"7\":80,\"b1\":83,\"b2\":88,\"b3\":83,\"b5\":95,\"b6\":90,\"i1\":90,\"i3\":91,\"i4\":88,\"i5\":90,\"i6\":92,\"a5\":71,\"a3\":78,\"x1\":75,\"x3\":85,\"x2\":82,\"x4\":66,\"x5\":80,\"song-shining-star\":90}}"
+  }
+}

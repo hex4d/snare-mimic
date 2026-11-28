@@ -212,3 +212,17 @@ console.log('round2 cases ok');
   assert.ok(judge(ph, taps).score >= 90);
 }
 console.log('round3 cases ok');
+
+// 実プレイ4周目：速い音の直後の長い音は、遅い側の幅を狭めない
+{
+  const ph = compile(byName('TRIPLET STORM'));
+  const u = ph.units.find((v, k) => k > 0 && v.dur >= 240 && ph.units[k - 1].dur <= 60);
+  assert.ok(u, 'case exists');
+  assert.ok(u.late.exact >= 30 && u.early.exact < 20, JSON.stringify([u.early, u.late]));
+  const taps = ph.units.map(v => ({ ms: v.ms + (v === u ? 27 : 0) }));
+  const graceTaps = []; ph.units.forEach(v => v.graces.forEach(g => graceTaps.push({ ms: g.ms })));
+  const r = judge(ph, [...taps, ...graceTaps].sort((a, b) => a.ms - b.ms));
+  assert.equal(r.results.find(x => x.u === u).status, 'exact');
+  assert.equal(byName('TRIPLET STORM').bpm, 136);
+}
+console.log('round4 cases ok');

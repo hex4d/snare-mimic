@@ -153,8 +153,8 @@ export const STAGES = [
       'FA16 n16 n16 FA16 | n16 n16 FA8 | n32 n32 n16 A16 n16 | n32 n32 n16 A8',
       'RA8 n8 | A16 n16 n16 A16 | n16 A16 n16 A16 | FA8 A8',
     ] },
-  { id: 'x4', level: 'extreme', name: 'TRIPLET STORM', bpm: 150,
-    note: '150 BPM の16分3連。アクセントが拍をまたいで移動する。',
+  { id: 'x4', level: 'extreme', name: 'TRIPLET STORM', bpm: 136,
+    note: '136 BPM の16分3連。アクセントが拍をまたいで移動する。',
     bars: [
       'A24 n24 n24 A24 n24 n24 | n24 A24 n24 n24 A24 n24 | n24 n24 A24 n24 n24 A24 | r16 FA16 A8',
       'A24 n24 n24 n24 n24 n24 | A24 n24 n24 n24 n24 n24 | n32 n32 n32 n32 A8 | RA8 A8',
@@ -254,15 +254,23 @@ export function compile(stage) {
     }
   });
 
-  // 判定の許容幅：EXACT ±35ms・OFF ±90ms を上限に、隣の音との間の半分に収める。
+  // 判定の許容幅：EXACT ±35ms・OFF ±90ms を上限に、隣の音との間の半分に収める（早い側・遅い側で別に）。
   units.forEach((u, i) => {
     const gp = i ? u.ms - units[i - 1].ms : 1e9;
     const gn = i < units.length - 1 ? units[i + 1].ms - u.ms : 1e9;
-    const g = Math.min(gp, gn);
-    u.exact = Math.min(35, g * 0.32);
-    u.good = Math.max(u.exact, Math.min(90, g * 0.5));
-    // 許容幅の外でも OFF として拾う幅：55ms。まばらな音（隣まで遠い）は 120ms まで広げる
-    u.loose = Math.max(u.good, 55, Math.min(120, g * 0.32));
+    // 早い側は前の音との間、遅い側は次の音との間で決める（速い音の直後の長い音が、遅い側まで狭くならないように）
+    const side = (g) => {
+      const exact = Math.min(35, g * 0.32);
+      const good = Math.max(exact, Math.min(90, g * 0.5));
+      // 許容幅の外でも OFF として拾う幅：55ms。まばらな音（隣まで遠い）は 120ms まで広げる
+      const loose = Math.max(good, 55, Math.min(120, g * 0.32));
+      return { exact, good, loose };
+    };
+    u.early = side(gp);
+    u.late = side(gn);
+    u.exact = Math.min(u.early.exact, u.late.exact);
+    u.good = Math.min(u.early.good, u.late.good);
+    u.loose = Math.min(u.early.loose, u.late.loose);
   });
 
   // 叩いたときに返す音の候補（本体と装飾音を時刻順に並べる）

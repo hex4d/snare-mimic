@@ -1,0 +1,366 @@
+{
+  "skilledExtremeAndSong": [
+    {
+      "label": "EXT 01",
+      "name": "MACHINE GUN",
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 92,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 29,
+        "off": 5,
+        "miss": 0,
+        "extra": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 20001,
+          "score": 92,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 29,
+            "off": 5,
+            "miss": 0,
+            "extra": 0
+          }
+        }
+      ]
+    },
+    {
+      "label": "EXT 02",
+      "name": "GHOST RIOT",
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 98,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 26,
+        "off": 1,
+        "miss": 0,
+        "extra": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 20101,
+          "score": 98,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 26,
+            "off": 1,
+            "miss": 0,
+            "extra": 0
+          }
+        }
+      ]
+    },
+    {
+      "label": "EXT 03",
+      "name": "DRUM CORPS",
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 93,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 49,
+        "off": 5,
+        "miss": 1,
+        "extra": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 20201,
+          "score": 93,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 49,
+            "off": 5,
+            "miss": 1,
+            "extra": 0
+          }
+        }
+      ]
+    },
+    {
+      "label": "EXT 04",
+      "name": "TRIPLET STORM",
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 92,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 33,
+        "off": 6,
+        "miss": 0,
+        "extra": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 20301,
+          "score": 92,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 33,
+            "off": 6,
+            "miss": 0,
+            "extra": 0
+          }
+        }
+      ]
+    },
+    {
+      "label": "EXT 05",
+      "name": "BLAST CHAMBER",
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 98,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 55,
+        "off": 2,
+        "miss": 0,
+        "extra": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 20401,
+          "score": 98,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 55,
+            "off": 2,
+            "miss": 0,
+            "extra": 0
+          }
+        }
+      ]
+    },
+    {
+      "label": "EXT 06",
+      "name": "THE GAUNTLET",
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 95,
+      "finalPill": "ALL CLEAR",
+      "finalCounts": {
+        "exact": 103,
+        "off": 7,
+        "miss": 2,
+        "extra": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 20501,
+          "score": 95,
+          "passed": true,
+          "pill": "ALL CLEAR",
+          "counts": {
+            "exact": 103,
+            "off": 7,
+            "miss": 2,
+            "extra": 0
+          }
+        }
+      ]
+    },
+    {
+      "label": "SONG",
+      "name": "SHINING STAR",
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 100,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 39,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 20601,
+          "score": 100,
+          "passed": true,
+          "pill": "CLEARED",
+          "counts": {
+            "exact": 39,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          }
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "songTabStateAfterPlay": "READY · SHORT 版（同梱）",
+    "gauntlet79": {
+      "id": 7,
+      "level": "extreme",
+      "name": "THE GAUNTLET",
+      "score": 79,
+      "passed": false,
+      "passThreshold": 80,
+      "counts": {
+        "exact": 89,
+        "off": 0,
+        "miss": 23,
+        "extra": 0
+      },
+      "pill": "NEED 80+",
+      "totals": "✓ EXACT 89△ OFF 0× MISS 23+ EXTRA 0",
+      "nextDisabled": true
+    },
+    "gauntlet82": {
+      "id": 7,
+      "level": "extreme",
+      "name": "THE GAUNTLET",
+      "score": 83,
+      "passed": true,
+      "passThreshold": 80,
+      "counts": {
+        "exact": 93,
+        "off": 0,
+        "miss": 19,
+        "extra": 0
+      },
+      "pill": "ALL CLEAR",
+      "totals": "✓ EXACT 93△ OFF 0× MISS 19+ EXTRA 0",
+      "nextDisabled": false
+    },
+    "songBackbeatOnly31": {
+      "id": "song-shining-star",
+      "level": "song",
+      "name": "SHINING STAR",
+      "score": 79,
+      "passed": false,
+      "passThreshold": 85,
+      "counts": {
+        "exact": 31,
+        "off": 0,
+        "miss": 8,
+        "extra": 0
+      },
+      "pill": "NEED 85+",
+      "totals": "✓ EXACT 31△ OFF 0× MISS 8+ EXTRA 0",
+      "nextDisabled": true
+    },
+    "songExact": {
+      "id": "song-shining-star",
+      "level": "song",
+      "name": "SHINING STAR",
+      "score": 100,
+      "passed": true,
+      "passThreshold": 85,
+      "counts": {
+        "exact": 39,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "pill": "CLEARED",
+      "totals": "✓ EXACT 39△ OFF 0× MISS 0+ EXTRA 0",
+      "nextDisabled": true
+    },
+    "beg01OneExtra": {
+      "id": "b1",
+      "level": "beginner",
+      "name": "FIRST HIT",
+      "score": 96,
+      "passed": true,
+      "passThreshold": 70,
+      "counts": {
+        "exact": 6,
+        "off": 0,
+        "miss": 0,
+        "extra": 1
+      },
+      "pill": "CLEARED",
+      "totals": "✓ EXACT 6△ OFF 0× MISS 0+ EXTRA 1",
+      "nextDisabled": false
+    },
+    "beg01TwoExtra": {
+      "id": "b1",
+      "level": "beginner",
+      "name": "FIRST HIT",
+      "score": 93,
+      "passed": true,
+      "passThreshold": 70,
+      "counts": {
+        "exact": 6,
+        "off": 0,
+        "miss": 0,
+        "extra": 2
+      },
+      "pill": "CLEARED",
+      "totals": "✓ EXACT 6△ OFF 0× MISS 0+ EXTRA 2",
+      "nextDisabled": false
+    },
+    "int01OneExtra": {
+      "id": "i1",
+      "level": "intermediate",
+      "name": "OFFBEAT",
+      "score": 96,
+      "passed": true,
+      "passThreshold": 70,
+      "counts": {
+        "exact": 5,
+        "off": 0,
+        "miss": 0,
+        "extra": 1
+      },
+      "pill": "CLEARED",
+      "totals": "✓ EXACT 5△ OFF 0× MISS 0+ EXTRA 1",
+      "nextDisabled": false
+    },
+    "beg01BeginnerSeed1001": {
+      "id": "b1",
+      "level": "beginner",
+      "name": "FIRST HIT",
+      "score": 66,
+      "passed": false,
+      "passThreshold": 70,
+      "counts": {
+        "exact": 2,
+        "off": 4,
+        "miss": 0,
+        "extra": 0
+      },
+      "pill": "NEED 70+",
+      "totals": "✓ EXACT 2△ OFF 4× MISS 0+ EXTRA 0",
+      "nextDisabled": true
+    }
+  },
+  "viewportSE": {
+    "titleScroll": {
+      "innerH": 667,
+      "scrollH": 667,
+      "innerW": 375,
+      "scrollW": 375
+    },
+    "songTitleScroll": {
+      "innerH": 667,
+      "scrollH": 667
+    }
+  },
+  "errs": []
+}

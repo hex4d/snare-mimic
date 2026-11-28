@@ -21,7 +21,9 @@ const LOOSE = 55; // 許容幅の外でも、この ms までは OFF として�
 
 export function judge(ph, taps, upToMs = Infinity) {
   const finalJudge = upToMs === Infinity;
-  const reachOf = (u) => u.loose || Math.max(u.good, LOOSE);
+  // 打撃が早いか遅いかで、その側の幅を使う
+  const sideOf = (u, d) => (d < 0 ? u.early : u.late) || { exact: u.exact, good: u.good, loose: u.loose || Math.max(u.good, LOOSE) };
+  const reachOf = (u) => (u.late ? u.late.loose : u.loose || Math.max(u.good, LOOSE));
   const units = ph.units.filter((u) => u.ms + reachOf(u) <= upToMs);
   const n = units.length;
   // 途中経過では、いまの時刻までの打撃を扱う（まだ閉じていない単位の近くの打撃は、下で EXTRA から外す）
@@ -42,12 +44,12 @@ export function judge(ph, taps, upToMs = Infinity) {
       if (i < n) {
         if (c + COST_MISS < dp[(i + 1) * W + j]) { dp[(i + 1) * W + j] = c + COST_MISS; how[(i + 1) * W + j] = 1; }
         const u = units[i];
-        const reach = reachOf(u);
         const g = u.graces.length;
         const span = Math.max(90, g * 45 + 40);
         for (let k = 0; k <= g && j + k < m; k++) {
           const mt = T[j + k];
           const d = Math.abs(mt - u.ms);
+          const reach = sideOf(u, mt - u.ms).loose;
           if (k > 0) {
             if (mt - T[j] > span) break;
             // 前打音は本体の目標時刻より前に始まり、打撃の間隔は 18ms 以上（同時の二重タップを前打音にしない）
@@ -103,7 +105,7 @@ export function judge(ph, taps, upToMs = Infinity) {
   results.forEach((r) => {
     if (r.tap < 0) return;
     r.graceOk = r.graceHit >= graceNeeded(r.u) && !r.graceAfter;
-    r.status = Math.abs(r.delta) <= r.u.exact && r.graceOk ? 'exact' : 'off';
+    r.status = Math.abs(r.delta) <= sideOf(r.u, r.delta).exact && r.graceOk ? 'exact' : 'off';
   });
 
   // 余計な打撃。途中経過では、まだ閉じていない単位の近くの打撃は数えない
@@ -113,7 +115,7 @@ export function judge(ph, taps, upToMs = Infinity) {
     const t = taps[jj];
     if (!finalJudge) {
       if (t.ms + 100 > upToMs) return;
-      const open = ph.units.some((u) => u.ms + u.good > upToMs && Math.abs(t.ms - u.ms) <= u.good + 150);
+      const open = ph.units.some((u) => u.ms + reachOf(u) > upToMs && Math.abs(t.ms - u.ms) <= reachOf(u) + 150);
       if (open) return;
     }
     extras.push(jj);

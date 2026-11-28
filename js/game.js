@@ -190,7 +190,7 @@ function startStage(i) {
   const firstHit = ph.hits.length ? ph.hits[0].ms : 0;
   const first = ph.units[0];
   // 叩き始めてよい時刻：先頭に前打音があればその手前、なければ1拍目の許容幅（60〜90ms）
-  const minMs = first && first.graces.length ? firstHit - 60 : -Math.max(60, Math.min(90, first ? first.good : 60));
+  const minMs = first && first.graces.length ? firstHit - 60 : -Math.max(60, Math.min(90, first ? first.early.good : 60));
   run = { i, ph, taps: [], consumed: new Array(ph.hits.length).fill(false), phase: '', lastBeat: -1, lit: 0, minMs };
   badge($('gameBadge'), i);
   $('metaBpm').textContent = ph.bpm;
@@ -423,8 +423,9 @@ padEl.addEventListener('pointerdown', (e) => {
   const deltaMs = near ? ms - near.ms : null;
   let verdict = 'extra';
   if (h && h.grace) verdict = 'grace';
-  else if (near && Math.abs(deltaMs) <= near.exact) verdict = 'exact';
-  else if (near && Math.abs(deltaMs) <= Math.max(near.good, 55)) verdict = 'off';
+  const sideW = near ? (deltaMs < 0 ? near.early : near.late) : null;
+  if (verdict === 'grace') { /* そのまま */ } else if (sideW && Math.abs(deltaMs) <= sideW.exact) verdict = 'exact';
+  else if (sideW && Math.abs(deltaMs) <= sideW.loose) verdict = 'off';
   fx.tap({ vel, accent: acc, ghost: !!(u && !h.grace && u.ghost), grace: !!(h && h.grace), live: true, pad: padEl, verdict, deltaMs });
 });
 padEl.addEventListener('contextmenu', (e) => e.preventDefault());
@@ -466,7 +467,8 @@ function showResult() {
   const nextBtn = $('nextBtn');
   const retryBtn = $('retryBtn');
   if (allClear) {
-    nextBtn.textContent = 'PLAY AGAIN';
+    // 24ステージを終えたら、曲モードへ案内する
+    nextBtn.textContent = 'NEXT: SONG';
     nextBtn.disabled = false;
   } else {
     nextBtn.textContent = 'NEXT';
@@ -570,7 +572,7 @@ $('nextBar').addEventListener('click', () => { if (res && res.bar < res.ph.nBars
 $('retryBtn').addEventListener('click', () => { if (res) startStage(res.i); });
 $('nextBtn').addEventListener('click', () => {
   if (!res) return;
-  if (res.passed && res.ph.final) startStage(0);
+  if (res.passed && res.ph.final) { const k = compiled.findIndex((p) => p.song); if (k >= 0) startStage(k); }
   else if (res.i < N - 1) startStage(res.i + 1);
 });
 
