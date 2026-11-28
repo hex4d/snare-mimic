@@ -1,92 +1,123 @@
 // タップ列とフレーズを、時刻の近さで突き合わせる。
 // 判定の単位は「本体＋装飾音」。装飾音は本体の直前のタップとして数える。
+// 許容幅：EXACT は単位ごとの exact、OFF は good まで。good の外でも 55ms 以内なら OFF として拾う。
 // taps: [{ms}]（演奏開始からの ms、時刻順）
 // upToMs: この時刻までに許容幅が閉じた単位だけを判定する（プレイ中の途中経過用）。
-export const POINTS = { exact: 100, off: 60, miss: 0 };
+export const POINTS = { exact: 100, off: 50, miss: 0 };
 export const EXTRA_PENALTY = 40;
 
+// ラフ（前打音3つ）は、1パッドの指打ちに合わせて2つ以上で満たしたことにする
+export function graceNeeded(u) {
+  return u.grace === 'ruff' ? Math.min(2, u.graces.length) : u.graces.length;
+}
+
+// 打撃と単位を、順番を保ったまま全体で最も無理のない対応にする（動的計画法）。
+// 1つずつ前から決めると、32分のように隣と 50ms しか離れていない所で
+// 「次の音に近い打撃」を奪い合い、MISS と EXTRA の二重罰が起きるため。
+const COST_MISS = 100;
+const COST_EXTRA = 60;
+const COST_GRACE = 15;
+const LOOSE = 55; // 許容幅の外でも、この ms までは OFF として拾う
+
 export function judge(ph, taps, upToMs = Infinity) {
-  const used = new Array(taps.length).fill(false);
-  const results = [];
-  let prevMainMs = -Infinity;
+  const finalJudge = upToMs === Infinity;
+  const units = ph.units.filter((u) => u.ms + u.good <= upToMs);
+  const n = units.length;
+  const reachOf = (u) => Math.max(u.good, LOOSE);
+  // 途中経過では、まだ閉じていない単位に属しうる打撃は扱わない
+  const lastReach = n ? units[n - 1].ms + reachOf(units[n - 1]) : -Infinity;
+  const idx = [];
+  taps.forEach((t, j) => { if (finalJudge || t.ms <= lastReach) idx.push(j); });
+  const m = idx.length;
+  const T = idx.map((j) => taps[j].ms);
 
-  for (const u of ph.units) {
-    if (u.ms + u.good > upToMs) break;
-    // 次の単位（装飾音を含む）のほうが近い打撃は、この単位では使わない
-    const nxt = ph.units[u.i + 1];
-    const nextTimes = nxt ? [...nxt.graces.map((g) => g.ms), nxt.ms] : [];
-    const closerToNext = (ms) => nextTimes.some((t) => Math.abs(ms - t) < Math.abs(ms - u.ms));
-    const r = { u, status: 'miss', delta: null, tap: -1, graceNeed: u.graces.length, graceHit: 0, graceAfter: false, graceTaps: [] };
-
-    let best = -1;
-    let bd = Infinity;
-    for (let j = 0; j < taps.length; j++) {
-      if (used[j]) continue;
-      const d = Math.abs(taps[j].ms - u.ms);
-      if (d <= u.good && d < bd && !closerToNext(taps[j].ms)) { bd = d; best = j; }
-    }
-
-    if (best >= 0) {
-      // 装飾音つきは、固まって叩かれたタップの最後を本体とみなす
-      if (u.graces.length) {
-        for (let j = best + 1; j < taps.length; j++) {
-          if (used[j]) continue;
-          if (taps[j].ms - taps[best].ms > 60) break;
-          if (closerToNext(taps[j].ms)) break;
-          if (Math.abs(taps[j].ms - u.ms) <= u.good) best = j;
+  const W = m + 1;
+  const dp = new Float64Array((n + 1) * W).fill(Infinity);
+  const how = new Int8Array((n + 1) * W); // 0: 打撃を余計とする 1: 単位を MISS 2+k: 前打音 k 個＋本体で対応
+  dp[0] = 0;
+  for (let i = 0; i <= n; i++) {
+    for (let j = 0; j <= m; j++) {
+      const c = dp[i * W + j];
+      if (c === Infinity) continue;
+      if (j < m && c + COST_EXTRA < dp[i * W + j + 1]) { dp[i * W + j + 1] = c + COST_EXTRA; how[i * W + j + 1] = 0; }
+      if (i < n) {
+        if (c + COST_MISS < dp[(i + 1) * W + j]) { dp[(i + 1) * W + j] = c + COST_MISS; how[(i + 1) * W + j] = 1; }
+        const u = units[i];
+        const reach = reachOf(u);
+        const g = u.graces.length;
+        const span = Math.max(90, g * 45 + 40);
+        for (let k = 0; k <= g && j + k < m; k++) {
+          const mt = T[j + k];
+          const d = Math.abs(mt - u.ms);
+          if (d > reach) continue;
+          if (k > 0 && mt - T[j] > span) break;
+          const cost = c + (d / reach) * 50 + (graceNeeded(u) > k ? (graceNeeded(u) - k) * COST_GRACE : 0);
+          const at = (i + 1) * W + j + k + 1;
+          if (cost < dp[at]) { dp[at] = cost; how[at] = 2 + k; }
         }
       }
-      used[best] = true;
-      r.tap = best;
-      const mt = taps[best].ms;
-      r.delta = mt - u.ms;
-
-      if (u.graces.length) {
-        const span = Math.max(90, u.graces.length * 45 + 40);
-        for (let j = best - 1; j >= 0 && r.graceHit < u.graces.length; j--) {
-          const t = taps[j];
-          if (mt - t.ms > span || t.ms <= prevMainMs) break;
-          if (used[j]) continue;
-          used[j] = true;
-          r.graceHit++;
-          r.graceTaps.push(j);
-        }
-        if (r.graceHit < u.graces.length) {
-          for (let j = best + 1; j < taps.length; j++) {
-            const t = taps[j];
-            if (t.ms - mt > 60) break;
-            if (used[j]) continue;
-            if (nxt && Math.abs(t.ms - nxt.ms) <= nxt.good) continue;
-            used[j] = true;
-            r.graceAfter = true;
-            r.graceTaps.push(j);
-            break;
-          }
-        }
-      }
-      r.status = Math.abs(r.delta) <= u.exact && r.graceHit === u.graces.length ? 'exact' : 'off';
-      prevMainMs = mt;
     }
-    results.push(r);
   }
 
+  // 後ろからたどる
+  const results = new Array(n);
+  const usedLocal = new Array(m).fill(false);
+  const extraLocal = [];
+  let i = n;
+  let j = m;
+  while (i > 0 || j > 0) {
+    const h = how[i * W + j];
+    if (i === 0 || (j > 0 && h === 0)) { extraLocal.push(j - 1); j--; continue; }
+    const u = units[i - 1];
+    const r = { u, status: 'miss', delta: null, tap: -1, graceNeed: u.graces.length, graceHit: 0, graceAfter: false, graceTaps: [], graceOk: false };
+    if (h === 1) { i--; results[i] = r; continue; }
+    const k = h - 2;
+    const main = j - 1;
+    r.tap = idx[main];
+    r.delta = T[main] - u.ms;
+    for (let q = 1; q <= k; q++) { r.graceTaps.push(idx[main - q]); usedLocal[main - q] = true; }
+    usedLocal[main] = true;
+    r.graceHit = k;
+    results[i - 1] = r;
+    i--;
+    j -= k + 1;
+  }
+
+  // 前打音が足りない単位で、本体の直後 60ms 以内に余計な打撃があれば「後ろに来た前打音」とみなす
+  const extraSet = new Set(extraLocal);
+  results.forEach((r) => {
+    if (r.tap < 0 || r.graceHit >= graceNeeded(r.u)) return;
+    const mt = taps[r.tap].ms;
+    for (const q of [...extraSet].sort((a, b) => a - b)) {
+      const t = T[q];
+      if (t > mt && t - mt <= 60) { extraSet.delete(q); r.graceAfter = true; r.graceTaps.push(idx[q]); break; }
+    }
+  });
+
+  results.forEach((r) => {
+    if (r.tap < 0) return;
+    r.graceOk = r.graceHit >= graceNeeded(r.u) && !r.graceAfter;
+    r.status = Math.abs(r.delta) <= r.u.exact && r.graceOk ? 'exact' : 'off';
+  });
+
+  // 余計な打撃。途中経過では、まだ閉じていない単位の近くの打撃は数えない
   const extras = [];
-  const finalJudge = upToMs === Infinity;
-  taps.forEach((t, j) => {
-    if (used[j]) return;
+  [...extraSet].sort((a, b) => a - b).forEach((q) => {
+    const jj = idx[q];
+    const t = taps[jj];
     if (!finalJudge) {
       if (t.ms + 100 > upToMs) return;
       const open = ph.units.some((u) => u.ms + u.good > upToMs && Math.abs(t.ms - u.ms) <= u.good + 150);
       if (open) return;
     }
-    extras.push(j);
+    extras.push(jj);
   });
 
   const counts = { exact: 0, off: 0, miss: 0, extra: extras.length };
   results.forEach((r) => counts[r.status]++);
-  const n = ph.units.length;
+  const total = ph.units.length;
   const raw = counts.exact * POINTS.exact + counts.off * POINTS.off - counts.extra * EXTRA_PENALTY;
-  let score = Math.max(0, Math.min(100, Math.floor((raw / (n * 100)) * 100)));
+  let score = Math.max(0, Math.min(100, Math.floor((raw / (total * 100)) * 100)));
   if (score === 100 && (counts.off || counts.miss || counts.extra)) score = 99;
   return { results, extras, counts, score };
 }

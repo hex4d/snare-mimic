@@ -1,7 +1,13 @@
-// game.js から届く表示用の通知。音源と判定の時計はコアが管理する。
-// phase(name, { stage, final, bpm, bars }), beat({ index, barHead, mode })
-// modelHit({ vel, accent, ghost, grace }), tap({ vel, accent, ghost, grace, live, pad })
-// result({ score, passed, final, allClear, counts })
+// 演出のフック。見た目・演出のトラックがここ（と style.css）を作り込む。
+// コア（game.js）は下の関数を呼ぶだけで、判定・音・進行には影響しない。
+//
+//   phase(name, info)  画面の段階が変わった。name: 'title' | 'countin-listen' | 'listen' | 'countin-play' | 'play' | 'result'
+//                      info: { stage, final, bpm, bars }
+//   beat(info)         拍の頭（お手本・プレイ中）。{ index, barHead, mode: 'listen'|'play' }
+//   modelHit(info)     お手本の音が鳴った。{ vel, accent, ghost, grace }
+//   tap(info)          プレイヤーが叩いた。{ vel, accent, ghost, grace, live, pad, verdict, deltaMs }（live=false は叩けない時間）
+//                      verdict はその場の目安：'exact' | 'off' | 'extra' | 'grace'（確定の判定は結果で出る）。deltaMs は近い本体とのずれ（+ は遅い）
+//   result(info)       結果が出た。{ score, passed, final, allClear, counts }
 const game = document.getElementById('game');
 const resultScreen = document.getElementById('result');
 const lamps = document.getElementById('beatLamps').children;
