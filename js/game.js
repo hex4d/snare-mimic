@@ -102,7 +102,7 @@ function renderSongPanel(ph) {
   start.disabled = !a && !pend;
   panel.innerHTML = `
     <div class="song-title">${ph.title}<small>${ph.credit}（${ph.detail}）</small></div>
-    <div class="song-state">${a ? `READY · ${a.version.key} 版` : pend ? 'READY · SHORT 版（同梱）' : songAudio.tried ? '曲の音源を読み込むと遊べる' : 'LOADING…'}</div>
+    <div class="song-state">${a ? `READY · ${a.version.key} 版${a.bundled ? '（同梱）' : ''}` : pend ? 'READY · SHORT 版（同梱）' : songAudio.tried ? '曲の音源を読み込むと遊べる' : 'LOADING…'}</div>
     <div class="song-actions">
       <label class="song-load">LOAD MP3<input type="file" accept="audio/*,.mp3,.ogg,.m4a" id="songFile"></label>
       <a class="song-get" href="${ph.page}" target="_blank" rel="noopener">魔王魂で入手</a>
@@ -124,13 +124,13 @@ function renderSongPanel(ph) {
   if (!a && !songAudio.tried) tryBundled(ph);
 }
 
-async function loadSong(ph, arrayBuffer) {
+async function loadSong(ph, arrayBuffer, bundled = false) {
   if (!audio.ctx) await audio.unlock();
   const buffer = await audio.ctx.decodeAudioData(arrayBuffer);
   const version = ph.versions.find((v) => Math.abs(v.dur - buffer.duration) < 1.5);
   const fmt = (sec) => `${Math.floor(sec / 60)}:${String(Math.round(sec % 60)).padStart(2, '0')}`;
   if (!version) throw new Error(`長さ ${buffer.duration.toFixed(1)} 秒の音源には対応していない。曲ページの ${ph.versions.map((v) => `${v.key} 版（約${fmt(v.dur)}）`).join('か')} を選んでほしい。`);
-  songAudio[ph.id] = { buffer, version };
+  songAudio[ph.id] = { buffer, version, bundled: !!bundled };
 }
 
 async function tryBundled(ph) {
@@ -155,7 +155,7 @@ $('startBtn').addEventListener('click', async () => {
   if (ph.song && !songAudio[ph.id] && songAudio.pending) {
     const { buf } = songAudio.pending;
     songAudio.pending = null;
-    try { await loadSong(ph, buf); } catch (e) {
+    try { await loadSong(ph, buf, true); } catch (e) {
       renderTitle();
       $('songErr').textContent = `同梱の音源を読めなかった（${e.message}）。LOAD MP3 で読み込んでほしい。`;
       return;

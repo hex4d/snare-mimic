@@ -200,3 +200,15 @@ console.log('review2 cases ok');
   assert.equal(h.accent, true); assert.equal(h.ms, 0);
 }
 console.log('round2 cases ok');
+
+// 実プレイ3周目：最終と曲モードの合格点、少ない打数のステージの余計な打撃
+{
+  assert.equal(byName('THE GAUNTLET').pass, 80);
+  const song = compile(SONGS[0]);
+  const backbeatOnly = song.units.filter(u => u.accent && u.tick % 480 === 0 && [1, 3].includes(u.beat)).map(u => ({ ms: u.ms }));
+  assert.ok(judge(song, backbeatOnly).score < SONGS[0].pass, 'バックビートだけでは合格しない');
+  const ph = compile(byName('FIRST HIT'));
+  const taps = [...ph.units.map(u => ({ ms: u.ms })), { ms: 700 }].sort((a, b) => a.ms - b.ms);
+  assert.ok(judge(ph, taps).score >= 90);
+}
+console.log('round3 cases ok');

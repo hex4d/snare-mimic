@@ -1,0 +1,1995 @@
+{
+  "report": {
+    "normal": {
+      "runData": {
+        "t": {
+          "ci1": 0.4741496598639455,
+          "listen": 5.0311607180917965,
+          "ci2": 5.0311607180917965,
+          "play": 6.5501480598639485,
+          "end": 31.07394552821838
+        },
+        "lat": 0.03560997732426304,
+        "minMs": -90,
+        "songFrom": 29.645292399999995,
+        "ph": {
+          "id": "song-shining-star",
+          "bpm": 158,
+          "nBars": 16,
+          "durMs": 24303.79746835443,
+          "bar0Sec": 0.7843,
+          "beatSec": 0.3797499,
+          "leadInBars": 4,
+          "versions": [
+            {
+              "key": "SHORT",
+              "dur": 94.43,
+              "chorusBar": 23
+            },
+            {
+              "key": "FULL",
+              "dur": 276.56,
+              "chorusBar": 37
+            }
+          ]
+        }
+      },
+      "syncLog": [
+        {
+          "label": "leadin_b1",
+          "ctxTime": 0.592108843537415,
+          "phase": "countin-listen",
+          "metaBar": "BAR 1 / 16",
+          "hSmall": "シャイニングスター · 音楽：魔王魂",
+          "hBig": "LEAD IN",
+          "padClass": "pad",
+          "padLabel": "WAIT",
+          "songPosSec": 29.7633,
+          "analysisBarFrom0": 19.078,
+          "analysisBeatFromPlay": -15.689,
+          "verdict": null,
+          "tapsLen": 0
+        },
+        {
+          "label": "leadin_b3",
+          "ctxTime": 3.564263038548753,
+          "phase": "countin-listen",
+          "metaBar": "BAR 1 / 16",
+          "hSmall": "シャイニングスター · 音楽：魔王魂",
+          "hBig": "LEAD IN",
+          "padClass": "pad",
+          "padLabel": "WAIT",
+          "songPosSec": 32.7354,
+          "analysisBarFrom0": 21.034,
+          "analysisBeatFromPlay": -7.863,
+          "verdict": null,
+          "tapsLen": 0
+        },
+        {
+          "label": "getready_b4",
+          "ctxTime": 6.211337868480726,
+          "phase": "countin-play",
+          "metaBar": "BAR 1 / 16",
+          "hSmall": "GET READY",
+          "hBig": "1",
+          "padClass": "pad",
+          "padLabel": "READY",
+          "songPosSec": 35.3825,
+          "analysisBarFrom0": 22.777,
+          "analysisBeatFromPlay": -0.892,
+          "verdict": null,
+          "tapsLen": 0
+        },
+        {
+          "label": "bar1_b2",
+          "ctxTime": 6.9543764172335605,
+          "phase": "play",
+          "metaBar": "BAR 1 / 16",
+          "hSmall": "",
+          "hBig": "YOUR TURN.",
+          "padClass": "pad live",
+          "padLabel": "TAP",
+          "songPosSec": 36.1255,
+          "analysisBarFrom0": 23.266,
+          "analysisBeatFromPlay": 1.064,
+          "verdict": null,
+          "tapsLen": 0
+        },
+        {
+          "label": "bar4_b1",
+          "ctxTime": 11.133968253968254,
+          "phase": "play",
+          "metaBar": "BAR 3 / 16",
+          "hSmall": "",
+          "hBig": "YOUR TURN.",
+          "padClass": "pad live",
+          "padLabel": "TAP",
+          "songPosSec": 40.3051,
+          "analysisBarFrom0": 26.018,
+          "analysisBeatFromPlay": 12.071,
+          "verdict": "✓ EXACT",
+          "tapsLen": 6
+        },
+        {
+          "label": "bar7_b4",
+          "ctxTime": 16.84607709750567,
+          "phase": "play",
+          "metaBar": "BAR 7 / 16",
+          "hSmall": "",
+          "hBig": "YOUR TURN.",
+          "padClass": "pad live",
+          "padLabel": "TAP",
+          "songPosSec": 46.0172,
+          "analysisBarFrom0": 29.778,
+          "analysisBeatFromPlay": 27.112,
+          "verdict": "✓ EXACT",
+          "tapsLen": 14
+        },
+        {
+          "label": "bar8_b4",
+          "ctxTime": 18.5643537414966,
+          "phase": "play",
+          "metaBar": "BAR 8 / 16",
+          "hSmall": "",
+          "hBig": "YOUR TURN.",
+          "padClass": "pad live",
+          "padLabel": "TAP",
+          "songPosSec": 47.7355,
+          "analysisBarFrom0": 30.909,
+          "analysisBeatFromPlay": 31.637,
+          "verdict": "✓ EXACT",
+          "tapsLen": 17
+        },
+        {
+          "label": "bar11_b2",
+          "ctxTime": 22.16344671201814,
+          "phase": "play",
+          "metaBar": "BAR 11 / 16",
+          "hSmall": "",
+          "hBig": "YOUR TURN.",
+          "padClass": "pad live",
+          "padLabel": "TAP",
+          "songPosSec": 51.3346,
+          "analysisBarFrom0": 33.279,
+          "analysisBeatFromPlay": 41.115,
+          "verdict": "✓ EXACT",
+          "tapsLen": 24
+        },
+        {
+          "label": "bar12_b3",
+          "ctxTime": 24.067482993197277,
+          "phase": "play",
+          "metaBar": "BAR 12 / 16",
+          "hSmall": "",
+          "hBig": "YOUR TURN.",
+          "padClass": "pad live",
+          "padLabel": "TAP",
+          "songPosSec": 53.2386,
+          "analysisBarFrom0": 34.532,
+          "analysisBeatFromPlay": 46.129,
+          "verdict": "✓ EXACT",
+          "tapsLen": 28
+        },
+        {
+          "label": "bar16_b4",
+          "ctxTime": 30.708390022675736,
+          "phase": "play",
+          "metaBar": "BAR 16 / 16",
+          "hSmall": "",
+          "hBig": "YOUR TURN.",
+          "padClass": "pad live",
+          "padLabel": "TAP",
+          "songPosSec": 59.8795,
+          "analysisBarFrom0": 38.904,
+          "analysisBeatFromPlay": 63.616,
+          "verdict": "✓ EXACT",
+          "tapsLen": 38
+        }
+      ],
+      "res": {
+        "score": 82,
+        "passed": true,
+        "counts": {
+          "exact": 25,
+          "off": 14,
+          "miss": 0,
+          "extra": 0
+        },
+        "pill": "CLEARED",
+        "totals": "✓ EXACT 25△ OFF 14× MISS 0+ EXTRA 0",
+        "nextDisabled": true,
+        "retryClass": "btn primary",
+        "retryText": "RETRY",
+        "tapsCount": 39,
+        "results": [
+          {
+            "pos": "1.2",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 58.5
+          },
+          {
+            "pos": "1.4",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 65.3
+          },
+          {
+            "pos": "2.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 25.6
+          },
+          {
+            "pos": "2.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 32.4
+          },
+          {
+            "pos": "3.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 15.9
+          },
+          {
+            "pos": "3.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 22.7
+          },
+          {
+            "pos": "4.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 29.5
+          },
+          {
+            "pos": "4.4",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 36.2
+          },
+          {
+            "pos": "5.2",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 43
+          },
+          {
+            "pos": "5.4",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 49.8
+          },
+          {
+            "pos": "6.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 33.3
+          },
+          {
+            "pos": "6.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -6.4
+          },
+          {
+            "pos": "7.2",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 46.8
+          },
+          {
+            "pos": "7.4·1",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -16.1
+          },
+          {
+            "pos": "7.4·2",
+            "type": "NOTE",
+            "status": "off",
+            "delta": 49.5
+          },
+          {
+            "pos": "8.2",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 37.1
+          },
+          {
+            "pos": "8.3",
+            "type": "NOTE",
+            "status": "exact",
+            "delta": 5.7
+          },
+          {
+            "pos": "8.4·1",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 39.8
+          },
+          {
+            "pos": "8.4·2",
+            "type": "NOTE",
+            "status": "exact",
+            "delta": -8.7
+          },
+          {
+            "pos": "9.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 4.2
+          },
+          {
+            "pos": "9.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -12.2
+          },
+          {
+            "pos": "10.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -5.5
+          },
+          {
+            "pos": "10.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 1.3
+          },
+          {
+            "pos": "11.2·1",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -15.2
+          },
+          {
+            "pos": "11.2·2",
+            "type": "NOTE",
+            "status": "exact",
+            "delta": 27.2
+          },
+          {
+            "pos": "11.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -8.4
+          },
+          {
+            "pos": "12.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -1.6
+          },
+          {
+            "pos": "12.3",
+            "type": "NOTE",
+            "status": "exact",
+            "delta": 13.4
+          },
+          {
+            "pos": "12.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 5.1
+          },
+          {
+            "pos": "13.2",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 35.1
+          },
+          {
+            "pos": "13.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -4.5
+          },
+          {
+            "pos": "14.2",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 48.7
+          },
+          {
+            "pos": "14.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 32.2
+          },
+          {
+            "pos": "15.2",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 62.2
+          },
+          {
+            "pos": "15.4",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 45.7
+          },
+          {
+            "pos": "16.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 6.1
+          },
+          {
+            "pos": "16.3",
+            "type": "NOTE",
+            "status": "off",
+            "delta": 44.3
+          },
+          {
+            "pos": "16.4·1",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -10.4
+          },
+          {
+            "pos": "16.4·2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 11.6
+          }
+        ],
+        "extras": []
+      }
+    },
+    "noteTimingAudit": [
+      {
+        "i": 0,
+        "pos": "1.2",
+        "type": "ACCENT",
+        "ms": 379.75,
+        "songSec": 36.101,
+        "shortBar": 23,
+        "beatInBar": 1,
+        "sixteenthSlot": 4,
+        "gridDeltaMs": -0.01
+      },
+      {
+        "i": 1,
+        "pos": "1.4",
+        "type": "ACCENT",
+        "ms": 1139.24,
+        "songSec": 36.8605,
+        "shortBar": 23,
+        "beatInBar": 3,
+        "sixteenthSlot": 12,
+        "gridDeltaMs": -0.02
+      },
+      {
+        "i": 2,
+        "pos": "2.2",
+        "type": "ACCENT",
+        "ms": 1898.73,
+        "songSec": 37.62,
+        "shortBar": 24,
+        "beatInBar": 1,
+        "sixteenthSlot": 4,
+        "gridDeltaMs": -0.03
+      },
+      {
+        "i": 3,
+        "pos": "2.4",
+        "type": "ACCENT",
+        "ms": 2658.23,
+        "songSec": 38.3795,
+        "shortBar": 24,
+        "beatInBar": 3,
+        "sixteenthSlot": 12,
+        "gridDeltaMs": -0.03
+      },
+      {
+        "i": 4,
+        "pos": "3.2",
+        "type": "ACCENT",
+        "ms": 3417.72,
+        "songSec": 39.139,
+        "shortBar": 25,
+        "beatInBar": 1,
+        "sixteenthSlot": 4,
+        "gridDeltaMs": -0.04
+      },
+      {
+        "i": 5,
+        "pos": "3.4",
+        "type": "ACCENT",
+        "ms": 4177.22,
+        "songSec": 39.8985,
+        "shortBar": 25,
+        "beatInBar": 3,
+        "sixteenthSlot": 12,
+        "gridDeltaMs": -0.04
+      },
+      {
+        "i": 6,
+        "pos": "4.2",
+        "type": "ACCENT",
+        "ms": 4936.71,
+        "songSec": 40.658,
+        "shortBar": 26,
+        "beatInBar": 1,
+        "sixteenthSlot": 4,
+        "gridDeltaMs": -0.05
+      },
+      {
+        "i": 7,
+        "pos": "4.4",
+        "type": "ACCENT",
+        "ms": 5696.2,
+        "songSec": 41.4175,
+        "shortBar": 26,
+        "beatInBar": 3,
+        "sixteenthSlot": 12,
+        "gridDeltaMs": -0.06
+      },
+      {
+        "i": 8,
+        "pos": "5.2",
+        "type": "ACCENT",
+        "ms": 6455.7,
+        "songSec": 42.177,
+        "shortBar": 27,
+        "beatInBar": 1,
+        "sixteenthSlot": 4,
+        "gridDeltaMs": -0.06
+      },
+      {
+        "i": 9,
+        "pos": "5.4",
+        "type": "ACCENT",
+        "ms": 7215.19,
+        "songSec": 42.9365,
+        "shortBar": 27,
+        "beatInBar": 3,
+        "sixteenthSlot": 12,
+        "gridDeltaMs": -0.07
+      },
+      {
+        "i": 10,
+        "pos": "6.2",
+        "type": "ACCENT",
+        "ms": 7974.68,
+        "songSec": 43.696,
+        "shortBar": 28,
+        "beatInBar": 1,
+        "sixteenthSlot": 4,
+        "gridDeltaMs": -0.08
+      },
+      {
+        "i": 11,
+        "pos": "6.4",
+        "type": "ACCENT",
+        "ms": 8734.18,
+        "songSec": 44.4555,
+        "shortBar": 28,
+        "beatInBar": 3,
+        "sixteenthSlot": 12,
+        "gridDeltaMs": -0.08
+      },
+      {
+        "i": 12,
+        "pos": "7.2",
+        "type": "ACCENT",
+        "ms": 9493.67,
+        "songSec": 45.215,
+        "shortBar": 29,
+        "beatInBar": 1,
+        "sixteenthSlot": 4,
+        "gridDeltaMs": -0.09
+      },
+      {
+        "i": 13,
+        "pos": "7.4·1",
+        "type": "ACCENT",
+        "ms": 10253.16,
+        "songSec": 45.9745,
+        "shortBar": 29,
+        "beatInBar": 3,
+        "sixteenthSlot": 12,
+        "gridDeltaMs": -0.09
+      },
+      {
+        "i": 14,
+        "pos": "7.4·2",
+        "type": "NOTE",
+        "ms": 10443.04,
+        "songSec": 46.1643,
+        "shortBar": 29,
+        "beatInBar": 3.5,
+        "sixteenthSlot": 14,
+        "gridDeltaMs": -0.1
+      },
+      {
+        "i": 15,
+        "pos": "8.2",
+        "type": "ACCENT",
+        "ms": 11012.66,
+        "songSec": 46.7339,
+        "shortBar": 30,
+        "beatInBar": 1,
+        "sixteenthSlot": 4,
+        "gridDeltaMs": -0.1
+      },
+      {
+        "i": 16,
+        "pos": "8.3",
+        "type": "NOTE",
+        "ms": 11392.41,
+        "songSec": 47.1137,
+        "shortBar": 30,
+        "beatInBar": 2,
+        "sixteenthSlot": 8,
+        "gridDeltaMs": -0.1
+      },
+      {
+        "i": 17,
+        "pos": "8.4·1",
+        "type": "ACCENT",
+        "ms": 11962.03,
+        "songSec": 47.6833,
+        "shortBar": 30,
+        "beatInBar": 3.5,
+        "sixteenthSlot": 14,
+        "gridDeltaMs": -0.11
+      },
+      {
+        "i": 18,
+        "pos": "8.4·2",
+        "type": "NOTE",
+        "ms": 12056.96,
+        "songSec": 47.7783,
+        "shortBar": 30,
+        "beatInBar": 3.75,
+        "sixteenthSlot": 15,
+        "gridDeltaMs": -0.11
+      },
+      {
+        "i": 19,
+        "pos": "9.2",
+        "type": "ACCENT",
+        "ms": 12531.65,
+        "songSec": 48.2529,
+        "shortBar": 31,
+        "beatInBar": 1,
+        "sixteenthSlot": 4,
+        "gridDeltaMs": -0.11
+      },
+      {
+        "i": 20,
+        "pos": "9.4",
+        "type": "ACCENT",
+        "ms": 13291.14,
+        "songSec": 49.0124,
+        "shortBar": 31,
+        "beatInBar": 3,
+        "sixteenthSlot": 12,
+        "gridDeltaMs": -0.12
+      },
+      {
+        "i": 21,
+        "pos": "10.2",
+        "type": "ACCENT",
+        "ms": 14050.63,
+        "songSec": 49.7719,
+        "shortBar": 32,
+        "beatInBar": 1,
+        "sixteenthSlot": 4,
+        "gridDeltaMs": -0.13
+      },
+      {
+        "i": 22,
+        "pos": "10.4",
+        "type": "ACCENT",
+        "ms": 14810.13,
+        "songSec": 50.5314,
+        "shortBar": 32,
+        "beatInBar": 3,
+        "sixteenthSlot": 12,
+        "gridDeltaMs": -0.13
+      },
+      {
+        "i": 23,
+        "pos": "11.2·1",
+        "type": "ACCENT",
+        "ms": 15569.62,
+        "songSec": 51.2909,
+        "shortBar": 33,
+        "beatInBar": 1,
+        "sixteenthSlot": 4,
+        "gridDeltaMs": -0.14
+      },
+      {
+        "i": 24,
+        "pos": "11.2·2",
+        "type": "NOTE",
+        "ms": 15759.49,
+        "songSec": 51.4808,
+        "shortBar": 33,
+        "beatInBar": 1.5,
+        "sixteenthSlot": 6,
+        "gridDeltaMs": -0.14
+      },
+      {
+        "i": 25,
+        "pos": "11.4",
+        "type": "ACCENT",
+        "ms": 16329.11,
+        "songSec": 52.0504,
+        "shortBar": 33,
+        "beatInBar": 3,
+        "sixteenthSlot": 12,
+        "gridDeltaMs": -0.15
+      },
+      {
+        "i": 26,
+        "pos": "12.2",
+        "type": "ACCENT",
+        "ms": 17088.61,
+        "songSec": 52.8099,
+        "shortBar": 34,
+        "beatInBar": 1,
+        "sixteenthSlot": 4,
+        "gridDeltaMs": -0.15
+      },
+      {
+        "i": 27,
+        "pos": "12.3",
+        "type": "NOTE",
+        "ms": 17468.35,
+        "songSec": 53.1896,
+        "shortBar": 34,
+        "beatInBar": 2,
+        "sixteenthSlot": 8,
+        "gridDeltaMs": -0.15
+      },
+      {
+        "i": 28,
+        "pos": "12.4",
+        "type": "ACCENT",
+        "ms": 17848.1,
+        "songSec": 53.5694,
+        "shortBar": 34,
+        "beatInBar": 3,
+        "sixteenthSlot": 12,
+        "gridDeltaMs": -0.16
+      },
+      {
+        "i": 29,
+        "pos": "13.2",
+        "type": "ACCENT",
+        "ms": 18607.59,
+        "songSec": 54.3289,
+        "shortBar": 35,
+        "beatInBar": 1,
+        "sixteenthSlot": 4,
+        "gridDeltaMs": -0.16
+      },
+      {
+        "i": 30,
+        "pos": "13.4",
+        "type": "ACCENT",
+        "ms": 19367.09,
+        "songSec": 55.0884,
+        "shortBar": 35,
+        "beatInBar": 3,
+        "sixteenthSlot": 12,
+        "gridDeltaMs": -0.17
+      },
+      {
+        "i": 31,
+        "pos": "14.2",
+        "type": "ACCENT",
+        "ms": 20126.58,
+        "songSec": 55.8479,
+        "shortBar": 36,
+        "beatInBar": 1,
+        "sixteenthSlot": 4,
+        "gridDeltaMs": -0.18
+      },
+      {
+        "i": 32,
+        "pos": "14.4",
+        "type": "ACCENT",
+        "ms": 20886.08,
+        "songSec": 56.6074,
+        "shortBar": 36,
+        "beatInBar": 3,
+        "sixteenthSlot": 12,
+        "gridDeltaMs": -0.18
+      },
+      {
+        "i": 33,
+        "pos": "15.2",
+        "type": "ACCENT",
+        "ms": 21645.57,
+        "songSec": 57.3669,
+        "shortBar": 37,
+        "beatInBar": 1,
+        "sixteenthSlot": 4,
+        "gridDeltaMs": -0.19
+      },
+      {
+        "i": 34,
+        "pos": "15.4",
+        "type": "ACCENT",
+        "ms": 22405.06,
+        "songSec": 58.1264,
+        "shortBar": 37,
+        "beatInBar": 2.999,
+        "sixteenthSlot": 12,
+        "gridDeltaMs": -0.2
+      },
+      {
+        "i": 35,
+        "pos": "16.2",
+        "type": "ACCENT",
+        "ms": 23164.56,
+        "songSec": 58.8858,
+        "shortBar": 38,
+        "beatInBar": 0.999,
+        "sixteenthSlot": 4,
+        "gridDeltaMs": -0.2
+      },
+      {
+        "i": 36,
+        "pos": "16.3",
+        "type": "NOTE",
+        "ms": 23544.3,
+        "songSec": 59.2656,
+        "shortBar": 38,
+        "beatInBar": 1.999,
+        "sixteenthSlot": 8,
+        "gridDeltaMs": -0.21
+      },
+      {
+        "i": 37,
+        "pos": "16.4·1",
+        "type": "ACCENT",
+        "ms": 23924.05,
+        "songSec": 59.6453,
+        "shortBar": 38,
+        "beatInBar": 2.999,
+        "sixteenthSlot": 12,
+        "gridDeltaMs": -0.21
+      },
+      {
+        "i": 38,
+        "pos": "16.4·2",
+        "type": "ACCENT",
+        "ms": 24113.92,
+        "songSec": 59.8352,
+        "shortBar": 38,
+        "beatInBar": 3.499,
+        "sixteenthSlot": 14,
+        "gridDeltaMs": -0.21
+      }
+    ],
+    "resultInteractions": {
+      "resBar2": "BAR 2 / 16",
+      "resBar8": "BAR 8 / 16",
+      "resBar16": "BAR 16 / 16",
+      "repYouSamples": [
+        {
+          "who": "you",
+          "bar": 0,
+          "barLabel": "BAR 1 / 16",
+          "elapsed": -0.345,
+          "hasSongGain": true
+        },
+        {
+          "who": "you",
+          "bar": 0,
+          "barLabel": "BAR 1 / 16",
+          "elapsed": 1.258,
+          "hasSongGain": true
+        },
+        {
+          "who": "you",
+          "bar": 1,
+          "barLabel": "BAR 2 / 16",
+          "elapsed": 2.86,
+          "hasSongGain": true
+        }
+      ],
+      "repYouStopped": false,
+      "repModelSample": {
+        "who": "model",
+        "bar": 0,
+        "barLabel": "BAR 1 / 16",
+        "hasSongGain": true
+      }
+    },
+    "skilled": {
+      "runData": {
+        "t": {
+          "ci1": 37.27777777777777,
+          "listen": 41.83478883600562,
+          "ci2": 41.83478883600562,
+          "play": 43.353776177777775,
+          "end": 67.8775736461322
+        },
+        "lat": 0.08360997732426305,
+        "minMs": -90,
+        "songFrom": 29.645292399999995,
+        "ph": {
+          "id": "song-shining-star",
+          "bpm": 158,
+          "nBars": 16,
+          "durMs": 24303.79746835443,
+          "bar0Sec": 0.7843,
+          "beatSec": 0.3797499,
+          "leadInBars": 4,
+          "versions": [
+            {
+              "key": "SHORT",
+              "dur": 94.43,
+              "chorusBar": 23
+            },
+            {
+              "key": "FULL",
+              "dur": 276.56,
+              "chorusBar": 37
+            }
+          ]
+        }
+      },
+      "syncLog": [],
+      "res": {
+        "score": 98,
+        "passed": true,
+        "counts": {
+          "exact": 38,
+          "off": 1,
+          "miss": 0,
+          "extra": 0
+        },
+        "pill": "CLEARED",
+        "totals": "✓ EXACT 38△ OFF 1× MISS 0+ EXTRA 0",
+        "nextDisabled": true,
+        "retryClass": "btn primary",
+        "retryText": "RETRY",
+        "tapsCount": 39,
+        "results": [
+          {
+            "pos": "1.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 10.5
+          },
+          {
+            "pos": "1.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -5.9
+          },
+          {
+            "pos": "2.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 0.8
+          },
+          {
+            "pos": "2.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 7.6
+          },
+          {
+            "pos": "3.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 14.4
+          },
+          {
+            "pos": "3.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 21.1
+          },
+          {
+            "pos": "4.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 4.7
+          },
+          {
+            "pos": "4.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -11.8
+          },
+          {
+            "pos": "5.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 18.2
+          },
+          {
+            "pos": "5.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 25
+          },
+          {
+            "pos": "6.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 8.5
+          },
+          {
+            "pos": "6.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 15.3
+          },
+          {
+            "pos": "7.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 22
+          },
+          {
+            "pos": "7.4·1",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 5.6
+          },
+          {
+            "pos": "7.4·2",
+            "type": "NOTE",
+            "status": "exact",
+            "delta": 24.7
+          },
+          {
+            "pos": "8.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 12.4
+          },
+          {
+            "pos": "8.3",
+            "type": "NOTE",
+            "status": "exact",
+            "delta": 4.1
+          },
+          {
+            "pos": "8.4·1",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 15
+          },
+          {
+            "pos": "8.4·2",
+            "type": "NOTE",
+            "status": "exact",
+            "delta": 13
+          },
+          {
+            "pos": "9.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 2.7
+          },
+          {
+            "pos": "9.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 9.4
+          },
+          {
+            "pos": "10.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 16.2
+          },
+          {
+            "pos": "10.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 23
+          },
+          {
+            "pos": "11.2·1",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 29.7
+          },
+          {
+            "pos": "11.2·2",
+            "type": "NOTE",
+            "status": "exact",
+            "delta": 25.6
+          },
+          {
+            "pos": "11.4",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 36.5
+          },
+          {
+            "pos": "12.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -3.2
+          },
+          {
+            "pos": "12.3",
+            "type": "NOTE",
+            "status": "exact",
+            "delta": 11.8
+          },
+          {
+            "pos": "12.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 3.6
+          },
+          {
+            "pos": "13.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 33.6
+          },
+          {
+            "pos": "13.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 17.1
+          },
+          {
+            "pos": "14.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 23.9
+          },
+          {
+            "pos": "14.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 7.4
+          },
+          {
+            "pos": "15.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 14.2
+          },
+          {
+            "pos": "15.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 21
+          },
+          {
+            "pos": "16.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 4.5
+          },
+          {
+            "pos": "16.3",
+            "type": "NOTE",
+            "status": "exact",
+            "delta": 19.5
+          },
+          {
+            "pos": "16.4·1",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 11.3
+          },
+          {
+            "pos": "16.4·2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 30.4
+          }
+        ],
+        "extras": []
+      }
+    },
+    "beginner": {
+      "runData": {
+        "t": {
+          "ci1": 69.13555555555556,
+          "listen": 73.69256661378341,
+          "ci2": 73.69256661378341,
+          "play": 75.21155395555556,
+          "end": 99.73535142390999
+        },
+        "lat": 0.09160997732426304,
+        "minMs": -90,
+        "songFrom": 29.645292399999995,
+        "ph": {
+          "id": "song-shining-star",
+          "bpm": 158,
+          "nBars": 16,
+          "durMs": 24303.79746835443,
+          "bar0Sec": 0.7843,
+          "beatSec": 0.3797499,
+          "leadInBars": 4,
+          "versions": [
+            {
+              "key": "SHORT",
+              "dur": 94.43,
+              "chorusBar": 23
+            },
+            {
+              "key": "FULL",
+              "dur": 276.56,
+              "chorusBar": 37
+            }
+          ]
+        }
+      },
+      "syncLog": [],
+      "res": {
+        "score": 62,
+        "passed": false,
+        "counts": {
+          "exact": 18,
+          "off": 18,
+          "miss": 3,
+          "extra": 7
+        },
+        "pill": "NEED 70+",
+        "totals": "✓ EXACT 18△ OFF 18× MISS 3+ EXTRA 7",
+        "nextDisabled": true,
+        "retryClass": "btn primary",
+        "retryText": "RETRY",
+        "tapsCount": 43,
+        "results": [
+          {
+            "pos": "1.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -20.7
+          },
+          {
+            "pos": "1.4",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 55.7
+          },
+          {
+            "pos": "2.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 16.1
+          },
+          {
+            "pos": "2.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -0.4
+          },
+          {
+            "pos": "3.2",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 52.8
+          },
+          {
+            "pos": "3.4",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": -56.5
+          },
+          {
+            "pos": "4.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -3.3
+          },
+          {
+            "pos": "4.4",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 49.9
+          },
+          {
+            "pos": "5.2",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 79.9
+          },
+          {
+            "pos": "5.4",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 43.1
+          },
+          {
+            "pos": "6.2",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": -45.9
+          },
+          {
+            "pos": "6.4",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": -39.2
+          },
+          {
+            "pos": "7.2",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 60.5
+          },
+          {
+            "pos": "7.4·1",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 67.3
+          },
+          {
+            "pos": "7.4·2",
+            "type": "NOTE",
+            "status": "miss",
+            "delta": null
+          },
+          {
+            "pos": "8.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -18.9
+          },
+          {
+            "pos": "8.3",
+            "type": "NOTE",
+            "status": "off",
+            "delta": 65.8
+          },
+          {
+            "pos": "8.4·1",
+            "type": "ACCENT",
+            "status": "miss",
+            "delta": null
+          },
+          {
+            "pos": "8.4·2",
+            "type": "NOTE",
+            "status": "off",
+            "delta": -41.5
+          },
+          {
+            "pos": "9.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 17.9
+          },
+          {
+            "pos": "9.4",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": -45
+          },
+          {
+            "pos": "10.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -15
+          },
+          {
+            "pos": "10.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -8.3
+          },
+          {
+            "pos": "11.2·1",
+            "type": "ACCENT",
+            "status": "miss",
+            "delta": null
+          },
+          {
+            "pos": "11.2·2",
+            "type": "NOTE",
+            "status": "exact",
+            "delta": 17.6
+          },
+          {
+            "pos": "11.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 28.5
+          },
+          {
+            "pos": "12.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -11.2
+          },
+          {
+            "pos": "12.3",
+            "type": "NOTE",
+            "status": "exact",
+            "delta": 3.8
+          },
+          {
+            "pos": "12.4",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": -50.9
+          },
+          {
+            "pos": "13.2",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 95.2
+          },
+          {
+            "pos": "13.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 32.3
+          },
+          {
+            "pos": "14.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -30.6
+          },
+          {
+            "pos": "14.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 22.6
+          },
+          {
+            "pos": "15.2",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 52.6
+          },
+          {
+            "pos": "15.4",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": 59.4
+          },
+          {
+            "pos": "16.2",
+            "type": "ACCENT",
+            "status": "off",
+            "delta": -73.2
+          },
+          {
+            "pos": "16.3",
+            "type": "NOTE",
+            "status": "exact",
+            "delta": 34.7
+          },
+          {
+            "pos": "16.4·1",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 26.5
+          },
+          {
+            "pos": "16.4·2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -24.1
+          }
+        ],
+        "extras": [
+          4236.8,
+          6674.9,
+          8787.9,
+          10552.6,
+          12166.4,
+          15684.2,
+          16450.5
+        ]
+      }
+    },
+    "backbeatOnly": {
+      "runData": {
+        "t": {
+          "ci1": 100.9701133786848,
+          "listen": 105.52712443691266,
+          "ci2": 105.52712443691266,
+          "play": 107.0461117786848,
+          "end": 131.56990924703925
+        },
+        "lat": 0.08360997732426305,
+        "minMs": -90,
+        "songFrom": 29.645292399999995,
+        "ph": {
+          "id": "song-shining-star",
+          "bpm": 158,
+          "nBars": 16,
+          "durMs": 24303.79746835443,
+          "bar0Sec": 0.7843,
+          "beatSec": 0.3797499,
+          "leadInBars": 4,
+          "versions": [
+            {
+              "key": "SHORT",
+              "dur": 94.43,
+              "chorusBar": 23
+            },
+            {
+              "key": "FULL",
+              "dur": 276.56,
+              "chorusBar": 37
+            }
+          ]
+        }
+      },
+      "syncLog": [],
+      "res": {
+        "score": 71,
+        "passed": true,
+        "counts": {
+          "exact": 28,
+          "off": 0,
+          "miss": 11,
+          "extra": 0
+        },
+        "pill": "CLEARED",
+        "totals": "✓ EXACT 28△ OFF 0× MISS 11+ EXTRA 0",
+        "nextDisabled": true,
+        "retryClass": "btn primary",
+        "retryText": "RETRY",
+        "tapsCount": 28,
+        "results": [
+          {
+            "pos": "1.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 10.5
+          },
+          {
+            "pos": "1.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 17.3
+          },
+          {
+            "pos": "2.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 0.8
+          },
+          {
+            "pos": "2.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 7.6
+          },
+          {
+            "pos": "3.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 14.4
+          },
+          {
+            "pos": "3.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -2.1
+          },
+          {
+            "pos": "4.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 4.7
+          },
+          {
+            "pos": "4.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 11.4
+          },
+          {
+            "pos": "5.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 18.2
+          },
+          {
+            "pos": "5.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 1.8
+          },
+          {
+            "pos": "6.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 8.5
+          },
+          {
+            "pos": "6.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 15.3
+          },
+          {
+            "pos": "7.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -1.2
+          },
+          {
+            "pos": "7.4·1",
+            "type": "ACCENT",
+            "status": "miss",
+            "delta": null
+          },
+          {
+            "pos": "7.4·2",
+            "type": "NOTE",
+            "status": "miss",
+            "delta": null
+          },
+          {
+            "pos": "8.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 12.4
+          },
+          {
+            "pos": "8.3",
+            "type": "NOTE",
+            "status": "miss",
+            "delta": null
+          },
+          {
+            "pos": "8.4·1",
+            "type": "ACCENT",
+            "status": "miss",
+            "delta": null
+          },
+          {
+            "pos": "8.4·2",
+            "type": "NOTE",
+            "status": "miss",
+            "delta": null
+          },
+          {
+            "pos": "9.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 2.7
+          },
+          {
+            "pos": "9.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 9.4
+          },
+          {
+            "pos": "10.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 16.2
+          },
+          {
+            "pos": "10.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -0.3
+          },
+          {
+            "pos": "11.2·1",
+            "type": "ACCENT",
+            "status": "miss",
+            "delta": null
+          },
+          {
+            "pos": "11.2·2",
+            "type": "NOTE",
+            "status": "miss",
+            "delta": null
+          },
+          {
+            "pos": "11.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 13.3
+          },
+          {
+            "pos": "12.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 20
+          },
+          {
+            "pos": "12.3",
+            "type": "NOTE",
+            "status": "miss",
+            "delta": null
+          },
+          {
+            "pos": "12.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 3.6
+          },
+          {
+            "pos": "13.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 10.3
+          },
+          {
+            "pos": "13.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 17.1
+          },
+          {
+            "pos": "14.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 0.7
+          },
+          {
+            "pos": "14.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 7.4
+          },
+          {
+            "pos": "15.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 14.2
+          },
+          {
+            "pos": "15.4",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": -2.3
+          },
+          {
+            "pos": "16.2",
+            "type": "ACCENT",
+            "status": "exact",
+            "delta": 4.5
+          },
+          {
+            "pos": "16.3",
+            "type": "NOTE",
+            "status": "miss",
+            "delta": null
+          },
+          {
+            "pos": "16.4·1",
+            "type": "ACCENT",
+            "status": "miss",
+            "delta": null
+          },
+          {
+            "pos": "16.4·2",
+            "type": "ACCENT",
+            "status": "miss",
+            "delta": null
+          }
+        ],
+        "extras": []
+      }
+    },
+    "realTouch": {
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 39,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "deltas": [
+        {
+          "pos": "1.2",
+          "status": "exact",
+          "delta": -5.5
+        },
+        {
+          "pos": "1.4",
+          "status": "exact",
+          "delta": 1.3
+        },
+        {
+          "pos": "2.2",
+          "status": "exact",
+          "delta": 8.1
+        },
+        {
+          "pos": "2.4",
+          "status": "exact",
+          "delta": 14.8
+        },
+        {
+          "pos": "3.2",
+          "status": "exact",
+          "delta": -1.6
+        },
+        {
+          "pos": "3.4",
+          "status": "exact",
+          "delta": 5.1
+        },
+        {
+          "pos": "4.2",
+          "status": "exact",
+          "delta": 11.9
+        },
+        {
+          "pos": "4.4",
+          "status": "exact",
+          "delta": -4.6
+        },
+        {
+          "pos": "5.2",
+          "status": "exact",
+          "delta": 2.2
+        },
+        {
+          "pos": "5.4",
+          "status": "exact",
+          "delta": 9
+        },
+        {
+          "pos": "6.2",
+          "status": "exact",
+          "delta": -7.5
+        },
+        {
+          "pos": "6.4",
+          "status": "exact",
+          "delta": 22.5
+        },
+        {
+          "pos": "7.2",
+          "status": "exact",
+          "delta": 6
+        },
+        {
+          "pos": "7.4·1",
+          "status": "exact",
+          "delta": 12.8
+        },
+        {
+          "pos": "7.4·2",
+          "status": "exact",
+          "delta": 8.7
+        },
+        {
+          "pos": "8.2",
+          "status": "exact",
+          "delta": -3.6
+        },
+        {
+          "pos": "8.3",
+          "status": "exact",
+          "delta": 34.6
+        },
+        {
+          "pos": "8.4·1",
+          "status": "exact",
+          "delta": -1
+        },
+        {
+          "pos": "8.4·2",
+          "status": "exact",
+          "delta": 20.2
+        },
+        {
+          "pos": "9.2",
+          "status": "exact",
+          "delta": 9.9
+        },
+        {
+          "pos": "9.4",
+          "status": "exact",
+          "delta": 16.7
+        },
+        {
+          "pos": "10.2",
+          "status": "exact",
+          "delta": 0.2
+        },
+        {
+          "pos": "10.4",
+          "status": "exact",
+          "delta": 7
+        },
+        {
+          "pos": "11.2·1",
+          "status": "exact",
+          "delta": 13.7
+        },
+        {
+          "pos": "11.2·2",
+          "status": "exact",
+          "delta": 9.6
+        },
+        {
+          "pos": "11.4",
+          "status": "exact",
+          "delta": -2.7
+        },
+        {
+          "pos": "12.2",
+          "status": "exact",
+          "delta": 4
+        },
+        {
+          "pos": "12.3",
+          "status": "exact",
+          "delta": 19
+        },
+        {
+          "pos": "12.4",
+          "status": "exact",
+          "delta": 10.8
+        },
+        {
+          "pos": "13.2",
+          "status": "exact",
+          "delta": -5.7
+        },
+        {
+          "pos": "13.4",
+          "status": "exact",
+          "delta": 1.1
+        },
+        {
+          "pos": "14.2",
+          "status": "exact",
+          "delta": 7.9
+        },
+        {
+          "pos": "14.4",
+          "status": "exact",
+          "delta": 14.6
+        },
+        {
+          "pos": "15.2",
+          "status": "exact",
+          "delta": -1.8
+        },
+        {
+          "pos": "15.4",
+          "status": "exact",
+          "delta": 5
+        },
+        {
+          "pos": "16.2",
+          "status": "exact",
+          "delta": 11.7
+        },
+        {
+          "pos": "16.3",
+          "status": "exact",
+          "delta": 26.7
+        },
+        {
+          "pos": "16.4·1",
+          "status": "exact",
+          "delta": 18.5
+        },
+        {
+          "pos": "16.4·2",
+          "status": "exact",
+          "delta": 14.4
+        }
+      ],
+      "extras": 0
+    },
+    "songTabAfter": "SONG1 / 1"
+  },
+  "errs": []
+}

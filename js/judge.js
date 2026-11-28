@@ -122,7 +122,9 @@ export function judge(ph, taps, upToMs = Infinity) {
   const counts = { exact: 0, off: 0, miss: 0, extra: extras.length };
   results.forEach((r) => counts[r.status]++);
   const total = ph.units.length;
-  const raw = counts.exact * POINTS.exact + counts.off * POINTS.off - counts.extra * EXTRA_PENALTY;
+  // 打数の少ないステージでは、余計な1打の重みが大きくなりすぎないよう減点を弱める（12打で満額）
+  const penalty = EXTRA_PENALTY * Math.min(1, total / 12);
+  const raw = counts.exact * POINTS.exact + counts.off * POINTS.off - counts.extra * penalty;
   let score = Math.max(0, Math.min(100, Math.floor((raw / (total * 100)) * 100)));
   if (score === 100 && (counts.off || counts.miss || counts.extra)) score = 99;
   return { results, extras, counts, score };

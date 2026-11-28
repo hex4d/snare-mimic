@@ -170,7 +170,7 @@ export const STAGES = [
 
   // 激ムズの最終ステージ
   {
-    id: 7, level: 'extreme', name: 'THE GAUNTLET', bpm: 144, final: true,
+    id: 7, level: 'extreme', name: 'THE GAUNTLET', bpm: 144, final: true, pass: 80,
     note: '144 BPM で8小節。16分主体に休符・アクセント・32分・3連・装飾音を詰め込んだ最終ステージ。',
     bars: [
       'A16 n16 n16 A16 | n16 n16 A16 n16 | n16 A16 n16 n16 | A16 n16 A16 r16',
@@ -309,6 +309,8 @@ export const SONGS = [
       { key: 'FULL', dur: 276.56, chorusBar: 37 },
     ],
     leadInBars: 4, tailSec: 3,
+    // バックビートだけ叩けば 79 点になるので、合格はフィルも決めることを条件にする
+    pass: 85,
     note: 'サビの16小節。原曲どおり2・4拍のバックビートが芯で、8小節目と16小節目の終わりに原曲のフィルが入る。',
     bars: [
       // 原曲のサビ（フル版 37〜52 小節）のスネア。2・4拍はアクセント、フィルの音はふつうの強さ
