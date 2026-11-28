@@ -47,15 +47,15 @@ export const STAGES = [
   { id: 'b3', level: 'beginner', name: 'MARCH STEP', bpm: 88,
     note: '「タン・タカ」の行進。拍の頭にアクセント。',
     bars: ['A8 n16 n16 | A8 n16 n16 | A8 n8 | A4'] },
-  { id: 1, level: 'beginner', name: 'BACKBEAT CALL', bpm: 96,
-    note: '8分の裏で返すコール。アクセントの位置だけ覚えればいい。',
-    bars: ['A8 n8 | r16 n16 n8 | A8 n8 | r8 A8'] },
   { id: 'b5', level: 'beginner', name: 'COUNT OFF', bpm: 92,
     note: 'カウントで入る2小節。前半は8分、後半は16分2つで畳みかける。',
     bars: [
       'A8 n8 | A8 n8 | A16 n16 n16 n16 | A8 r8',
       'n16 n16 A8 | n16 n16 A8 | n16 n16 n16 n16 | A4',
     ] },
+  { id: 1, level: 'beginner', name: 'BACKBEAT CALL', bpm: 96,
+    note: '8分の裏で返すコール。アクセントの位置だけ覚えればいい。',
+    bars: ['A8 n8 | r16 n16 n8 | A8 n8 | r8 A8'] },
   { id: 'b6', level: 'beginner', name: 'SIXTEEN RUN', bpm: 96,
     note: '16分を拍頭アクセントで走り切る。最後に「タカタカ・ドン」。',
     bars: [
@@ -73,8 +73,8 @@ export const STAGES = [
       'A8 g16 g16 | r16 g16 A8 | g16 A16 r16 g16 | A8 r8',
       'A8 g16 g16 | r16 g16 A16 g16 | g16 A8 g16 | A16 A16 A8',
     ] },
-  { id: 'i3', level: 'intermediate', name: 'THREE-THREE-TWO', bpm: 104,
-    note: '16分を3・3・2で区切るアクセント。拍とずれていく感覚が気持ちいい。',
+  { id: 'i3', level: 'intermediate', name: 'DISPLACED THREES', bpm: 104,
+    note: '16分を3つずつ区切るアクセント。拍とずれていき、最後に2つで拍頭へ戻る。',
     bars: [
       'A16 n16 n16 A16 | n16 n16 A16 n16 | n16 A16 n16 n16 | A16 n16 A16 n16',
       'n16 A16 n16 n16 | A16 n16 n16 A16 | n16 n16 A16 n16 | A8 r8',
@@ -105,23 +105,17 @@ export const STAGES = [
   { id: 4, level: 'advanced', name: 'FLAM FILL', bpm: 108,
     note: 'フラムで太くした頭と、32分の細かいつなぎ。',
     bars: ['FA8 n16 n16 | FA8 n32 n32 n16 | FA16 n16 r16 n16 | n32 n32 n32 n32 A8'] },
-  { id: 'a3', level: 'advanced', name: 'SWISS ARMY', bpm: 112,
-    note: 'スイス・アーミー・トリプレット（フラム＋2打の3連）。ドラッグで締める。',
-    bars: [
-      'FA24 n24 n24 FA24 n24 n24 | FA24 n24 n24 FA24 n24 n24 | A8 n24 n24 n24 | FA4',
-      'n24 n24 A24 A8 | DA8 n16 n16 | FA24 n24 n24 FA24 n24 n24 | A8 r8',
-    ] },
-  { id: 6, level: 'advanced', name: 'LINEAR BREAK', bpm: 126,
-    note: '裏に食うシンコペーションと32分。休符で息を止める。',
-    bars: [
-      'A16 r16 n16 A16 | r16 A16 n32 n32 n16 | A16 r16 r16 A16 | n32 n32 n16 A8',
-      'r16 A16 A8 | RA8 n16 A16 | n24 n24 n24 n24 n24 A24 | FA8 A8',
-    ] },
   { id: 'a5', level: 'advanced', name: 'LESSON 25', bpm: 120,
     note: 'ドラッグの基礎ルーディメント「レッスン25」を崩したフレーズ。',
     bars: [
       'DA16 n16 A8 | DA16 n16 A8 | n16 n16 A16 n16 | n16 A16 r8',
       'n8 DA8 | n8 DA8 | n32 n32 n32 n32 n16 n16 | A8 FA8',
+    ] },
+  { id: 'a3', level: 'advanced', name: 'SWISS ARMY', bpm: 112,
+    note: 'スイス・アーミー・トリプレット（フラム＋2打の3連）。ドラッグで締める。',
+    bars: [
+      'FA24 n24 n24 FA24 n24 n24 | FA24 n24 n24 FA24 n24 n24 | A8 n24 n24 n24 | FA4',
+      'n24 n24 A24 A8 | DA8 n16 n16 | FA24 n24 n24 FA24 n24 n24 | A8 r8',
     ] },
   { id: 5, level: 'advanced', name: 'STREET CADENCE', bpm: 116,
     note: 'マーチングのケイデンス。フラム、ドラッグ、ラフが全部出る4小節。',
@@ -131,6 +125,12 @@ export const STAGES = [
       'n24 n24 n24 A8 | n24 n24 n24 A8 | FA16 n16 n16 FA16 | n16 n16 FA8',
       'RA8 n16 n16 | A8 n8 | DA8 A16 A16 | FA8 r8',
     ] },
+  { id: 6, level: 'advanced', name: 'LINEAR BREAK', bpm: 126,
+    note: '裏に食うシンコペーションと32分。休符で息を止める。',
+    bars: [
+      'A16 r16 n16 A16 | r16 A16 n32 n32 n16 | A16 r16 r16 A16 | n32 n32 n16 A8',
+      'r16 A16 A8 | RA8 n16 A16 | n24 n24 n24 n24 n24 A24 | FA8 A8',
+    ] },
 
   // ---- EXTREME
   { id: 'x1', level: 'extreme', name: 'MACHINE GUN', bpm: 132,
@@ -138,6 +138,12 @@ export const STAGES = [
     bars: [
       'A16 n16 n16 n16 | n32 n32 n16 A16 n16 | A16 n16 n16 A16 | n32 n32 n32 n32 A8',
       'r16 A16 n16 n16 | A16 n16 A16 n16 | n24 n24 n24 A24 n24 n24 | A16 A16 FA8',
+    ] },
+  { id: 'x3', level: 'extreme', name: 'GHOST RIOT', bpm: 144,
+    note: '144 BPM のゴーストノート地獄。小さく速く、アクセントだけ立てる。',
+    bars: [
+      'A16 g16 g16 g16 | r16 g16 A16 g16 | g16 g16 A16 g16 | r16 A16 g16 g16',
+      'g32 g32 g16 A16 g16 | r16 A16 r16 A16 | g16 g16 A8 | A16 A16 A16 r16',
     ] },
   { id: 'x2', level: 'extreme', name: 'DRUM CORPS', bpm: 138,
     note: 'ドラムコー（マーチングバンド）のスネアライン。4小節の装飾音ラッシュ。',
@@ -147,26 +153,21 @@ export const STAGES = [
       'FA16 n16 n16 FA16 | n16 n16 FA8 | n32 n32 n16 A16 n16 | n32 n32 n16 A8',
       'RA8 n8 | A16 n16 n16 A16 | n16 A16 n16 A16 | FA8 A8',
     ] },
-  { id: 'x3', level: 'extreme', name: 'GHOST RIOT', bpm: 144,
-    note: '144 BPM のゴーストノート地獄。小さく速く、アクセントだけ立てる。',
-    bars: [
-      'A16 g16 g16 g16 | r16 g16 A16 g16 | g16 g16 A16 g16 | r16 A16 g16 g16',
-      'g32 g32 g16 A16 g16 | r16 A16 r16 A16 | g16 g16 A8 | A16 A16 A16 r16',
-    ] },
   { id: 'x4', level: 'extreme', name: 'TRIPLET STORM', bpm: 150,
     note: '150 BPM の16分3連。アクセントが拍をまたいで移動する。',
     bars: [
       'A24 n24 n24 A24 n24 n24 | n24 A24 n24 n24 A24 n24 | n24 n24 A24 n24 n24 A24 | r16 FA16 A8',
       'A24 n24 n24 n24 n24 n24 | A24 n24 n24 n24 n24 n24 | n32 n32 n32 n32 A8 | RA8 A8',
     ] },
-  { id: 'x5', level: 'extreme', name: 'BLAST CHAMBER', bpm: 160,
-    note: '160 BPM で4小節。16分・32分・3連・装飾音を休みなく。',
+  { id: 'x5', level: 'extreme', name: 'BLAST CHAMBER', bpm: 152,
+    note: '152 BPM で4小節。16分・32分・3連・装飾音を休みなく。',
     bars: [
       'A16 n16 n16 n16 | A16 n16 n16 n16 | A16 n16 A16 n16 | A16 n16 A16 n16',
       'A16 n16 n16 A16 | n16 n16 A16 n16 | n16 A16 n16 n16 | A8 FA8',
       'r16 A16 n16 A16 | r16 A16 n16 A16 | n32 n32 n16 n32 n32 n16 | A8 r8',
       'DA8 n16 n16 | A16 n16 n16 A16 | n24 n24 n24 n24 n24 n24 | A4',
     ] },
+
   // 激ムズの最終ステージ
   {
     id: 7, level: 'extreme', name: 'THE GAUNTLET', bpm: 144, final: true,

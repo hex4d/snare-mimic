@@ -21,13 +21,12 @@ const LOOSE = 55; // 許容幅の外でも、この ms までは OFF として�
 
 export function judge(ph, taps, upToMs = Infinity) {
   const finalJudge = upToMs === Infinity;
-  const units = ph.units.filter((u) => u.ms + u.good <= upToMs);
-  const n = units.length;
   const reachOf = (u) => Math.max(u.good, LOOSE);
-  // 途中経過では、まだ閉じていない単位に属しうる打撃は扱わない
-  const lastReach = n ? units[n - 1].ms + reachOf(units[n - 1]) : -Infinity;
+  const units = ph.units.filter((u) => u.ms + reachOf(u) <= upToMs);
+  const n = units.length;
+  // 途中経過では、いまの時刻までの打撃を扱う（まだ閉じていない単位の近くの打撃は、下で EXTRA から外す）
   const idx = [];
-  taps.forEach((t, j) => { if (finalJudge || t.ms <= lastReach) idx.push(j); });
+  taps.forEach((t, j) => { if (finalJudge || t.ms <= upToMs) idx.push(j); });
   const m = idx.length;
   const T = idx.map((j) => taps[j].ms);
 
@@ -49,8 +48,15 @@ export function judge(ph, taps, upToMs = Infinity) {
         for (let k = 0; k <= g && j + k < m; k++) {
           const mt = T[j + k];
           const d = Math.abs(mt - u.ms);
+          if (k > 0) {
+            if (mt - T[j] > span) break;
+            // 前打音は本体の目標時刻より前に始まり、打撃の間隔は 18ms 以上（同時の二重タップを前打音にしない）
+            if (T[j] >= u.ms - 5) break;
+            if (T[j + k] - T[j + k - 1] < 18) break;
+            // 目標に近い打撃を前打音へ降格して、後ろの遅い打撃を本体にしない
+            if (mt > u.ms + 15 && Math.abs(T[j + k - 1] - u.ms) < d) continue;
+          }
           if (d > reach) continue;
-          if (k > 0 && mt - T[j] > span) break;
           const cost = c + (d / reach) * 50 + (graceNeeded(u) > k ? (graceNeeded(u) - k) * COST_GRACE : 0);
           const at = (i + 1) * W + j + k + 1;
           if (cost < dp[at]) { dp[at] = cost; how[at] = 2 + k; }

@@ -1,4 +1,4 @@
-import { STAGES, LEVELS, compile } from '../js/phrases.js';
+import { STAGES, LEVELS, SONGS, compile } from '../js/phrases.js';
 const byName = (n) => STAGES.find((s) => s.name === n);
 import { judge, pickResponse } from '../js/judge.js';
 import assert from 'node:assert/strict';
@@ -132,3 +132,43 @@ console.log('levels ok');
   assert.equal(r.results.find(x => x.u === ru).status, 'exact');
 }
 console.log('round1 cases ok');
+
+// 2回目のレビュー：前打音として妥当でない並びを前打音にしない
+{
+  const ph = compile(byName('FLAM FILL'));
+  const fl = ph.units.find(u => u.pos === '1.1·1');
+  const others = [];
+  ph.units.forEach(u => { if (u === fl) return; u.graces.forEach(g => others.push({ ms: g.ms })); others.push({ ms: u.ms }); });
+  const run = (extra) => { const t = [...others, ...extra].sort((a, b) => a.ms - b.ms); return judge(ph, t); };
+  // 本体 0ms ＋ 直後の二重タップ +30ms：満点にしない
+  let r = run([{ ms: fl.ms }, { ms: fl.ms + 30 }]);
+  let x = r.results.find(q => q.u === fl);
+  assert.equal(x.status, 'off'); assert.equal(Math.round(x.delta), 0);
+  // 本体のあとに遅れた前打音（+50ms）：AFTER として扱う
+  r = run([{ ms: fl.ms }, { ms: fl.ms + 50 }]);
+  x = r.results.find(q => q.u === fl);
+  assert.equal(x.graceAfter, true); assert.equal(r.counts.extra, 0);
+  // ふつうのフラム（前打音 -30ms ＋ 本体 0ms）は満たす
+  r = run([{ ms: fl.ms - 30 }, { ms: fl.ms }]);
+  assert.equal(r.results.find(q => q.u === fl).status, 'exact');
+}
+// 途中判定：空白区間の余計な打撃は、すぐ EXTRA として出る
+{
+  const ph = compile(byName('FIRST HIT'));
+  const taps = [{ ms: 0 }, { ms: 120 }];
+  const r = judge(ph, taps, 300);
+  assert.equal(r.counts.extra, 1);
+}
+// 曲モードの譜面
+for (const s of SONGS) {
+  const ph = compile(s);
+  const taps = [];
+  ph.units.forEach(u => { u.graces.forEach(g => taps.push({ ms: g.ms })); taps.push({ ms: u.ms }); });
+  assert.equal(judge(ph, taps).score, 100, s.name);
+  assert.equal(judge(ph, []).score, 0);
+  let min = Infinity;
+  for (let i = 1; i < ph.hits.length; i++) min = Math.min(min, ph.hits[i].ms - ph.hits[i - 1].ms);
+  assert.ok(min >= 25);
+  assert.ok(s.credit.includes('魔王魂'));
+}
+console.log('review2 cases ok');
