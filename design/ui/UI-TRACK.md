@@ -1,5 +1,14 @@
 # 画面と打感の比較
 
+## 現行画面
+
+- 通常は生成りの外輪、ゴーストは文字の周りの細輪、前打音は上縁の太い弧、アクセントは面と二重輪で示す。TAP のすぐ上には入力時点の目安を表示する。緑の ✓ EXACT、黄の △ OFF、水色の + EXTRA を使い、OFF には EARLY / LATE を添える。[通常・遅め](shots/fix-1/off-normal.png)・[アクセント](shots/fix-1/exact-accent.png)・[余分な打撃](shots/fix-1/extra.png)・[ゴースト](shots/fix-1/reduced-ghost.png)・[前打音](shots/fix-1/reduced-grace.png)
+- お手本は拍ごとに外周を照らし、小節頭を強くする。個々の音は内側の打面で発光する。動きを減らす設定では輪の位置を固定し、明暗差で発音を伝える。[小節頭](shots/fix-1/listen-downbeat.png)
+- 4つの難易度に各6ステージを配置した。SONG タブでは曲名と「音楽：魔王魂」を先に読み、同梱のショート版で開始できる。[難易度選択](shots/fix-1/levels.png)・[320px 幅の曲パネル](shots/fix-1/song-320.png)・[開始直後](shots/fix-1/song-lead-in.png)
+- 低い画面ではカウントのラベルと数字の高さを別に確保する。ステージ帯は小節数・BPM・ベストをまとめて改行し、結果ではスコアとスタンプの間隔を空ける。[LISTEN IN](shots/fix-1/countin-listen-664.png)・[GET READY](shots/fix-1/countin-play-568.png)・[小画面のベスト表示](shots/fix-1/compact-best.png)・[最終結果](shots/fix-1/compact-all-clear.png)
+
+## 初版の比較
+
 同じフレーズで打撃の強弱を読み分けられるか、片手で叩きながら譜面を追えるかを基準にした。画像は組み込みの image_gen で生成した方向性のスケッチ。画面の数値・ステージ名・判定にはゲームの実データを使う。
 
 | 場面 | A | B | C | 採用した要素と理由 |

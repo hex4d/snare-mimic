@@ -13,15 +13,31 @@ const resultScreen = document.getElementById('result');
 const lamps = document.getElementById('beatLamps').children;
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 
-// 4つの打面レイヤーを使い回す。前打音の残光は直後の本打と別に消える。
-const layers = Object.fromEntries(['normal', 'accent', 'ghost', 'grace'].map(name =>
-  [name, document.querySelector('.impact.' + name)]));
+// 選択時にコアが書き換えるメタ行は、小節数・テンポ・自己ベストを一緒に改行する。
+const band = document.getElementById('band1');
+new MutationObserver(() => {
+  const tail = band.lastChild;
+  if (tail?.nodeType !== Node.TEXT_NODE) return;
+  const split = tail.data.indexOf(' ｜ ');
+  if (split >= 0) {
+    tail.data = tail.data.slice(0, split + 1) + tail.data.slice(split + 1).replaceAll(' ', '\u00a0');
+  }
+}).observe(band, { childList: true });
+
+// 打面・拍・即時判定は別々の固定レイヤーで重ねる。
 const strokes = {
-  normal: { ms: 180, start: .97, end: 1.04 },
+  normal: { ms: 195, start: .92, end: 1.055 },
   accent: { ms: 255, start: .99, end: 1.09 },
-  ghost:  { ms: 125, start: .96, end: 1.01 },
-  grace:  { ms: 85,  start: .99, end: 1.02 },
+  ghost:  { ms: 150, start: .90, end: 1.06 },
+  grace:  { ms: 135, start: .97, end: 1.02 },
+  beat:   { ms: 225, start: .99, end: 1.06 },
+  idle:   { ms: 115, start: 1, end: 1 },
+  verdict: { ms: 310, start: 1, end: 1 },
 };
+const layers = Object.fromEntries(Object.keys(strokes).map(name =>
+  [name, document.querySelector('.impact.' + name)]));
+const marks = { exact: '✓ EXACT', off: '△ OFF', extra: '+ EXTRA' };
+let lastVerdict;
 const pending = new Map();
 const active = new Map();
 let frame = 0;
@@ -31,13 +47,22 @@ function renderHits() {
   for (const [name, strength] of pending) {
     const { ms, start, end } = strokes[name];
     const reduced = motion.matches;
-    const keys = reduced
-      ? [{ opacity: strength * .65 }, { opacity: 0 }]
-      : [{ opacity: strength, transform: 'scale(' + start + ')' },
-         { opacity: 0, transform: 'scale(' + end + ')' }];
+    const opacity = strength * (reduced ? .9 : 1);
+    const keys = [{ opacity }, { opacity, offset: name === 'verdict' ? .65 : .24 }, { opacity: 0 }];
+    if (!reduced && start !== end) {
+      keys[0].transform = 'scale(' + start + ')';
+      keys[2].transform = 'scale(' + end + ')';
+    }
     active.get(name)?.cancel();
+    if (name === 'verdict') {
+      const { verdict, deltaMs } = lastVerdict;
+      if (!marks[verdict]) continue;
+      layers.verdict.dataset.judge = verdict;
+      const timing = verdict === 'off' && Number.isFinite(deltaMs) ? (deltaMs < 0 ? ' EARLY' : ' LATE') : '';
+      layers.verdict.textContent = marks[verdict] + timing;
+    }
     active.set(name, layers[name].animate(keys, {
-      duration: reduced ? 95 : ms, easing: 'cubic-bezier(.16,.7,.3,1)',
+      duration: ms, easing: 'ease-out',
     }));
   }
   pending.clear();
@@ -64,21 +89,28 @@ function voice({ accent, grace, ghost }) {
 }
 
 export const fx = {
-  phase(name) {
+  phase(name, info) {
+    if (name === 'result') resultScreen.style.setProperty('--bars', info.bars);
     resetPad();
     game.dataset.phase = name;
     for (const lamp of lamps) lamp.classList.remove('lit');
     delete resultScreen.dataset.outcome;
   },
-  beat({ index }) {
+  beat({ index, barHead, mode }) {
+    if (mode === 'listen') pulse('beat', barHead ? 1 : .46);
     for (let i = 0; i < lamps.length; i++) lamps[i].classList.toggle('lit', i === index % lamps.length);
   },
   modelHit(hit) {
-    pulse(voice(hit), .42 + hit.vel * .38);
+    pulse(voice(hit), .64 + hit.vel * .34);
   },
   tap(hit) {
-    if (hit.live) pulse(voice(hit), .65 + hit.vel * .35);
-    else pulse('grace', .38);
+    if (!hit.live) {
+      pulse('idle', .48);
+      return;
+    }
+    pulse(voice(hit), .7 + hit.vel * .3);
+    lastVerdict = hit;
+    pulse('verdict', 1);
   },
   result({ passed, allClear }) {
     resultScreen.dataset.outcome = allClear ? 'final' : passed ? 'clear' : 'retry';
