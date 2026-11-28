@@ -21,11 +21,11 @@ const band = document.getElementById('band1');
 new MutationObserver(() => {
   if (band.querySelector('.stage-name')) return;
   const [stage, bars, bpm, best] = band.textContent.split(' ｜ ');
-  if (!stage || !bars || !bpm) return;
   const [code, name] = stage.split(' · ');
+  if (!code || !name || !bars || !bpm) return;
   const details = document.createElement('small');
   details.className = 'stage-meta';
-  details.textContent = [code, bars, bpm].join('  /  ');
+  details.append(band.querySelector('.fin') ?? code, `  /  ${bars}  /  ${bpm}`);
   const title = document.createElement('strong');
   title.className = 'stage-name';
   title.textContent = name;
@@ -36,19 +36,25 @@ new MutationObserver(() => {
     badge.textContent = best;
     band.append(badge);
   }
+}).observe(band, { childList: true });
+
+// タブとピルは選択のたびに一緒に描き直される。
+const pills = document.getElementById('pills');
+new MutationObserver(() => {
   for (const tab of document.querySelectorAll('.level-tab')) {
     const [done, total] = tab.querySelector('small').textContent.split('/').map(Number);
-    tab.style.setProperty('--progress', (100 * done / total) + '%');
+    const progress = total > 0 && Number.isFinite(done) ? 100 * done / total : 0;
+    tab.style.setProperty('--progress', progress + '%');
     tab.setAttribute('aria-pressed', tab.classList.contains('sel'));
   }
-  for (const pill of document.querySelectorAll('.pill-btn')) {
+  for (const pill of pills.querySelectorAll('.pill-btn')) {
     pill.setAttribute('aria-pressed', pill.classList.contains('sel'));
     const number = pill.querySelector('b').textContent;
     const bars = parseInt(pill.querySelector('small').textContent, 10);
     const cleared = pill.classList.contains('cleared') ? ', cleared' : '';
     pill.setAttribute('aria-label', `Stage ${number}, ${bars} ${bars === 1 ? 'bar' : 'bars'}${cleared}`);
   }
-}).observe(band, { childList: true });
+}).observe(pills, { childList: true });
 
 // 打面・拍・即時判定は別々の固定レイヤーで重ねる。
 const strokes = {
@@ -120,7 +126,7 @@ export const fx = {
     if (name === 'result') {
       resultScreen.classList.toggle('song', !!info.song);
       resultScreen.style.setProperty('--bars', info.bars);
-      const target = stages[info.stage - 1].pass || PASS_SCORE;
+      const target = stages[info.stage - 1]?.pass ?? PASS_SCORE;
       resultScreen.style.setProperty('--target', target + '%');
       document.getElementById('resTarget').textContent = 'PASS ' + target + '+';
       document.getElementById('resHeading').textContent = info.song ? 'SONG RESULT' : 'RESULT';
