@@ -18,7 +18,7 @@
       <div class="band-1" id="band1"></div>
       <div class="band-2" id="band2"></div>
     </div>
-    <h1 class="logo">SNARE<br>MIMIC</h1>
+    <h1 class="logo">SNARE<br><span>MIMIC</span></h1>
     <div class="snare-art"><img src="assets/snare-print.webp" alt="" width="852" height="718" fetchpriority="high"></div>
     <p class="tagline"><span>Listen. Tap it back.</span></p>
     <button class="btn primary" id="startBtn">START</button>
@@ -58,8 +58,9 @@
       <span class="stage-badge" id="resBadge">STAGE 01 / 07</span>
     </header>
     <div class="res-head">
-      <div class="res-title"><span>RESULT</span><em class="pill" id="resPill">CLEARED</em></div>
+      <div class="res-title"><span id="resHeading">RESULT</span><small id="resTarget"></small><em class="pill" id="resPill">CLEARED</em></div>
       <div class="res-score"><b id="resScore">0</b><span>/ 100</span></div>
+      <div class="score-track" aria-hidden="true"></div>
     </div>
     <div class="barnav">
       <button id="prevBar" aria-label="previous bar">&lt;</button>

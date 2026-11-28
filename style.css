@@ -32,11 +32,14 @@ button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
 /* タイトル */
 .level-tabs { flex: none; display: grid; grid-template-columns: minmax(44px,1fr) minmax(72px,1.35fr) minmax(56px,1.08fr) minmax(48px,1fr) minmax(44px,.8fr);
   gap: 3px; margin-bottom: 8px; }
-.level-tab { min-height: 48px; border: 1px solid var(--beat); border-radius: 2px; background: var(--surface);
+.level-tab { position: relative; min-height: 48px; border: 1px solid var(--beat); border-radius: 2px; background: var(--surface);
   display: grid; place-content: center; gap: 2px; }
+.level-tab::after { content: ""; position: absolute; inset: auto 3px 3px; height: 2px;
+  background: linear-gradient(to right, var(--exact) var(--progress, 0%), var(--subtle) 0); }
+.level-tab.sel::after { background: linear-gradient(to right, #205a37 var(--progress, 0%), #999588 0); }
 .level-tab b { font: 700 clamp(12px, 3.35vw, 15px)/1 var(--display); }
 .level-tab small { font: 500 10px/1.2 var(--mono); color: var(--muted); }
-.level-tab.sel { background: var(--text); border-color: var(--text); color: var(--bg); box-shadow: inset 0 -3px var(--accent); }
+.level-tab.sel { background: var(--text); border-color: var(--text); color: var(--bg); box-shadow: inset 0 2px var(--accent); }
 .level-tab.sel small { color: var(--bg); }
 .level-tab.done:not(.sel) small { color: var(--exact); }
 .level-tab[data-level="song"]:not(.sel) { border-style: double; border-width: 3px; }
@@ -46,16 +49,22 @@ button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
 .pill-btn b { display: block; width: 100%; height: 26px; line-height: 22px; border-radius: 13px; font-size: 13px; font-weight: 700;
   background: var(--surface); border: 2px solid var(--text); color: var(--text); }
 .pill-btn small { font-size: 10px; font-weight: 700; color: var(--muted); }
+.pill-btn.cleared b::after { content: "✓"; margin-left: 2px; color: #174729; font-size: 11px; }
 .pill-btn.cleared b { background: var(--text); color: var(--bg); }
 .pill-btn.sel b { background: var(--accent); border-color: var(--accent); color: var(--bg); }
 .band { flex: none; min-height: 52px; margin-top: 4px; padding: 4px 0; border-top: 1px solid var(--text); border-bottom: 1px solid var(--subtle);
   display: flex; flex-direction: column; justify-content: center; gap: 4px; }
-.band-1 { font-size: 12px; font-weight: 700; line-height: 1.25; word-break: keep-all; text-wrap: balance; }
-.band-1 .fin { color: var(--accent); }
+.band-1 { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 2px 6px; }
+.stage-meta { grid-column: 1; font: 700 10px/1.25 var(--mono); color: var(--muted); }
+.stage-name, .best-ticket { animation: arrive .14s ease-out; }
+.stage-name { grid-column: 1; font: 900 clamp(22px, 6vw, 28px)/1 var(--display); }
+.best-ticket { grid-column: 2; grid-row: 1 / 3; padding: 4px 7px; border-inline: 2px dotted var(--bg);
+  font: 700 12px/1.2 var(--mono); color: var(--bg); background: var(--text); }
 .band-2 { display: flex; gap: 3px; flex-wrap: wrap; }
 .tag { height: 18px; padding: 0 4px; border: 1px solid var(--dim); border-radius: 3px; font-size: 10px; font-weight: 700; line-height: 16px; color: var(--muted); }
 .logo { flex: none; font-family: var(--display); font-weight: 900; font-size: clamp(86px, min(36vw, 16dvh), 148px);
   line-height: .78; letter-spacing: -.038em; margin: clamp(10px, 2dvh, 20px) 0 12px; }
+.logo span { color: var(--accent); }
 .snare-art { min-height: 0; flex: 1; margin: 0 -16px; overflow: hidden; background: var(--recessed); }
 .snare-art img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 44%; }
 .tagline { flex: none; display: flex; align-items: center; gap: 12px; margin: 9px 0;
@@ -67,6 +76,9 @@ button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
 .song-panel:not([hidden]) { flex: none; margin-block: 8px; padding: 10px 12px;
   border: 1px solid var(--beat); border-left: 4px solid var(--accent); background: var(--surface);
   display: grid; gap: 7px; }
+.song-panel:not([hidden]) ~ .tagline { display: none; }
+.song-panel:not([hidden]) ~ .snare-art { margin-bottom: 8px; background: 50% 44% / cover url('assets/shining-star-sleeve.webp'); }
+.song-panel:not([hidden]) ~ .snare-art img { visibility: hidden; }
 .song-title { font: 900 clamp(19px, 5.5vw, 24px)/1.2 var(--display); }
 .song-title small { display: block; margin-top: 4px; font: 500 11px/1.45 var(--mono); }
 .song-state { color: var(--bright); font: 700 11px/1.4 var(--mono); }
@@ -78,6 +90,7 @@ button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
 .song-get { border: 1px solid var(--dim); color: var(--text); text-decoration: none; }
 .song-help, .song-err { font: 500 11px/1.5 var(--mono); color: var(--muted); }
 .song-err { color: var(--bright); }
+#title { overflow-y: auto; }
 .song-err:empty, .song-panel:not([hidden]) ~ .logo { display: none; }
 #startBtn:disabled { background: var(--subtle); color: var(--muted); }
 
@@ -126,6 +139,9 @@ canvas.minimap.hide { visibility: hidden; }
 .impact { position: absolute; inset: 5px; pointer-events: none; opacity: 0; border-radius: 50%; color: var(--bright); }
 .impact.normal { color: #fff3dc; border: 3px solid currentColor;
   box-shadow: 0 0 0 1px #622c1d, 0 0 10px currentColor, inset 0 0 14px #ffd4b1; }
+.impact.normal::after, .impact.accent::after { content: ""; position: absolute; inset: 4px;
+  border: 2px solid transparent; border-right-color: #fff3dc; border-left-color: #fff3dc;
+  border-radius: inherit; clip-path: inset(36% 0); }
 .impact.accent { border: 4px solid currentColor; background: radial-gradient(circle, #ffc0a8cc, #ff8c71db 68%);
   box-shadow: 0 0 0 3px #522d20, 0 0 0 6px currentColor, 0 0 19px #ff5738b0, inset 0 0 20px #ffd4a4; }
 .impact.ghost { inset: 23%; border: 2px solid #ffefd5; box-shadow: 0 0 0 1px #713d30, inset 0 0 8px #ffddb570; }
@@ -140,6 +156,19 @@ canvas.minimap.hide { visibility: hidden; }
 .verdict[data-judge="extra"] { color: var(--extra); }
 #game[data-phase="listen"] .impact.accent { color: #ffb49d;
   background: radial-gradient(circle, #ffc19e77, #ff835f94 68%); }
+/* ジャケットをイントロで開き、入力開始時は譜面と打面に視線を渡す。 */
+#game.song .pad-area { isolation: isolate; }
+#game.song .pad-area::before { content: ""; pointer-events: none; position: absolute; z-index: -1; inset: 3px -16px 0;
+  background: linear-gradient(180deg,#17191815,#17191860), center / cover url('assets/shining-star-sleeve.webp');
+  opacity: .12; transition: opacity .22s ease-out; }
+#game.song[data-phase="countin-listen"] .pad-area::before { opacity: .78; }
+#game.song[data-phase="countin-play"] .pad-area::before { opacity: .43; }
+#game.song .h-big { font-style: italic; }
+#game.song[data-phase="countin-listen"] .h-big { color: var(--bright); }
+#game.song[data-phase="play"] .heading::after { content: ""; position: absolute; inset: auto 0 1px; height: 3px;
+  background: var(--accent); transform-origin: left; animation: chorus-in .4s ease-out both; }
+@keyframes chorus-in { from { transform: scaleX(.12); opacity: 1; } to { transform: scaleX(1); opacity: .45; } }
+
 .banner { position: absolute; z-index: 1; inset: calc(env(safe-area-inset-top) + 50px) 0 0;
   display: none; place-content: center; isolation: isolate; pointer-events: none;
   overflow: hidden; text-align: center; color: var(--bg); background: var(--bg); }
@@ -154,15 +183,31 @@ canvas.minimap.hide { visibility: hidden; }
 @keyframes bannerIn { 0% { clip-path: inset(40% 0); } 16%, 85% { clip-path: inset(0); opacity: 1; } 100% { opacity: 0; } }
 
 /* 結果 */
-.res-head { position: relative; flex: none; padding: 7px 0 8px; border-bottom: 1px solid var(--muted); }
-.res-title { display: flex; align-items: center; gap: 10px; }
-.res-title span { font-family: var(--display); font-weight: 900; font-size: 30px; line-height: 1; color: var(--accent); }
-.pill { position: absolute; right: 4px; top: 50%; transform: translateY(-50%) rotate(-5deg);
-  transform-origin: center; line-height: 1; letter-spacing: .035em; font-style: normal; font-family: var(--display); font-weight: 700; font-size: clamp(20px,6vw,26px); padding: 4px 7px; border-radius: 2px; border: 3px double; }
+.res-head { --result-ink: var(--exact); flex: none; position: relative; isolation: isolate;
+  display: grid; grid-template-columns: minmax(0,1fr) auto; grid-template-areas: "title stamp" "score stamp";
+  align-items: center; padding: 7px 8px 12px; margin-block: 3px; background: #202923; }
+.score-track { position: absolute; inset: auto 0 0; height: 5px; background: var(--beat); }
+.score-track::before { content: ""; display: block; width: var(--score); height: 100%; background: var(--result-ink);
+  transform-origin: left; animation: score-in .32s ease-out; }
+.score-track::after { content: ""; position: absolute; top: -1px; bottom: 0; left: calc(var(--target) - 2px);
+  width: 2px; background: var(--text); }
+@keyframes score-in { from { transform: scaleX(0); } }
+#result[data-outcome="retry"] #resTarget { display: none; }
+#result[data-outcome="retry"] .res-head { --result-ink: var(--off); background: #2d241d; }
+#result[data-outcome="final"] .res-head { background: repeating-linear-gradient(130deg,#203c2b 0 3px,#192d22 3px 12px); }
+#result.song[data-outcome="clear"] .res-head { background: linear-gradient(95deg,#141714 22%,#141714a1 60%,#14171422), 70% 40% / cover url('assets/shining-star-sleeve.webp'); }
+.res-title { display: contents; }
+#resHeading { grid-area: title; font: 900 26px/1 var(--display); color: var(--text); }
+#resTarget { grid-area: stamp; justify-self: end; align-self: end; font: 700 10px/1.3 var(--mono); color: var(--text);
+  background: var(--bg); padding-inline: 3px; }
+.pill { grid-area: stamp; position: relative; justify-self: end; margin: 0 2px 12px 0; transform: rotate(-4deg);
+  line-height: 1; letter-spacing: .035em; font: 700 clamp(20px,6vw,26px)/1 var(--display);
+  padding: 4px 7px; border-radius: 2px; border: 3px double; background: var(--bg); }
 .pill.ok { color: var(--exact); }
-.pill.ng { color: var(--miss); }
+.pill.ng { color: var(--off); border-style: solid; border-width: 1px; margin-bottom: 0; transform: none; }
 .pill.all { background: var(--exact); color: var(--bg); border-color: var(--exact); }
-.res-score { font-family: var(--display); font-weight: 900; line-height: .95; font-variant-numeric: tabular-nums; }
+#result.song .pill.ok::before { content: "✦"; margin-right: 4px; }
+.res-score { grid-area: score; font-family: var(--display); font-weight: 900; line-height: .95; font-variant-numeric: tabular-nums; }
 .res-score b { font-size: 58px; }
 .res-score span { font-size: 24px; color: var(--muted); margin-left: 6px; }
 .barnav { flex: none; height: 36px; display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 700; color: var(--muted); }
@@ -184,8 +229,8 @@ canvas.minimap.result { height: 44px; }
 .actions { flex: none; display: flex; gap: 10px; margin-top: 6px; }
 .actions .btn { height: 48px; font-size: 26px; }
 #result:is([data-outcome="clear"],[data-outcome="final"]) .pill { animation: stamp .31s cubic-bezier(.2,.8,.2,1); }
-@keyframes stamp { from { opacity: .2; transform: translateY(-57%) rotate(-10deg) scale(1.23); }
-  65% { transform: translateY(-49%) rotate(-4deg) scale(.96); } }
+@keyframes stamp { from { opacity: .2; transform: translateY(-3px) rotate(-10deg) scale(1.23); }
+  65% { transform: translateY(1px) rotate(-4deg) scale(.96); } }
 .result-map { position: relative; flex: none; overflow: hidden; }
 #result[data-outcome="final"] .result-map::after { content: ""; position: absolute; inset: 0 auto 0 0;
   width: calc(100% / var(--bars)); background: #3ddc843b; border-bottom: 2px solid var(--exact); pointer-events: none;
@@ -205,15 +250,17 @@ canvas.minimap.result { height: 44px; }
 }
 @media (max-height: 550px) {
   .topbar { height: 32px; }
-  .res-head { display: flex; align-items: center; gap: 8px; padding-block: 4px; }
-  .res-title span { font-size: 22px; }
+  .song-panel:not([hidden]) { margin-block: 4px; padding-block: 7px; gap: 4px; }
+  .res-head { grid-template-areas: "title score stamp"; grid-template-columns: auto 1fr auto;
+    gap: 5px; padding: 3px 4px 9px; }
+  #resHeading { font-size: 18px; max-width: 48px; }
+  #resTarget { font-size: 9px; }
+  .pill { margin-bottom: 13px; padding: 2px 5px; }
   .res-score b { font-size: 34px; }
   .pill { font-size: 19px; }
   .res-score span { margin-left: 2px; font-size: 18px; }
 }
-@media (max-width: 380px) {
-  .band-1 { font-size: 11px; }
-}
+
 @media (max-width: 355px) {
   .barnav { gap: 3px; }
   .replay { gap: 3px; }
@@ -222,8 +269,10 @@ canvas.minimap.result { height: 44px; }
   .totals { font-size: 10px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .screen.active, .h-big.pop, .banner.show, #result[data-outcome] .pill,
+  #game.song .pad-area::before { transition: none; }
+  #game.song[data-phase="play"] .heading::after { opacity: .45; animation: none; }
+  .stage-name, .best-ticket, .score-track::before, .screen.active, .h-big.pop, .banner.show, #result[data-outcome] .pill,
   #result[data-outcome] .pill::after { animation: none; }
-  #result[data-outcome="final"] .result-map::after { display: none; }
+  #result[data-outcome="final"] .result-map::after, #result[data-outcome="final"] .pill::after { display: none; }
   .btn:active:not(:disabled) { transform: none; }
 }
