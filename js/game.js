@@ -1,4 +1,4 @@
-import { STAGES, LEVELS, compile, BAR, PASS_SCORE } from './phrases.js';
+import { STAGES, LEVELS, SONGS, compile, BAR, PASS_SCORE } from './phrases.js';
 import { judge, pickResponse } from './judge.js';
 import { Snare } from './audio.js';
 import { drawLane, drawMinimap, windowStart, C } from './lane.js';
@@ -6,8 +6,10 @@ import { fx } from './fx.js';
 
 const $ = (id) => document.getElementById(id);
 const audio = new Snare();
-const compiled = STAGES.map(compile);
-const N = STAGES.length;
+const compiled = [...STAGES, ...SONGS].map(compile);
+const N = STAGES.length; // 曲モードは NEXT の対象にしない
+const TABS = [...LEVELS, { id: 'song', label: 'SONG', short: 'SONG' }];
+const songAudio = {}; // id -> { buffer, version, source }
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // ---- 進み具合（端末内だけ。読めなくても遊べる）
@@ -28,11 +30,12 @@ const pad2 = (n) => String(n).padStart(2, '0');
 function inLevel(i) {
   const ph = compiled[i];
   const list = compiled.filter((p) => p.level === ph.level);
-  return { n: list.indexOf(ph) + 1, of: list.length, level: LEVELS.find((L) => L.id === ph.level) };
+  return { n: list.indexOf(ph) + 1, of: list.length, level: TABS.find((L) => L.id === ph.level) };
 }
 function badge(el, i) {
   const ph = compiled[i];
   const { n, of, level } = inLevel(i);
+  if (ph.song) { el.textContent = `SONG · ${ph.credit}`; el.classList.remove('final'); return; }
   el.textContent = ph.final ? `FINAL ${level.short} ${pad2(n)} / ${pad2(of)}` : `${level.short} ${pad2(n)} / ${pad2(of)}`;
   el.classList.toggle('final', !!ph.final);
 }
@@ -48,7 +51,7 @@ function renderTitle() {
   }
   const cur = compiled[sel].level;
   tabs.innerHTML = '';
-  LEVELS.forEach((L) => {
+  TABS.forEach((L) => {
     const list = compiled.filter((p) => p.level === L.id);
     const done = list.filter((p) => progress.cleared[p.id]).length;
     const b = document.createElement('button');
@@ -77,12 +80,80 @@ function renderTitle() {
   const { n, level } = inLevel(sel);
   const head = ph.final ? `<span class="fin">FINAL</span>` : `${level.short} ${pad2(n)}`;
   const best = progress.best[ph.id] != null ? ` ｜ BEST ${progress.best[ph.id]}` : '';
-  $('band1').innerHTML = `${head} · ${ph.name} ｜ ${ph.nBars} B ｜ ${ph.bpm} BPM${best}`;
+  $('band1').innerHTML = `${ph.song ? 'SONG' : head} · ${ph.name} ｜ ${ph.nBars} B ｜ ${ph.bpm} BPM${best}`;
   $('band2').innerHTML = ph.tags.map((t) => `<span class="tag">${t}</span>`).join('');
+  renderSongPanel(ph);
+}
+
+// ---- 曲モードの音源（同梱があれば使い、なければ遊ぶ人が読み込む）
+function renderSongPanel(ph) {
+  let panel = $('songPanel');
+  if (!panel) {
+    panel = document.createElement('div');
+    panel.id = 'songPanel';
+    panel.className = 'song-panel';
+    $('band').after(panel);
+  }
+  const start = $('startBtn');
+  if (!ph.song) { panel.hidden = true; start.disabled = false; return; }
+  panel.hidden = false;
+  const a = songAudio[ph.id];
+  const pend = songAudio.pending && songAudio.pending.ph.id === ph.id;
+  start.disabled = !a && !pend;
+  panel.innerHTML = `
+    <div class="song-title">${ph.title}<small>${ph.credit}（${ph.detail}）</small></div>
+    <div class="song-state">${a ? `READY · ${a.version.key} 版` : pend ? 'READY · SHORT 版（同梱）' : songAudio.tried ? '曲の音源を読み込むと遊べる' : 'LOADING…'}</div>
+    <div class="song-actions">
+      <label class="song-load">LOAD MP3<input type="file" accept="audio/*,.mp3,.ogg,.m4a" id="songFile"></label>
+      <a class="song-get" href="${ph.page}" target="_blank" rel="noopener">魔王魂で入手</a>
+    </div>
+    <div class="song-help">サビ16小節に合わせて叩く。ほかの版（フル版・カラオケ版）で遊ぶときは、曲ページからダウンロードして LOAD MP3 で選ぶ。</div>
+    <div class="song-err" id="songErr"></div>`;
+  $('songFile').addEventListener('change', async (e) => {
+    const f = e.target.files && e.target.files[0];
+    if (!f) return;
+    await audio.unlock();
+    try {
+      await loadSong(ph, await f.arrayBuffer());
+    } catch (err) {
+      $('songErr').textContent = err.message;
+      return;
+    }
+    renderTitle();
+  });
+  if (!a && !songAudio.tried) tryBundled(ph);
+}
+
+async function loadSong(ph, arrayBuffer) {
+  if (!audio.ctx) await audio.unlock();
+  const buffer = await audio.ctx.decodeAudioData(arrayBuffer);
+  const version = ph.versions.find((v) => Math.abs(v.dur - buffer.duration) < 1.5);
+  if (!version) throw new Error(`長さ ${buffer.duration.toFixed(1)} 秒の音源には対応していない。曲ページのショート版（約1:34）かフル版（約4:37）を選んでほしい。`);
+  songAudio[ph.id] = { buffer, version };
+}
+
+async function tryBundled(ph) {
+  songAudio.tried = true;
+  for (const url of ph.bundled || []) {
+    try {
+      const resp = await fetch(url);
+      if (!resp.ok) continue;
+      const buf = await resp.arrayBuffer();
+      songAudio.pending = { ph, buf };
+      // 音の解禁前は decode できない端末があるので、START 時に解く
+      if (compiled[sel].id === ph.id) renderTitle();
+      return;
+    } catch (e) { /* 同梱なし */ }
+  }
 }
 
 $('startBtn').addEventListener('click', async () => {
   await audio.unlock();
+  const ph = compiled[sel];
+  if (ph.song && !songAudio[ph.id] && songAudio.pending) {
+    try { await loadSong(ph, songAudio.pending.buf); } catch (e) { return; }
+  }
+  if (ph.song && !songAudio[ph.id]) return;
   startStage(sel);
 });
 $('homeBtn').addEventListener('click', goHome);
@@ -98,6 +169,7 @@ function goHome() {
 // ---- お手本 → プレイ
 function stopRun() {
   if (run && run.bus) { try { run.bus.disconnect(); } catch (e) { /* 済み */ } }
+  if (run && run.songGain) { try { run.songGain.disconnect(); } catch (e) { /* 済み */ } }
   if (run) run.dead = true;
   run = null;
 }
@@ -130,8 +202,47 @@ function startStage(i) {
   requestAnimationFrame(frame);
 }
 
+// 曲を鳴らす。fromSec（曲の中の秒）から、ctx 時刻 at に。戻り値は止めるためのノード
+function playSong(ph, at, fromSec, toSec) {
+  const a = songAudio[ph.id];
+  const c = audio.ctx;
+  const src = c.createBufferSource();
+  src.buffer = a.buffer;
+  const g = c.createGain();
+  g.gain.value = 0.85;
+  src.connect(g).connect(c.destination);
+  src.start(at, Math.max(0, fromSec));
+  const fadeAt = at + (toSec - fromSec);
+  g.gain.setValueAtTime(0.85, fadeAt);
+  g.gain.linearRampToValueAtTime(0.0001, fadeAt + 1.5);
+  src.stop(fadeAt + 1.6);
+  return g;
+}
+// 曲の中で、ある小節（アウフタクトの後の1小節目＝0）の頭が何秒か
+function songBarSec(ph, bar) {
+  return ph.firstBeat + (ph.pickupBeats + bar * 4) * ph.beatSec;
+}
+
+function scheduleSong(r) {
+  const { ph } = r;
+  const c = audio.ctx;
+  const beat = 60 / ph.bpm;
+  const dur = ph.durMs / 1000;
+  r.bus = audio.newBus();
+  r.lat = audio.latency();
+  const { version } = songAudio[ph.id];
+  const chorus = songBarSec(ph, version.chorusBar);
+  const from = songBarSec(ph, version.chorusBar - ph.leadInBars);
+  const t0 = c.currentTime + 0.3;
+  const play = t0 + (chorus - from);
+  r.t = { ci1: t0, listen: play - 4 * beat, ci2: play - 4 * beat, play, end: play + dur + 0.22 };
+  r.songGain = playSong(ph, t0, from, chorus + dur + ph.tailSec);
+  r.songFrom = from;
+}
+
 function schedule(r) {
   const { ph } = r;
+  if (ph.song) { scheduleSong(r); return; }
   const c = audio.ctx;
   const beat = 60 / ph.bpm;
   const dur = ph.durMs / 1000;
@@ -190,7 +301,11 @@ function frame() {
   let nowMs = -1e9;
   let beatIdx = -1;
   let phase;
-  if (vn < T.listen) {
+  if (ph.song && vn < T.ci2) {
+    phase = 'countin-listen';
+    setHeading('count', `${ph.title} · ${ph.credit}`, 'LEAD IN');
+    setPad(false);
+  } else if (vn < T.listen) {
     phase = 'countin-listen';
     const k = Math.max(0, Math.floor((vn - T.ci1) / beat));
     setHeading('count', 'LISTEN IN', vn < T.ci1 ? '' : String(4 - Math.min(3, k)));
@@ -426,6 +541,7 @@ $('nextBtn').addEventListener('click', () => {
 function stopReplay() {
   if (res && res.replay) {
     try { res.replay.bus.disconnect(); } catch (e) { /* 済み */ }
+    if (res.replay.songGain) { try { res.replay.songGain.disconnect(); } catch (e) { /* 済み */ } }
     res.replay = null;
   }
   $('replayYou').classList.remove('on');
@@ -439,7 +555,13 @@ function startReplay(who) {
   const { ph, taps } = res;
   const c = audio.ctx;
   const bus = audio.newBus();
-  const t0 = c.currentTime + 0.35;
+  const t0 = c.currentTime + 0.6;
+  let songGain = null;
+  if (ph.song && songAudio[ph.id]) {
+    // 曲と一緒に聴き比べる（サビの頭の少し前から）
+    const chorus = songBarSec(ph, songAudio[ph.id].version.chorusBar);
+    songGain = playSong(ph, t0 - 0.5, chorus - 0.5, chorus + ph.durMs / 1000 + 0.5);
+  }
   if (who === 'you') {
     taps.forEach((t) => audio.hit(t0 + t.ms / 1000, t.vel, bus, t.accent));
   } else {
@@ -448,8 +570,8 @@ function startReplay(who) {
       audio.hit(t0 + u.ms / 1000, u.vel, bus, u.accent);
     });
   }
-  for (let b = 0; b < ph.nBars * 4; b++) audio.click(t0 + (b * ph.beatMs) / 1000, b % 4 === 0, bus, 0.05);
-  res.replay = { who, bus, t0, tick: 0, lat: audio.latency() };
+  if (!ph.song) for (let b = 0; b < ph.nBars * 4; b++) audio.click(t0 + (b * ph.beatMs) / 1000, b % 4 === 0, bus, 0.05);
+  res.replay = { who, bus, t0, tick: 0, lat: audio.latency(), songGain };
   $(who === 'you' ? 'replayYou' : 'replayModel').classList.add('on');
   const rp = res.replay;
   const step = () => {

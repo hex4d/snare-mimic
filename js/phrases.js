@@ -286,3 +286,43 @@ export function compile(stage) {
     beatMs: 60000 / stage.bpm, durMs: tick * msPerTick, tags: tags.length ? tags : ['STRAIGHT'],
   };
 }
+
+// ---- 曲モード
+// 音源：魔王魂のショート版を assets/songs/ に同梱（音楽：魔王魂）。ほかの版は遊ぶ人が読み込める。
+// 拍の位置は、音源の打撃の立ち上がりから測った（158 BPM、最初の拍 0.789 秒、2拍のアウフタクトのあとに1小節目）。
+// 譜面は曲の採譜ではなく、この曲に合わせてドラマーが叩きそうなスネアとして組んだ（サビ16小節＋締め1小節）。
+export const SONGS = [
+  {
+    id: 'song-shining-star', level: 'song', song: true, name: 'SHINING STAR', bpm: 158,
+    title: 'シャイニングスター', artist: '魔王魂', credit: '音楽：魔王魂', detail: '作詞・作曲：森田交一　歌：詩歩',
+    page: 'https://maou.audio/14_shining_star/',
+    bundled: ['assets/songs/maou_short_14_shining_star.mp3'],
+    beatSec: 0.3797475, firstBeat: 0.789, pickupBeats: 2,
+    // 音源の長さで版を見分け、サビの頭の小節（アウフタクトを除いた1小節目＝0）を決める
+    versions: [
+      { key: 'SHORT', dur: 94.43, chorusBar: 26 },
+      { key: 'FULL', dur: 276.56, chorusBar: 40 },
+    ],
+    leadInBars: 4, tailSec: 3,
+    note: 'サビの16小節。2・4拍のバックビートに、4小節ごとのフィルとフラムの入り。',
+    bars: [
+      'FA4 | A4 | r4 | A4',
+      'r4 | A4 | r8 g8 | A4',
+      'r4 | A4 | r4 | A8 g8',
+      'r4 | A4 | n16 n16 n16 n16 | A16 n16 A16 n16',
+      'A4 | A4 | r4 | A4',
+      'r4 | A4 | r8 g16 g16 | A4',
+      'r4 | A4 | r4 | A4',
+      'n16 n16 A16 n16 | n16 n16 A16 n16 | A8 A8 | FA8 FA8',
+      'A4 | A4 | r4 | A4',
+      'r4 | A4 | r8 g8 | A4',
+      'r4 | A4 | r4 | A8 g8',
+      'r4 | A4 | n24 n24 n24 n24 n24 n24 | A4',
+      'FA4 | A4 | r4 | A4',
+      'r4 | A4 | r8 g16 g16 | A4',
+      'r4 | A4 | r16 A16 r16 A16 | r16 A16 A8',
+      'DA8 n16 n16 | A16 n16 A16 n16 | n16 n16 n16 n16 | A16 A16 A8',
+      'FA4 | r4 | r4 | r4',
+    ],
+  },
+];
