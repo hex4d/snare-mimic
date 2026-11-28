@@ -6,9 +6,6 @@
 <meta name="theme-color" content="#171918">
 <title>SNARE MIMIC</title>
 <meta name="description" content="Listen. Tap it back. A snare-only rhythm mimic game.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -22,23 +19,7 @@
       <div class="band-2" id="band2"></div>
     </div>
     <h1 class="logo">SNARE<br>MIMIC</h1>
-    <svg class="snare" viewBox="0 0 200 130" aria-hidden="true">
-      <line x1="28" y1="8" x2="92" y2="52" stroke="#FF5738" stroke-width="7" stroke-linecap="round"/>
-      <line x1="172" y1="8" x2="108" y2="52" stroke="#FF5738" stroke-width="7" stroke-linecap="round"/>
-      <circle cx="92" cy="52" r="6" fill="#FF5738"/>
-      <circle cx="108" cy="52" r="6" fill="#FF5738"/>
-      <ellipse cx="100" cy="66" rx="76" ry="18" fill="#F4F0DE"/>
-      <ellipse cx="100" cy="66" rx="70" ry="14" fill="#171918"/>
-      <ellipse cx="100" cy="66" rx="66" ry="11.5" fill="#F4F0DE"/>
-      <path d="M24 66 v36 a76 18 0 0 0 152 0 v-36 a76 18 0 0 1 -152 0z" fill="#F4F0DE"/>
-      <g fill="#171918">
-        <rect x="40" y="86" width="7" height="22" rx="1.5"/>
-        <rect x="70" y="91" width="7" height="22" rx="1.5"/>
-        <rect x="100" y="92" width="7" height="22" rx="1.5"/>
-        <rect x="130" y="91" width="7" height="22" rx="1.5"/>
-        <rect x="158" y="86" width="7" height="22" rx="1.5"/>
-      </g>
-    </svg>
+    <div class="snare-art"><img src="assets/snare-print.webp" alt="" width="852" height="718" fetchpriority="high"></div>
     <p class="tagline"><span>Listen. Tap it back.</span></p>
     <button class="btn primary" id="startBtn">START</button>
   </section>
@@ -52,12 +33,20 @@
     <div class="heading" id="heading">
       <div class="h-small" id="hSmall"></div>
       <div class="h-big" id="hBig"></div>
+      <div class="beat-lamps" id="beatLamps" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
     </div>
     <canvas class="lane" id="lane"></canvas>
     <div class="meta"><span id="metaBar">BAR 1 / 1</span><span><i class="dot" id="beatDot"></i>BPM <b id="metaBpm">120</b></span></div>
     <canvas class="minimap" id="minimap"></canvas>
     <div class="pad-area">
-      <button class="pad" id="pad" aria-label="pad"><span id="padLabel">WAIT</span></button>
+      <button class="pad" id="pad" aria-label="pad">
+        <i class="membrane" aria-hidden="true"></i>
+        <i class="impact beat" aria-hidden="true"></i><i class="impact idle" aria-hidden="true"></i>
+        <i class="impact normal" aria-hidden="true"></i><i class="impact accent" aria-hidden="true"></i>
+        <i class="impact ghost" aria-hidden="true"></i><i class="impact grace" aria-hidden="true"></i>
+        <span class="impact verdict" aria-hidden="true"></span>
+        <span id="padLabel">WAIT</span>
+      </button>
     </div>
     <div class="banner" id="banner"><div>FINAL STAGE</div><small id="bannerSub">8 BARS · GOOD LUCK.</small></div>
   </section>
@@ -82,7 +71,7 @@
       </span>
     </div>
     <canvas class="lane" id="resLane"></canvas>
-    <canvas class="minimap result" id="resMinimap"></canvas>
+    <div class="result-map"><canvas class="minimap result" id="resMinimap"></canvas></div>
     <div class="list-head"><span>POS</span><span>TYPE</span><span>JUDGE</span><span>DELTA</span></div>
     <div class="list" id="list"></div>
     <div class="totals" id="totals"></div>
@@ -90,7 +79,6 @@
       <button class="btn ghost" id="retryBtn">RETRY</button>
       <button class="btn primary" id="nextBtn">NEXT</button>
     </div>
-    <div class="ripple" id="ripple"></div>
   </section>
 
 </div>
