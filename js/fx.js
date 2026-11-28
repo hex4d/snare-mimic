@@ -2,25 +2,51 @@
 // コア（game.js）は下の関数を呼ぶだけで、判定・音・進行には影響しない。
 //
 //   phase(name, info)  画面の段階が変わった。name: 'title' | 'countin-listen' | 'listen' | 'countin-play' | 'play' | 'result'
-//                      info: { stage, final, bpm, bars }
+//                      info: { stage, final, song, bpm, bars }
 //   beat(info)         拍の頭（お手本・プレイ中）。{ index, barHead, mode: 'listen'|'play' }
 //   modelHit(info)     お手本の音が鳴った。{ vel, accent, ghost, grace }
 //   tap(info)          プレイヤーが叩いた。{ vel, accent, ghost, grace, live, pad, verdict, deltaMs }（live=false は叩けない時間）
 //                      verdict はその場の目安：'exact' | 'off' | 'extra' | 'grace'（確定の判定は結果で出る）。deltaMs は近い本体とのずれ（+ は遅い）
 //   result(info)       結果が出た。{ score, passed, final, allClear, counts }
+import { STAGES, SONGS, PASS_SCORE } from './phrases.js';
+
+const stages = [...STAGES, ...SONGS];
 const game = document.getElementById('game');
 const resultScreen = document.getElementById('result');
 const lamps = document.getElementById('beatLamps').children;
 const motion = matchMedia('(prefers-reduced-motion: reduce)');
 
-// 選択時にコアが書き換えるメタ行は、小節数・テンポ・自己ベストを一緒に改行する。
+// タイトルはコアが毎回描き直す。表示済みの進捗と自己ベストを組版する。
 const band = document.getElementById('band1');
 new MutationObserver(() => {
-  const tail = band.lastChild;
-  if (tail?.nodeType !== Node.TEXT_NODE) return;
-  const split = tail.data.indexOf(' ｜ ');
-  if (split >= 0) {
-    tail.data = tail.data.slice(0, split + 1) + tail.data.slice(split + 1).replaceAll(' ', '\u00a0');
+  if (band.querySelector('.stage-name')) return;
+  const [stage, bars, bpm, best] = band.textContent.split(' ｜ ');
+  if (!stage || !bars || !bpm) return;
+  const [code, name] = stage.split(' · ');
+  const details = document.createElement('small');
+  details.className = 'stage-meta';
+  details.textContent = [code, bars, bpm].join('  /  ');
+  const title = document.createElement('strong');
+  title.className = 'stage-name';
+  title.textContent = name;
+  band.replaceChildren(details, title);
+  if (best) {
+    const badge = document.createElement('b');
+    badge.className = 'best-ticket';
+    badge.textContent = best;
+    band.append(badge);
+  }
+  for (const tab of document.querySelectorAll('.level-tab')) {
+    const [done, total] = tab.querySelector('small').textContent.split('/').map(Number);
+    tab.style.setProperty('--progress', (100 * done / total) + '%');
+    tab.setAttribute('aria-pressed', tab.classList.contains('sel'));
+  }
+  for (const pill of document.querySelectorAll('.pill-btn')) {
+    pill.setAttribute('aria-pressed', pill.classList.contains('sel'));
+    const number = pill.querySelector('b').textContent;
+    const bars = parseInt(pill.querySelector('small').textContent, 10);
+    const cleared = pill.classList.contains('cleared') ? ', cleared' : '';
+    pill.setAttribute('aria-label', `Stage ${number}, ${bars} ${bars === 1 ? 'bar' : 'bars'}${cleared}`);
   }
 }).observe(band, { childList: true });
 
@@ -90,7 +116,15 @@ function voice({ accent, grace, ghost }) {
 
 export const fx = {
   phase(name, info) {
-    if (name === 'result') resultScreen.style.setProperty('--bars', info.bars);
+    game.classList.toggle('song', !!info.song);
+    if (name === 'result') {
+      resultScreen.classList.toggle('song', !!info.song);
+      resultScreen.style.setProperty('--bars', info.bars);
+      const target = stages[info.stage - 1].pass || PASS_SCORE;
+      resultScreen.style.setProperty('--target', target + '%');
+      document.getElementById('resTarget').textContent = 'PASS ' + target + '+';
+      document.getElementById('resHeading').textContent = info.song ? 'SONG RESULT' : 'RESULT';
+    }
     resetPad();
     game.dataset.phase = name;
     for (const lamp of lamps) lamp.classList.remove('lit');
@@ -112,7 +146,8 @@ export const fx = {
     lastVerdict = hit;
     pulse('verdict', 1);
   },
-  result({ passed, allClear }) {
+  result({ score, passed, allClear }) {
+    resultScreen.style.setProperty('--score', score + '%');
     resultScreen.dataset.outcome = allClear ? 'final' : passed ? 'clear' : 'retry';
   },
 };
