@@ -149,21 +149,36 @@ async function tryBundled(ph) {
   if (compiled[sel].id === ph.id) renderTitle();
 }
 
-$('startBtn').addEventListener('click', async () => {
-  await audio.unlock();
-  const ph = compiled[sel];
-  if (ph.song && !songAudio[ph.id] && songAudio.pending) {
+// 曲を始める前に音源をそろえる（タイトルの SONG タブを開いていなくても、同梱の音源を取りに行く）。
+// そろわなければ、曲のタブへ戻して案内を出す。
+async function ensureSong(ph) {
+  if (songAudio[ph.id]) return true;
+  if (!songAudio.pending && !songAudio.tried) await tryBundled(ph);
+  if (songAudio.pending) {
     const { buf } = songAudio.pending;
     songAudio.pending = null;
-    try { await loadSong(ph, buf, true); } catch (e) {
-      renderTitle();
-      $('songErr').textContent = `同梱の音源を読めなかった（${e.message}）。LOAD MP3 で読み込んでほしい。`;
-      return;
+    try { await loadSong(ph, buf, true); return true; } catch (e) {
+      songAudio.error = `同梱の音源を読めなかった（${e.message}）。LOAD MP3 で読み込んでほしい。`;
     }
   }
-  if (ph.song && !songAudio[ph.id]) return;
-  startStage(sel);
-});
+  return false;
+}
+async function startWithSong(i) {
+  await audio.unlock();
+  const ph = compiled[i];
+  if (ph.song && !(await ensureSong(ph))) {
+    stopRun();
+    stopReplay();
+    sel = i;
+    renderTitle();
+    show('title');
+    if (songAudio.error) $('songErr').textContent = songAudio.error;
+    return;
+  }
+  startStage(i);
+}
+
+$('startBtn').addEventListener('click', () => startWithSong(sel));
 $('homeBtn').addEventListener('click', goHome);
 $('homeBtn2').addEventListener('click', goHome);
 function goHome() {
@@ -569,10 +584,10 @@ $('resMinimap').addEventListener('click', (e) => {
 });
 $('prevBar').addEventListener('click', () => { if (res && res.bar > 0) { res.bar--; res.selRow = -1; renderList(); drawResult(); } });
 $('nextBar').addEventListener('click', () => { if (res && res.bar < res.ph.nBars - 1) { res.bar++; res.selRow = -1; renderList(); drawResult(); } });
-$('retryBtn').addEventListener('click', () => { if (res) startStage(res.i); });
+$('retryBtn').addEventListener('click', () => { if (res) startWithSong(res.i); });
 $('nextBtn').addEventListener('click', () => {
   if (!res) return;
-  if (res.passed && res.ph.final) { const k = compiled.findIndex((p) => p.song); if (k >= 0) startStage(k); }
+  if (res.passed && res.ph.final) { const k = compiled.findIndex((p) => p.song); if (k >= 0) startWithSong(k); }
   else if (res.i < N - 1) startStage(res.i + 1);
 });
 

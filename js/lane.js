@@ -107,6 +107,8 @@ export function drawLane(canvas, s) {
   const inBar = (tick) => !(s.mode === 'result' && ph.nBars > 1) || (tick >= ws && tick < ws + BAR);
   groups(ph).forEach((gr) => {
     if (!inBar(gr.first.tick)) return;
+    // 表示窓の右端より先（次の小節）から始まる括弧は描かない
+    if (gr.first.tick >= ws + BAR - 1) return;
     const x1 = X(gr.first.tick) - 3;
     const x2 = X(gr.last.tick) + 3;
     if (x2 < ox - 10 || x1 > ox + dw + 10) return;

@@ -1,0 +1,53 @@
+{
+  "ext06Res": {
+    "score": 100,
+    "nextText": "NEXT: SONG",
+    "nextDisabled": false
+  },
+  "afterNextSong": {
+    "gameActive": true,
+    "gameBadge": "SONG · 音楽：魔王魂",
+    "hSmall": "",
+    "hBig": "",
+    "padLabel": "WAIT",
+    "runId": "song-shining-star",
+    "runHasScheduleT": false
+  },
+  "errs": [
+    "PAGEERROR: Cannot destructure property 'version' of 'songAudio[ph.id]' as it is undefined."
+  ],
+  "songAttempts": [
+    {
+      "attempt": 1,
+      "seed": 12401,
+      "score": 87,
+      "passed": true,
+      "pill": "CLEARED",
+      "counts": {
+        "exact": 30,
+        "off": 9,
+        "miss": 0,
+        "extra": 1
+      },
+      "resHeading": "SONG RESULT",
+      "resTarget": "PASS 85+",
+      "nextText": "NEXT",
+      "nextDisabled": true
+    }
+  ],
+  "finalSongRes": {
+    "score": 87,
+    "passed": true,
+    "pill": "CLEARED",
+    "counts": {
+      "exact": 30,
+      "off": 9,
+      "miss": 0,
+      "extra": 1
+    },
+    "resHeading": "SONG RESULT",
+    "resTarget": "PASS 85+",
+    "nextText": "NEXT",
+    "nextDisabled": true
+  }
+}
