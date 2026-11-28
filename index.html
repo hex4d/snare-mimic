@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#171918">
+<title>SNARE MIMIC</title>
+<meta name="description" content="Listen. Tap it back. A snare-only rhythm mimic game.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;900&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- タイトル -->
+  <section id="title" class="screen active">
+    <div class="stage-pills" id="pills"></div>
+    <div class="band" id="band">
+      <div class="band-1" id="band1"></div>
+      <div class="band-2" id="band2"></div>
+    </div>
+    <h1 class="logo">SNARE<br>MIMIC</h1>
+    <svg class="snare" viewBox="0 0 200 130" aria-hidden="true">
+      <line x1="28" y1="8" x2="92" y2="52" stroke="#FF5738" stroke-width="7" stroke-linecap="round"/>
+      <line x1="172" y1="8" x2="108" y2="52" stroke="#FF5738" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="92" cy="52" r="6" fill="#FF5738"/>
+      <circle cx="108" cy="52" r="6" fill="#FF5738"/>
+      <ellipse cx="100" cy="66" rx="76" ry="18" fill="#F4F0DE"/>
+      <ellipse cx="100" cy="66" rx="70" ry="14" fill="#171918"/>
+      <ellipse cx="100" cy="66" rx="66" ry="11.5" fill="#F4F0DE"/>
+      <path d="M24 66 v36 a76 18 0 0 0 152 0 v-36 a76 18 0 0 1 -152 0z" fill="#F4F0DE"/>
+      <g fill="#171918">
+        <rect x="40" y="86" width="7" height="22" rx="1.5"/>
+        <rect x="70" y="91" width="7" height="22" rx="1.5"/>
+        <rect x="100" y="92" width="7" height="22" rx="1.5"/>
+        <rect x="130" y="91" width="7" height="22" rx="1.5"/>
+        <rect x="158" y="86" width="7" height="22" rx="1.5"/>
+      </g>
+    </svg>
+    <p class="tagline"><span>Listen. Tap it back.</span></p>
+    <button class="btn primary" id="startBtn">START</button>
+  </section>
+
+  <!-- お手本・プレイ -->
+  <section id="game" class="screen">
+    <header class="topbar">
+      <button class="home" id="homeBtn">SNARE MIMIC</button>
+      <span class="stage-badge" id="gameBadge">STAGE 01 / 07</span>
+    </header>
+    <div class="heading" id="heading">
+      <div class="h-small" id="hSmall"></div>
+      <div class="h-big" id="hBig"></div>
+    </div>
+    <canvas class="lane" id="lane"></canvas>
+    <div class="meta"><span id="metaBar">BAR 1 / 1</span><span><i class="dot" id="beatDot"></i>BPM <b id="metaBpm">120</b></span></div>
+    <canvas class="minimap" id="minimap"></canvas>
+    <div class="pad-area">
+      <button class="pad" id="pad" aria-label="pad"><span id="padLabel">WAIT</span></button>
+    </div>
+    <div class="banner" id="banner"><div>FINAL STAGE</div><small id="bannerSub">8 BARS · GOOD LUCK.</small></div>
+  </section>
+
+  <!-- 結果 -->
+  <section id="result" class="screen">
+    <header class="topbar">
+      <button class="home" id="homeBtn2">SNARE MIMIC</button>
+      <span class="stage-badge" id="resBadge">STAGE 01 / 07</span>
+    </header>
+    <div class="res-head">
+      <div class="res-title"><span>RESULT</span><em class="pill" id="resPill">CLEARED</em></div>
+      <div class="res-score"><b id="resScore">0</b><span>/ 100</span></div>
+    </div>
+    <div class="barnav">
+      <button id="prevBar" aria-label="previous bar">&lt;</button>
+      <span id="barLabel">BAR 1 / 1</span>
+      <button id="nextBar" aria-label="next bar">&gt;</button>
+      <span class="replay">
+        <button id="replayYou">▶ YOU</button>
+        <button id="replayModel">▶ MODEL</button>
+      </span>
+    </div>
+    <canvas class="lane" id="resLane"></canvas>
+    <canvas class="minimap result" id="resMinimap"></canvas>
+    <div class="list-head"><span>POS</span><span>TYPE</span><span>JUDGE</span><span>DELTA</span></div>
+    <div class="list" id="list"></div>
+    <div class="totals" id="totals"></div>
+    <div class="actions">
+      <button class="btn ghost" id="retryBtn">RETRY</button>
+      <button class="btn primary" id="nextBtn">NEXT</button>
+    </div>
+    <div class="ripple" id="ripple"></div>
+  </section>
+
+</div>
+<script type="module" src="js/game.js"></script>
+</body>
+</html>
