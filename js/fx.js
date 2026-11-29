@@ -114,7 +114,8 @@ function renderHits() {
   for (const [name, strength] of pending) {
     const { ms, start, end } = strokes[name];
     const reduced = motion.matches;
-    const opacity = strength * (reduced ? .9 : 1);
+    const ghostVerdict = name === 'verdict' && lastVerdict.ghost;
+    const opacity = strength * (ghostVerdict ? .78 : 1) * (reduced ? .9 : 1);
     const keys = [{ opacity }, { opacity, offset: name === 'verdict' ? .65 : .24 }, { opacity: 0 }];
     if (!reduced && start !== end) {
       keys[0].transform = 'scale(' + start + ')';
@@ -125,11 +126,12 @@ function renderHits() {
       const { verdict, deltaMs } = lastVerdict;
       if (!marks[verdict]) continue;
       layers.verdict.dataset.judge = verdict;
+      layers.verdict.toggleAttribute('data-ghost', ghostVerdict);
       const timing = verdict === 'off' && Number.isFinite(deltaMs) ? (deltaMs < 0 ? ' EARLY' : ' LATE') : '';
       layers.verdict.textContent = marks[verdict] + timing;
     }
     active.set(name, layers[name].animate(keys, {
-      duration: ms, easing: 'ease-out',
+      duration: ghostVerdict ? 240 : ms, easing: 'ease-out',
     }));
   }
   strikePending();

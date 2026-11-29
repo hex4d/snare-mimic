@@ -170,6 +170,7 @@ canvas.minimap.hide { visibility: hidden; }
 .rim-response[data-mark="late"] { background: conic-gradient(from 74deg, var(--off) 0 32deg, transparent 32deg); }
 .impact.verdict { inset: auto auto 66%; border: 1px solid currentColor; border-radius: 2px;
   padding: 3px 7px; color: var(--text); background: #171918; font: 700 12px/1.2 var(--mono); }
+.impact.verdict[data-ghost] { padding: 2px 5px; font-size: 11.5px; }
 .verdict[data-judge="exact"] { color: var(--exact); }
 .verdict[data-judge="off"] { color: var(--off); }
 .verdict[data-judge="extra"] { color: var(--extra); }
