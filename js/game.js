@@ -241,7 +241,9 @@ function startStage(i) {
   const firstHit = ph.hits.length ? ph.hits[0].ms : 0;
   const first = ph.units[0];
   // 叩き始めてよい時刻：先頭に前打音があればその手前、なければ1拍目の許容幅（60〜90ms）
-  const minMs = first && first.graces.length ? firstHit - 60 : -Math.max(60, Math.min(90, first ? first.early.good : 60));
+  // 曲は譜面の頭に休符があり（歌い出しの弱起）、最初の音の手前から受け付ける
+  const lead = ph.song && first ? first.ms : 0;
+  const minMs = first && first.graces.length ? firstHit - 60 : lead - Math.max(60, Math.min(90, first ? first.early.good : 60));
   run = { i, ph, taps: [], consumed: new Array(ph.hits.length).fill(false), phase: '', lastBeat: -1, lit: 0, minMs, heat: 0, lastMiss: 0 };
   storyState.setResume(ph.id);
   setVenue(ph, i);
@@ -311,12 +313,15 @@ function scheduleSong(r) {
   r.bus = audio.newBus();
   r.lat = audio.latency();
   const { version } = songAudio[ph.id];
-  const chorus = songBarSec(ph, version.chorusBar);
+  // 譜面の頭（サビの startBar 小節前）と、最初の音（サビの歌い出し）
+  const start = songBarSec(ph, version.chorusBar + (ph.startBar || 0));
   const from = songBarSec(ph, version.chorusBar - ph.leadInBars);
   const t0 = c.currentTime + 0.3;
-  const play = t0 + (chorus - from);
-  r.t = { ci1: t0, listen: play - 4 * beat, ci2: play - 4 * beat, play, end: play + dur + 0.22 };
-  r.songGain = playSong(ph, t0, from, chorus + dur + ph.tailSec);
+  const play = t0 + (start - from);
+  const go = play + (ph.units.length ? ph.units[0].ms : 0) / 1000;
+  // カウントは最初の音の直前4拍。go までは GET READY
+  r.t = { ci1: t0, listen: go - 4 * beat, ci2: go - 4 * beat, play, go, end: play + dur + 0.22 };
+  r.songGain = playSong(ph, t0, from, start + dur + ph.tailSec);
   r.songFrom = from;
 }
 
@@ -398,7 +403,7 @@ function frame() {
     beatIdx = Math.floor(nowMs / ph.beatMs);
     setHeading('listen', '', 'LISTEN.');
     setPad(false);
-  } else if (vn < T.play) {
+  } else if (vn < (T.go || T.play)) {
     phase = 'countin-play';
     const k = Math.floor((vn - T.ci2) / beat);
     setHeading('count', 'GET READY', String(4 - Math.min(3, k)));
@@ -406,6 +411,7 @@ function frame() {
     setPad(liveSoon, liveSoon ? 'TAP' : 'READY');
     mode = 'play';
     nowMs = (vn - T.play) * 1000;
+    curTick = Math.max(0, nowMs / ph.msPerTick);
   } else if (vn < T.end + 0.25) {
     mode = 'play';
     phase = 'play';
@@ -672,7 +678,7 @@ function startReplay(who) {
   let songGain = null;
   if (ph.song && songAudio[ph.id]) {
     // 曲と一緒に聴き比べる（サビの頭の少し前から）
-    const chorus = songBarSec(ph, songAudio[ph.id].version.chorusBar);
+    const chorus = songBarSec(ph, songAudio[ph.id].version.chorusBar + (ph.startBar || 0));
     songGain = playSong(ph, t0 - 0.5, chorus - 0.5, chorus + ph.durMs / 1000 + 0.5);
   }
   if (who === 'you') {
