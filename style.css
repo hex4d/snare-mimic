@@ -77,8 +77,7 @@ button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
 .song-panel:not([hidden]) { flex: none; margin-block: 8px; padding: 10px 12px;
   border: 1px solid var(--beat); border-left: 4px solid var(--accent); background: var(--surface);
   display: grid; gap: 7px; }
-.song-panel:not([hidden]) ~ .tagline { display: none; }
-.song-panel:not([hidden]) ~ .snare-art { margin-bottom: 8px; background: right 44% / cover url('assets/shining-star-sleeve.webp'); }
+.song-panel:not([hidden]) ~ .snare-art { background: right 44% / cover url('assets/shining-star-sleeve.webp'); }
 .song-title { font: 900 clamp(19px, 5.5vw, 24px)/1.2 var(--display); }
 .song-title small { display: block; margin-top: 4px; font: 500 11px/1.45 var(--mono); }
 .song-state { color: var(--bright); font: 700 11px/1.4 var(--mono); }
@@ -242,6 +241,8 @@ canvas.minimap.result { height: 44px; }
 @keyframes stamp-echo { from { opacity: .8; transform: scale(1); } to { opacity: 0; transform: scale(1.35); } }
 
 @media (max-height: 700px) {
+  .song-panel:not([hidden]) ~ .tagline { display: none; }
+  .song-panel:not([hidden]) ~ .snare-art { margin-bottom: 8px; }
   .heading { height: 60px; }
   .h-big { font-size: 40px; }
   .heading.count .h-big { font-size: 38px; }
