@@ -1,0 +1,368 @@
+{
+  "title390x664": {
+    "innerW": 390,
+    "innerH": 664,
+    "scrollW": 390,
+    "scrollH": 664,
+    "taglineVisible": true
+  },
+  "startTrace": [
+    {
+      "vnRelPlayMs": -782,
+      "curTick": 0,
+      "hSmall": "シャイニングスター · 音楽：魔王魂",
+      "hBig": "LEAD IN",
+      "padLabel": "WAIT",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": -712,
+      "curTick": 0,
+      "hSmall": "シャイニングスター · 音楽：魔王魂",
+      "hBig": "LEAD IN",
+      "padLabel": "WAIT",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": -642,
+      "curTick": 0,
+      "hSmall": "シャイニングスター · 音楽：魔王魂",
+      "hBig": "LEAD IN",
+      "padLabel": "WAIT",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": -573,
+      "curTick": 0,
+      "hSmall": "シャイニングスター · 音楽：魔王魂",
+      "hBig": "LEAD IN",
+      "padLabel": "WAIT",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": -480,
+      "curTick": 0,
+      "hSmall": "シャイニングスター · 音楽：魔王魂",
+      "hBig": "LEAD IN",
+      "padLabel": "WAIT",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": -410,
+      "curTick": 0,
+      "hSmall": "シャイニングスター · 音楽：魔王魂",
+      "hBig": "LEAD IN",
+      "padLabel": "WAIT",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": -341,
+      "curTick": 0,
+      "hSmall": "GET READY",
+      "hBig": "4",
+      "padLabel": "READY",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": -271,
+      "curTick": 0,
+      "hSmall": "GET READY",
+      "hBig": "4",
+      "padLabel": "READY",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": -201,
+      "curTick": 0,
+      "hSmall": "GET READY",
+      "hBig": "4",
+      "padLabel": "READY",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": -108,
+      "curTick": 0,
+      "hSmall": "GET READY",
+      "hBig": "4",
+      "padLabel": "READY",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": -39,
+      "curTick": 0,
+      "hSmall": "GET READY",
+      "hBig": "4",
+      "padLabel": "READY",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": 31,
+      "curTick": 39,
+      "hSmall": "GET READY",
+      "hBig": "3",
+      "padLabel": "READY",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": 101,
+      "curTick": 127,
+      "hSmall": "GET READY",
+      "hBig": "3",
+      "padLabel": "READY",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": 193,
+      "curTick": 245,
+      "hSmall": "GET READY",
+      "hBig": "3",
+      "padLabel": "READY",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": 263,
+      "curTick": 333,
+      "hSmall": "GET READY",
+      "hBig": "3",
+      "padLabel": "READY",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": 333,
+      "curTick": 421,
+      "hSmall": "GET READY",
+      "hBig": "3",
+      "padLabel": "READY",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": 402,
+      "curTick": 509,
+      "hSmall": "GET READY",
+      "hBig": "2",
+      "padLabel": "READY",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": 495,
+      "curTick": 626,
+      "hSmall": "GET READY",
+      "hBig": "2",
+      "padLabel": "READY",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": 565,
+      "curTick": 714,
+      "hSmall": "GET READY",
+      "hBig": "2",
+      "padLabel": "READY",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": 635,
+      "curTick": 802,
+      "hSmall": "GET READY",
+      "hBig": "2",
+      "padLabel": "READY",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": 704,
+      "curTick": 890,
+      "hSmall": "GET READY",
+      "hBig": "2",
+      "padLabel": "READY",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": 797,
+      "curTick": 1008,
+      "hSmall": "GET READY",
+      "hBig": "1",
+      "padLabel": "READY",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": 867,
+      "curTick": 1096,
+      "hSmall": "GET READY",
+      "hBig": "1",
+      "padLabel": "READY",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": 937,
+      "curTick": 1184,
+      "hSmall": "GET READY",
+      "hBig": "1",
+      "padLabel": "READY",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": 1006,
+      "curTick": 1272,
+      "hSmall": "GET READY",
+      "hBig": "1",
+      "padLabel": "READY",
+      "padLive": false
+    },
+    {
+      "vnRelPlayMs": 1076,
+      "curTick": 1360,
+      "hSmall": "GET READY",
+      "hBig": "1",
+      "padLabel": "TAP",
+      "padLive": true
+    },
+    {
+      "vnRelPlayMs": 1169,
+      "curTick": 1477,
+      "hSmall": "",
+      "hBig": "YOUR TURN.",
+      "padLabel": "TAP",
+      "padLive": true
+    },
+    {
+      "vnRelPlayMs": 1238,
+      "curTick": 1565,
+      "hSmall": "",
+      "hBig": "YOUR TURN.",
+      "padLabel": "TAP",
+      "padLive": true
+    },
+    {
+      "vnRelPlayMs": 1308,
+      "curTick": 1653,
+      "hSmall": "",
+      "hBig": "YOUR TURN.",
+      "padLabel": "TAP",
+      "padLive": true
+    }
+  ],
+  "lateGhostPlus58": {
+    "score": 72,
+    "passed": false,
+    "counts": {
+      "exact": 50,
+      "off": 2,
+      "miss": 12,
+      "extra": 12
+    },
+    "ghostSample": [
+      {
+        "i": 2,
+        "bar": 1,
+        "pos": "2.3",
+        "status": "miss",
+        "delta": null
+      },
+      {
+        "i": 5,
+        "bar": 2,
+        "pos": "3.3",
+        "status": "miss",
+        "delta": null
+      },
+      {
+        "i": 8,
+        "bar": 3,
+        "pos": "4.3",
+        "status": "miss",
+        "delta": null
+      },
+      {
+        "i": 11,
+        "bar": 4,
+        "pos": "5.3",
+        "status": "miss",
+        "delta": null
+      },
+      {
+        "i": 14,
+        "bar": 5,
+        "pos": "6.3",
+        "status": "off",
+        "delta": 52.7
+      },
+      {
+        "i": 17,
+        "bar": 6,
+        "pos": "7.3",
+        "status": "miss",
+        "delta": null
+      }
+    ],
+    "extrasSample": [
+      {
+        "j": 3,
+        "ms": 2631.6
+      },
+      {
+        "j": 6,
+        "ms": 4140.9
+      },
+      {
+        "j": 9,
+        "ms": 5673.4
+      },
+      {
+        "j": 12,
+        "ms": 7182.7
+      },
+      {
+        "j": 18,
+        "ms": 10224.5
+      },
+      {
+        "j": 21,
+        "ms": 11733.8
+      }
+    ]
+  },
+  "fast16thNormal": [
+    {
+      "seed": 9301,
+      "score": 83,
+      "passed": false,
+      "counts": {
+        "exact": 48,
+        "off": 12,
+        "miss": 4,
+        "extra": 1
+      },
+      "heat": 0.613,
+      "fillGhostMiss": 2,
+      "addedGhostMiss": 1
+    },
+    {
+      "seed": 9302,
+      "score": 72,
+      "passed": false,
+      "counts": {
+        "exact": 41,
+        "off": 15,
+        "miss": 8,
+        "extra": 5
+      },
+      "heat": 0.332,
+      "fillGhostMiss": 1,
+      "addedGhostMiss": 3
+    },
+    {
+      "seed": 9303,
+      "score": 69,
+      "passed": false,
+      "counts": {
+        "exact": 34,
+        "off": 21,
+        "miss": 9,
+        "extra": 0
+      },
+      "heat": 0.234,
+      "fillGhostMiss": 0,
+      "addedGhostMiss": 3
+    }
+  ],
+  "rowSelectedAfterTap": true
+}

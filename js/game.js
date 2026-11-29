@@ -136,7 +136,7 @@ function renderSongPanel(ph) {
       <label class="song-load">LOAD MP3<input type="file" accept="audio/*,.mp3,.ogg,.m4a" id="songFile"></label>
       <a class="song-get" href="${ph.page}" target="_blank" rel="noopener">魔王魂で入手</a>
     </div>
-    <div class="song-help">サビ16小節に合わせて叩く。ほかの版（フル版・カラオケ版）で遊ぶときは、曲ページからダウンロードして LOAD MP3 で選ぶ。</div>
+    <div class="song-help">サビの歌い出し（1拍前の入り）から16小節を叩く（入りの小節を含めて17小節）。ほかの版（フル版・カラオケ版）で遊ぶときは、曲ページからダウンロードして LOAD MP3 で選ぶ。</div>
     <div class="song-err" id="songErr"></div>`;
   $('songFile').addEventListener('change', async (e) => {
     const f = e.target.files && e.target.files[0];
@@ -243,7 +243,9 @@ function startStage(i) {
   // 叩き始めてよい時刻：先頭に前打音があればその手前、なければ1拍目の許容幅（60〜90ms）
   // 曲は譜面の頭に休符があり（歌い出しの弱起）、最初の音の手前から受け付ける
   const lead = ph.song && first ? first.ms : 0;
-  const minMs = first && first.graces.length ? firstHit - 60 : lead - Math.max(60, Math.min(90, first ? first.early.good : 60));
+  // 曲は最初の音の前に音がないので、構えやすいよう少し早め（〜150ms 手前）から受け付ける
+  const early = ph.song && first ? Math.min(150, first.early.loose) : Math.max(60, Math.min(90, first ? first.early.good : 60));
+  const minMs = first && first.graces.length ? firstHit - 60 : lead - early;
   // 演出側の効果音が同じ音の出口（遅れの補正・コンプレッサー込み）を使えるように渡す
   fx.audio?.({ ctx: audio.ctx, dest: audio.bus, latency: () => audio.latency() });
   run = { i, ph, taps: [], consumed: new Array(ph.hits.length).fill(false), phase: '', lastBeat: -1, lit: 0, minMs, heat: 0, lastMiss: 0 };
@@ -452,7 +454,8 @@ function frame() {
   }
   drawLane($('lane'), {
     ph, mode, winStart: ws, nowMs, taps: mode === 'play' ? r.taps : [], jr,
-    cursor: mode === 'idle' ? null : { tick: curTick, color: mode === 'listen' ? C.accent : C.text, trail: mode === 'play' },
+    // 曲のカウント中、譜面の頭より前はカーソルを出さない（止まって見えないように）
+    cursor: mode === 'idle' || (ph.song && nowMs < 0) ? null : { tick: curTick, color: mode === 'listen' ? C.accent : C.text, trail: mode === 'play' },
   });
   const curBar = Math.min(ph.nBars - 1, Math.floor(curTick / BAR));
   $('metaBar').textContent = `BAR ${curBar + 1} / ${ph.nBars}`;
