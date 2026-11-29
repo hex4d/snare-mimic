@@ -53,4 +53,20 @@ assert.ok(cooled < h && cooled > 0);
 assert.equal(nextHeat(0.1, 'clear', 0.65), 0.65);
 assert.ok(nextHeat(0.6, 'fail', 1) < 0.6);
 assert.equal(nextHeat(0, 'miss', 1), 0);
+// 合格ペースの長いフレーズでも演奏中に育つ（ROUND7：THE GAUNTLET 78E/26O/8M/2X で 0.11 だった）
+{
+  const sim = (units, e, o, m, x) => {
+    let v = nextHeat(0, 'reset', 1, units);
+    const ev = [...Array(e).fill('exact'), ...Array(o).fill('off'), ...Array(m).fill('miss'), ...Array(x).fill('extra')];
+    // 混ぜて流す
+    ev.sort((a, b) => (a.charCodeAt(1) * 7 + b.length) % 3 - 1);
+    for (const k of ev) v = nextHeat(v, k, 1, units);
+    return v;
+  };
+  assert.ok(sim(112, 78, 26, 8, 2) > 0.4, 'gauntlet pass pace');
+  assert.ok(sim(39, 23, 10, 6, 0) > 0.25, 'storm pass pace');
+  assert.ok(sim(55, 34, 17, 4, 2) > 0.35, 'corps pass pace');
+  // 大崩れは冷める
+  assert.ok(sim(112, 20, 20, 60, 10) < 0.15, 'collapse cools');
+}
 console.log('story ok');

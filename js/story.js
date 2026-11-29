@@ -79,14 +79,18 @@ export const storyState = {
 };
 
 // ---- 客席の熱量（0〜cap）。合うと育ち、ずれ・余分・叩き逃しで少し冷める。
-// 増減は会場の上限に比例。EXACT の伸びは音の数 units で割り、全部合わせたころに上限の手前まで育つ
-// （短いフレーズでも演奏中に沸き、長いフレーズでも序盤で頭打ちにならない）
-export const HEAT = { start: 0.1, fill: 0.9, off: -0.02, extra: -0.04, miss: -0.06 };
+// 増減は会場の上限に比例。1音あたりの伸び step は音の数 units で割り、全部合わせたころに上限の手前まで育つ。
+// 冷め方も step に比例させる（長いフレーズで1回のミスが何回分もの EXACT を打ち消さない）。
+// ただし短いフレーズで冷めすぎないよう、冷める側の step は 0.05 で頭打ち
+export const HEAT = { start: 0.1, fill: 0.9, off: -0.5, extra: -1, miss: -1.5, coolStep: 0.05 };
 export function nextHeat(heat, event, cap = 1, units = 18) {
   if (event === 'reset') return HEAT.start * cap;
   if (event === 'clear' || event === 'final-clear') return cap;
   if (event === 'fail' || event === 'final-fail') return heat * 0.5;
-  const d = event === 'exact' ? HEAT.fill / Math.max(1, units) : HEAT[event];
-  if (d == null) return heat;
+  const step = HEAT.fill / Math.max(1, units);
+  let d;
+  if (event === 'exact') d = step;
+  else if (HEAT[event] != null && event !== 'start' && event !== 'fill') d = HEAT[event] * Math.min(step, HEAT.coolStep);
+  else return heat;
   return Math.max(0, Math.min(cap, heat + d * cap));
 }

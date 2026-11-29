@@ -429,7 +429,8 @@ function frame() {
     fx.beat({ index: beatIdx, barHead: beatIdx % 4 === 0, mode });
   }
   if (mode === 'listen') {
-    while (r.lit < ph.hits.length && ph.hits[r.lit].ms <= nowMs) {
+    // 描画が1フレーム遅れるぶん、少し先読みして叩く姿勢を出す（音には関係しない）
+    while (r.lit < ph.hits.length && ph.hits[r.lit].ms <= nowMs + 16) {
       const h = ph.hits[r.lit++];
       const u = ph.units[h.unit];
       fx.modelHit({ vel: h.vel, accent: h.accent, ghost: !h.grace && u.ghost, grace: h.grace });

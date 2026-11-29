@@ -1,0 +1,2699 @@
+{
+  "profile": "normal",
+  "navNetworkIdleMs": 1480,
+  "introToPlayMs": 106,
+  "introInfo": {
+    "introActive": true,
+    "titleActive": false,
+    "intro1": "「閉店後の試奏は、直した楽器だけ」",
+    "intro2": "今日、リツが直したのはスネア一台。",
+    "goText": "叩きに行く",
+    "skipText": "スキップ",
+    "imgLoaded": true,
+    "imgNatural": {
+      "w": 744,
+      "h": 992
+    },
+    "innerW": 390,
+    "scrollW": 390,
+    "innerH": 664,
+    "scrollH": 664,
+    "goRect": {
+      "x": 16,
+      "y": 594,
+      "width": 358,
+      "height": 56,
+      "top": 594,
+      "right": 374,
+      "bottom": 650,
+      "left": 16
+    },
+    "localStorage": {}
+  },
+  "stages": [
+    {
+      "idx": 0,
+      "tag": "BEG 01",
+      "level": "beginner",
+      "pos": 1,
+      "id": "b1",
+      "name": "FIRST HIT",
+      "bpm": 80,
+      "nBars": 1,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 83,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 4,
+        "off": 2,
+        "miss": 0,
+        "extra": 0
+      },
+      "resStory": "ドン。……ちゃんと鳴る。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10001,
+          "score": 83,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.264,
+          "resStory": "ドン。……ちゃんと鳴る。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "beginner",
+            "event": "off",
+            "audOpacity": "0.77712",
+            "performerPose": "idle",
+            "rows": [
+              {
+                "row": "front",
+                "pose": null,
+                "opacity": "1",
+                "childCount": 2
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "0.832",
+            "rows": [
+              {
+                "row": "front",
+                "pose": null,
+                "opacity": "1"
+              }
+            ]
+          },
+          "counts": {
+            "exact": 4,
+            "off": 2,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 58,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 1,
+      "tag": "BEG 02",
+      "level": "beginner",
+      "pos": 2,
+      "id": "b2",
+      "name": "ROCK FILL",
+      "bpm": 84,
+      "nBars": 1,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 100,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 9,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "resStory": "タカタカ、ドン。ねじ箱が跳ねた。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10101,
+          "score": 100,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.4,
+          "resStory": "タカタカ、ドン。ねじ箱が跳ねた。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "beginner",
+            "event": "exact",
+            "audOpacity": "0.832",
+            "performerPose": "accent",
+            "rows": [
+              {
+                "row": "front",
+                "pose": null,
+                "opacity": "1",
+                "childCount": 2
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "0.832",
+            "rows": [
+              {
+                "row": "front",
+                "pose": null,
+                "opacity": "1"
+              }
+            ]
+          },
+          "counts": {
+            "exact": 9,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 33,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 2,
+      "tag": "BEG 03",
+      "level": "beginner",
+      "pos": 3,
+      "id": "b3",
+      "name": "MARCH STEP",
+      "bpm": 88,
+      "nBars": 1,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 88,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 7,
+        "off": 2,
+        "miss": 0,
+        "extra": 0
+      },
+      "resStory": "窓の外、ひとり聴いてる。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10201,
+          "score": 88,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.304,
+          "resStory": "窓の外、ひとり聴いてる。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "beginner",
+            "event": "exact",
+            "audOpacity": "0.80512",
+            "performerPose": "accent",
+            "rows": [
+              {
+                "row": "front",
+                "pose": null,
+                "opacity": "1",
+                "childCount": 2
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "0.832",
+            "rows": [
+              {
+                "row": "front",
+                "pose": null,
+                "opacity": "1"
+              }
+            ]
+          },
+          "counts": {
+            "exact": 7,
+            "off": 2,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 58,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 3,
+      "tag": "BEG 04",
+      "level": "beginner",
+      "pos": 4,
+      "id": "b5",
+      "name": "COUNT OFF",
+      "bpm": 92,
+      "nBars": 2,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 97,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 19,
+        "off": 1,
+        "miss": 0,
+        "extra": 0
+      },
+      "resStory": "いち、に。今度は二小節ぶん。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10301,
+          "score": 97,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.374,
+          "resStory": "いち、に。今度は二小節ぶん。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "beginner",
+            "event": "exact",
+            "audOpacity": "0.80456",
+            "performerPose": "idle",
+            "rows": [
+              {
+                "row": "front",
+                "pose": null,
+                "opacity": "1",
+                "childCount": 2
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "0.832",
+            "rows": [
+              {
+                "row": "front",
+                "pose": null,
+                "opacity": "1"
+              }
+            ]
+          },
+          "counts": {
+            "exact": 19,
+            "off": 1,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 34,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 4,
+      "tag": "BEG 05",
+      "level": "beginner",
+      "pos": 5,
+      "id": 1,
+      "name": "BACKBEAT CALL",
+      "bpm": 96,
+      "nBars": 1,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 92,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 6,
+        "off": 1,
+        "miss": 0,
+        "extra": 0
+      },
+      "resStory": "隙間を空けたら、窓をトン、トン。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10401,
+          "score": 92,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.341,
+          "resStory": "隙間を空けたら、窓をトン、トン。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "beginner",
+            "event": "exact",
+            "audOpacity": "0.80096",
+            "performerPose": "idle",
+            "rows": [
+              {
+                "row": "front",
+                "pose": null,
+                "opacity": "1",
+                "childCount": 2
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "0.832",
+            "rows": [
+              {
+                "row": "front",
+                "pose": null,
+                "opacity": "1"
+              }
+            ]
+          },
+          "counts": {
+            "exact": 6,
+            "off": 1,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 35,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 5,
+      "tag": "BEG 06",
+      "level": "beginner",
+      "pos": 6,
+      "id": "b6",
+      "name": "SIXTEEN RUN",
+      "bpm": 96,
+      "nBars": 2,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 87,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 20,
+        "off": 7,
+        "miss": 0,
+        "extra": 0
+      },
+      "resStory": "「今夜、うちの地下で叩かない？」",
+      "resStorySlip": false,
+      "resNextNote": "地下の小箱　五人。全員と目が合う。",
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10501,
+          "score": 87,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.251,
+          "resStory": "「今夜、うちの地下で叩かない？」",
+          "resStorySlip": false,
+          "resNextNote": "地下の小箱　五人。全員と目が合う。",
+          "midCrowd": {
+            "venue": "beginner",
+            "event": "off",
+            "audOpacity": "0.7872",
+            "performerPose": "rebound",
+            "rows": [
+              {
+                "row": "front",
+                "pose": null,
+                "opacity": "1",
+                "childCount": 2
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "0.832",
+            "rows": [
+              {
+                "row": "front",
+                "pose": null,
+                "opacity": "1"
+              }
+            ]
+          },
+          "counts": {
+            "exact": 20,
+            "off": 7,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 58,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 6,
+      "tag": "INT 01",
+      "level": "intermediate",
+      "pos": 1,
+      "id": "i1",
+      "name": "OFFBEAT",
+      "bpm": 100,
+      "nBars": 1,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 90,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 4,
+        "off": 1,
+        "miss": 0,
+        "extra": 0
+      },
+      "resStory": "足が床を離れたとこで、一発。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10601,
+          "score": 90,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.52,
+          "resStory": "足が床を離れたとこで、一発。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "intermediate",
+            "event": "exact",
+            "audOpacity": "0.86924",
+            "performerPose": "idle",
+            "rows": [
+              {
+                "row": "front",
+                "pose": "cheer",
+                "opacity": null,
+                "childCount": 5
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "0.902",
+            "rows": [
+              {
+                "row": "front",
+                "pose": "both",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 4,
+            "off": 1,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 55,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 7,
+      "tag": "INT 02",
+      "level": "intermediate",
+      "pos": 2,
+      "id": 2,
+      "name": "GHOST FUNK",
+      "bpm": 100,
+      "nBars": 2,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 88,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 17,
+        "off": 4,
+        "miss": 0,
+        "extra": 1
+      },
+      "resStory": "小さく刻むと、五人が耳を寄せる。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10701,
+          "score": 88,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.461,
+          "resStory": "小さく刻むと、五人が耳を寄せる。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "intermediate",
+            "event": "extra",
+            "audOpacity": "0.81776",
+            "performerPose": "idle",
+            "rows": [
+              {
+                "row": "front",
+                "pose": "sway",
+                "opacity": null,
+                "childCount": 5
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "0.902",
+            "rows": [
+              {
+                "row": "front",
+                "pose": "both",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 17,
+            "off": 4,
+            "miss": 0,
+            "extra": 1
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 34,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 8,
+      "tag": "INT 03",
+      "level": "intermediate",
+      "pos": 3,
+      "id": "i3",
+      "name": "DISPLACED THREES",
+      "bpm": 104,
+      "nBars": 2,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 95,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 27,
+        "off": 2,
+        "miss": 0,
+        "extra": 1
+      },
+      "resStory": "あ、店長まで揺れてる。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10801,
+          "score": 95,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.571,
+          "resStory": "あ、店長まで揺れてる。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "intermediate",
+            "event": "exact",
+            "audOpacity": "0.862839",
+            "performerPose": "normal",
+            "rows": [
+              {
+                "row": "front",
+                "pose": "cheer",
+                "opacity": null,
+                "childCount": 5
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "0.902",
+            "rows": [
+              {
+                "row": "front",
+                "pose": "both",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 27,
+            "off": 2,
+            "miss": 0,
+            "extra": 1
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 57,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 9,
+      "tag": "INT 04",
+      "level": "intermediate",
+      "pos": 4,
+      "id": "i4",
+      "name": "SECOND LINE",
+      "bpm": 104,
+      "nBars": 2,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 93,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 18,
+        "off": 2,
+        "miss": 0,
+        "extra": 1
+      },
+      "resStory": "カウンターの端から肩が跳ねる。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 10901,
+          "score": 93,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.54,
+          "resStory": "カウンターの端から肩が跳ねる。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "intermediate",
+            "event": "exact",
+            "audOpacity": "0.84649",
+            "performerPose": "idle",
+            "rows": [
+              {
+                "row": "front",
+                "pose": "sway",
+                "opacity": null,
+                "childCount": 5
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "0.902",
+            "rows": [
+              {
+                "row": "front",
+                "pose": "both",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 18,
+            "off": 2,
+            "miss": 0,
+            "extra": 1
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 35,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 10,
+      "tag": "INT 05",
+      "level": "intermediate",
+      "pos": 5,
+      "id": "i5",
+      "name": "STOP AND GO",
+      "bpm": 108,
+      "nBars": 2,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 93,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 14,
+        "off": 2,
+        "miss": 0,
+        "extra": 0
+      },
+      "resStory": "ピタッ。氷の音まで聞こえた。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11001,
+          "score": 93,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.551,
+          "resStory": "ピタッ。氷の音まで聞こえた。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "intermediate",
+            "event": "exact",
+            "audOpacity": "0.843533",
+            "performerPose": "idle",
+            "rows": [
+              {
+                "row": "front",
+                "pose": "sway",
+                "opacity": null,
+                "childCount": 5
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "0.902",
+            "rows": [
+              {
+                "row": "front",
+                "pose": "both",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 14,
+            "off": 2,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 32,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 11,
+      "tag": "INT 06",
+      "level": "intermediate",
+      "pos": 6,
+      "id": "i6",
+      "name": "PUSH BEAT",
+      "bpm": 112,
+      "nBars": 2,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 90,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 17,
+        "off": 4,
+        "miss": 0,
+        "extra": 0
+      },
+      "resStory": "「次の対バン、頭の枠が空いてるよ」",
+      "resStorySlip": false,
+      "resNextNote": "対バン　知ってるシャツが、一枚もない。",
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11101,
+          "score": 90,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.487,
+          "resStory": "「次の対バン、頭の枠が空いてるよ」",
+          "resStorySlip": false,
+          "resNextNote": "対バン　知ってるシャツが、一枚もない。",
+          "midCrowd": {
+            "venue": "intermediate",
+            "event": "exact",
+            "audOpacity": "0.83648",
+            "performerPose": "rebound",
+            "rows": [
+              {
+                "row": "front",
+                "pose": "sway",
+                "opacity": null,
+                "childCount": 5
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "0.902",
+            "rows": [
+              {
+                "row": "front",
+                "pose": "both",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 17,
+            "off": 4,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 54,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 12,
+      "tag": "ADV 01",
+      "level": "advanced",
+      "pos": 1,
+      "id": 3,
+      "name": "TRIPLET ROLL",
+      "bpm": 104,
+      "nBars": 1,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 82,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 11,
+        "off": 2,
+        "miss": 1,
+        "extra": 1
+      },
+      "resStory": "三つ転がす。知らない肩が拍を取る。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11201,
+          "score": 82,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.584,
+          "resStory": "三つ転がす。知らない肩が拍を取る。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "advanced",
+            "event": "exact",
+            "audOpacity": "0.88354",
+            "performerPose": "accent",
+            "rows": [
+              {
+                "row": "rear",
+                "pose": "sway",
+                "opacity": null,
+                "childCount": 5
+              },
+              {
+                "row": "front",
+                "pose": "cheer",
+                "opacity": null,
+                "childCount": 4
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "0.958",
+            "rows": [
+              {
+                "row": "rear",
+                "pose": "both",
+                "opacity": null
+              },
+              {
+                "row": "front",
+                "pose": "both",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 11,
+            "off": 2,
+            "miss": 1,
+            "extra": 1
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 55,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 13,
+      "tag": "ADV 02",
+      "level": "advanced",
+      "pos": 2,
+      "id": 4,
+      "name": "FLAM FILL",
+      "bpm": 108,
+      "nBars": 1,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 80,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 10,
+        "off": 4,
+        "miss": 1,
+        "extra": 0
+      },
+      "resStory": "二本で、ぶ厚い一発。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11301,
+          "score": 80,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.544,
+          "resStory": "二本で、ぶ厚い一発。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "advanced",
+            "event": "exact",
+            "audOpacity": "0.8628",
+            "performerPose": "normal",
+            "rows": [
+              {
+                "row": "rear",
+                "pose": "sway",
+                "opacity": null,
+                "childCount": 5
+              },
+              {
+                "row": "front",
+                "pose": "cheer",
+                "opacity": null,
+                "childCount": 4
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "0.958",
+            "rows": [
+              {
+                "row": "rear",
+                "pose": "both",
+                "opacity": null
+              },
+              {
+                "row": "front",
+                "pose": "both",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 10,
+            "off": 4,
+            "miss": 1,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 35,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 14,
+      "tag": "ADV 03",
+      "level": "advanced",
+      "pos": 3,
+      "id": "a5",
+      "name": "LESSON 25",
+      "bpm": 120,
+      "nBars": 2,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 75,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 13,
+        "off": 11,
+        "miss": 0,
+        "extra": 1
+      },
+      "resStory": "腕組みがひとつほどけた。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11401,
+          "score": 75,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.425,
+          "resStory": "腕組みがひとつほどけた。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "advanced",
+            "event": "off",
+            "audOpacity": "0.82234",
+            "performerPose": "normal",
+            "rows": [
+              {
+                "row": "rear",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 5
+              },
+              {
+                "row": "front",
+                "pose": "sway",
+                "opacity": null,
+                "childCount": 4
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "0.958",
+            "rows": [
+              {
+                "row": "rear",
+                "pose": "both",
+                "opacity": null
+              },
+              {
+                "row": "front",
+                "pose": "both",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 13,
+            "off": 11,
+            "miss": 0,
+            "extra": 1
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 58,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 15,
+      "tag": "ADV 04",
+      "level": "advanced",
+      "pos": 4,
+      "id": "a3",
+      "name": "SWISS ARMY",
+      "bpm": 112,
+      "nBars": 2,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 79,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 21,
+        "off": 9,
+        "miss": 1,
+        "extra": 2
+      },
+      "resStory": "頭を重ねて三つ。向こうの列も揺れる。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11501,
+          "score": 79,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.608,
+          "resStory": "頭を重ねて三つ。向こうの列も揺れる。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "advanced",
+            "event": "exact",
+            "audOpacity": "0.855583",
+            "performerPose": "normal",
+            "rows": [
+              {
+                "row": "rear",
+                "pose": "sway",
+                "opacity": null,
+                "childCount": 5
+              },
+              {
+                "row": "front",
+                "pose": "sway",
+                "opacity": null,
+                "childCount": 4
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "0.958",
+            "rows": [
+              {
+                "row": "rear",
+                "pose": "both",
+                "opacity": null
+              },
+              {
+                "row": "front",
+                "pose": "both",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 21,
+            "off": 9,
+            "miss": 1,
+            "extra": 2
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 40,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 16,
+      "tag": "ADV 05",
+      "level": "advanced",
+      "pos": 5,
+      "id": 5,
+      "name": "STREET CADENCE",
+      "bpm": 116,
+      "nBars": 4,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 75,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 23,
+        "off": 23,
+        "miss": 0,
+        "extra": 0
+      },
+      "resStory": "四小節、物販の列まで行進中。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11601,
+          "score": 75,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.363,
+          "resStory": "四小節、物販の列まで行進中。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "advanced",
+            "event": "exact",
+            "audOpacity": "0.821926",
+            "performerPose": "idle",
+            "rows": [
+              {
+                "row": "rear",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 5
+              },
+              {
+                "row": "front",
+                "pose": "sway",
+                "opacity": null,
+                "childCount": 4
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "0.958",
+            "rows": [
+              {
+                "row": "rear",
+                "pose": "both",
+                "opacity": null
+              },
+              {
+                "row": "front",
+                "pose": "both",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 23,
+            "off": 23,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 38,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 17,
+      "tag": "ADV 06",
+      "level": "advanced",
+      "pos": 6,
+      "id": 6,
+      "name": "LINEAR BREAK",
+      "bpm": 126,
+      "nBars": 2,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 75,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 19,
+        "off": 3,
+        "miss": 4,
+        "extra": 2
+      },
+      "resStory": "「本番のフロアでも、それ、やってよ」",
+      "resStorySlip": false,
+      "resNextNote": "大ホール　いちばん奥は、顔も見えない。",
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11701,
+          "score": 75,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.355,
+          "resStory": "「本番のフロアでも、それ、やってよ」",
+          "resStorySlip": false,
+          "resNextNote": "大ホール　いちばん奥は、顔も見えない。",
+          "midCrowd": {
+            "venue": "advanced",
+            "event": "exact",
+            "audOpacity": "0.824537",
+            "performerPose": "normal",
+            "rows": [
+              {
+                "row": "rear",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 5
+              },
+              {
+                "row": "front",
+                "pose": "sway",
+                "opacity": null,
+                "childCount": 4
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "0.958",
+            "rows": [
+              {
+                "row": "rear",
+                "pose": "both",
+                "opacity": null
+              },
+              {
+                "row": "front",
+                "pose": "both",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 19,
+            "off": 3,
+            "miss": 4,
+            "extra": 2
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 60,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 18,
+      "tag": "EXT 01",
+      "level": "extreme",
+      "pos": 1,
+      "id": "x1",
+      "name": "MACHINE GUN",
+      "bpm": 132,
+      "nBars": 2,
+      "passThreshold": 70,
+      "attemptsCount": 3,
+      "retriesCount": 2,
+      "passed": true,
+      "finalScore": 79,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 26,
+        "off": 3,
+        "miss": 5,
+        "extra": 1
+      },
+      "resStory": "細かい連打が、二階へ駆け上がる。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11801,
+          "score": 65,
+          "passed": false,
+          "firstClear": false,
+          "pill": "NEED 70+",
+          "heat": 0.106,
+          "resStory": null,
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "extreme",
+            "event": "off",
+            "audOpacity": "0.730541",
+            "performerPose": "normal",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 11
+              },
+              {
+                "row": "rear",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 9
+              },
+              {
+                "row": "front",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 6
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "fail",
+            "audOpacity": "0.734824",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "listen",
+                "opacity": null
+              },
+              {
+                "row": "rear",
+                "pose": "listen",
+                "opacity": null
+              },
+              {
+                "row": "front",
+                "pose": "listen",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 19,
+            "off": 8,
+            "miss": 7,
+            "extra": 2
+          },
+          "nextDisabled": true,
+          "nextText": "NEXT"
+        },
+        {
+          "attempt": 2,
+          "seed": 11802,
+          "score": 69,
+          "passed": false,
+          "firstClear": false,
+          "pill": "NEED 70+",
+          "heat": 0.171,
+          "resStory": null,
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "extreme",
+            "event": "off",
+            "audOpacity": "0.758871",
+            "performerPose": "normal",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 11
+              },
+              {
+                "row": "rear",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 9
+              },
+              {
+                "row": "front",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 6
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "fail",
+            "audOpacity": "0.743965",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "listen",
+                "opacity": null
+              },
+              {
+                "row": "rear",
+                "pose": "listen",
+                "opacity": null
+              },
+              {
+                "row": "front",
+                "pose": "listen",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 17,
+            "off": 14,
+            "miss": 3,
+            "extra": 1
+          },
+          "nextDisabled": true,
+          "nextText": "NEXT"
+        },
+        {
+          "attempt": 3,
+          "seed": 11803,
+          "score": 79,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.455,
+          "resStory": "細かい連打が、二階へ駆け上がる。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "extreme",
+            "event": "off",
+            "audOpacity": "0.842047",
+            "performerPose": "normal",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 11
+              },
+              {
+                "row": "rear",
+                "pose": "sway",
+                "opacity": null,
+                "childCount": 9
+              },
+              {
+                "row": "front",
+                "pose": "sway",
+                "opacity": null,
+                "childCount": 6
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "1",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "cheer",
+                "opacity": null
+              },
+              {
+                "row": "rear",
+                "pose": "both",
+                "opacity": null
+              },
+              {
+                "row": "front",
+                "pose": "both",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 26,
+            "off": 3,
+            "miss": 5,
+            "extra": 1
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 57,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 19,
+      "tag": "EXT 02",
+      "level": "extreme",
+      "pos": 2,
+      "id": "x3",
+      "name": "GHOST RIOT",
+      "bpm": 144,
+      "nBars": 2,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 92,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 23,
+        "off": 4,
+        "miss": 0,
+        "extra": 0
+      },
+      "resStory": "この広さで、小さい音を待ってる。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 11901,
+          "score": 92,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.787,
+          "resStory": "この広さで、小さい音を待ってる。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "extreme",
+            "event": "exact",
+            "audOpacity": "0.8936",
+            "performerPose": "ghost",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "sway",
+                "opacity": null,
+                "childCount": 11
+              },
+              {
+                "row": "rear",
+                "pose": "sway",
+                "opacity": null,
+                "childCount": 9
+              },
+              {
+                "row": "front",
+                "pose": "cheer",
+                "opacity": null,
+                "childCount": 6
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "1",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "cheer",
+                "opacity": null
+              },
+              {
+                "row": "rear",
+                "pose": "both",
+                "opacity": null
+              },
+              {
+                "row": "front",
+                "pose": "both",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 23,
+            "off": 4,
+            "miss": 0,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 65,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 20,
+      "tag": "EXT 03",
+      "level": "extreme",
+      "pos": 3,
+      "id": "x2",
+      "name": "DRUM CORPS",
+      "bpm": 138,
+      "nBars": 4,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 75,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 34,
+        "off": 17,
+        "miss": 4,
+        "extra": 2
+      },
+      "resStory": "二階の手まで、拍が合った。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 12001,
+          "score": 75,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.129,
+          "resStory": "二階の手まで、拍が合った。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "extreme",
+            "event": "exact",
+            "audOpacity": "0.751055",
+            "performerPose": "idle",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 11
+              },
+              {
+                "row": "rear",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 9
+              },
+              {
+                "row": "front",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 6
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "1",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "cheer",
+                "opacity": null
+              },
+              {
+                "row": "rear",
+                "pose": "both",
+                "opacity": null
+              },
+              {
+                "row": "front",
+                "pose": "both",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 34,
+            "off": 17,
+            "miss": 4,
+            "extra": 2
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 61,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 21,
+      "tag": "EXT 04",
+      "level": "extreme",
+      "pos": 4,
+      "id": "x4",
+      "name": "TRIPLET STORM",
+      "bpm": 136,
+      "nBars": 2,
+      "passThreshold": 70,
+      "attemptsCount": 4,
+      "retriesCount": 3,
+      "passed": true,
+      "finalScore": 71,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 23,
+        "off": 10,
+        "miss": 6,
+        "extra": 0
+      },
+      "resStory": "三連の頭が、隣の拍へ飛ぶ。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 12101,
+          "score": 63,
+          "passed": false,
+          "firstClear": false,
+          "pill": "NEED 70+",
+          "heat": 0.049,
+          "resStory": null,
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "extreme",
+            "event": "off",
+            "audOpacity": "0.723446",
+            "performerPose": "normal",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 11
+              },
+              {
+                "row": "rear",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 9
+              },
+              {
+                "row": "front",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 6
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "fail",
+            "audOpacity": "0.726892",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "listen",
+                "opacity": null
+              },
+              {
+                "row": "rear",
+                "pose": "listen",
+                "opacity": null
+              },
+              {
+                "row": "front",
+                "pose": "listen",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 18,
+            "off": 14,
+            "miss": 7,
+            "extra": 1
+          },
+          "nextDisabled": true,
+          "nextText": "NEXT"
+        },
+        {
+          "attempt": 2,
+          "seed": 12102,
+          "score": 51,
+          "passed": false,
+          "firstClear": false,
+          "pill": "NEED 70+",
+          "heat": 0.006,
+          "resStory": null,
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "extreme",
+            "event": "miss",
+            "audOpacity": "0.72",
+            "performerPose": "idle",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 11
+              },
+              {
+                "row": "rear",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 9
+              },
+              {
+                "row": "front",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 6
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "fail",
+            "audOpacity": "0.720862",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "listen",
+                "opacity": null
+              },
+              {
+                "row": "rear",
+                "pose": "listen",
+                "opacity": null
+              },
+              {
+                "row": "front",
+                "pose": "listen",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 13,
+            "off": 15,
+            "miss": 11,
+            "extra": 1
+          },
+          "nextDisabled": true,
+          "nextText": "NEXT"
+        },
+        {
+          "attempt": 3,
+          "seed": 12103,
+          "score": 65,
+          "passed": false,
+          "firstClear": false,
+          "pill": "NEED 70+",
+          "heat": 0.075,
+          "resStory": null,
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "extreme",
+            "event": "exact",
+            "audOpacity": "0.739385",
+            "performerPose": "normal",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 11
+              },
+              {
+                "row": "rear",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 9
+              },
+              {
+                "row": "front",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 6
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "fail",
+            "audOpacity": "0.730554",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "listen",
+                "opacity": null
+              },
+              {
+                "row": "rear",
+                "pose": "listen",
+                "opacity": null
+              },
+              {
+                "row": "front",
+                "pose": "listen",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 19,
+            "off": 13,
+            "miss": 7,
+            "extra": 0
+          },
+          "nextDisabled": true,
+          "nextText": "NEXT"
+        },
+        {
+          "attempt": 4,
+          "seed": 12104,
+          "score": 71,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.157,
+          "resStory": "三連の頭が、隣の拍へ飛ぶ。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "extreme",
+            "event": "off",
+            "audOpacity": "0.754892",
+            "performerPose": "normal",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 11
+              },
+              {
+                "row": "rear",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 9
+              },
+              {
+                "row": "front",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 6
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "1",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "cheer",
+                "opacity": null
+              },
+              {
+                "row": "rear",
+                "pose": "both",
+                "opacity": null
+              },
+              {
+                "row": "front",
+                "pose": "both",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 23,
+            "off": 10,
+            "miss": 6,
+            "extra": 0
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 62,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 22,
+      "tag": "EXT 05",
+      "level": "extreme",
+      "pos": 5,
+      "id": "x5",
+      "name": "BLAST CHAMBER",
+      "bpm": 152,
+      "nBars": 4,
+      "passThreshold": 70,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 81,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 41,
+        "off": 12,
+        "miss": 4,
+        "extra": 1
+      },
+      "resStory": "四小節、丸眼鏡がずり落ちる。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 12201,
+          "score": 81,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.283,
+          "resStory": "四小節、丸眼鏡がずり落ちる。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "extreme",
+            "event": "exact",
+            "audOpacity": "0.793095",
+            "performerPose": "idle",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 11
+              },
+              {
+                "row": "rear",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 9
+              },
+              {
+                "row": "front",
+                "pose": "sway",
+                "opacity": null,
+                "childCount": 6
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "1",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "cheer",
+                "opacity": null
+              },
+              {
+                "row": "rear",
+                "pose": "both",
+                "opacity": null
+              },
+              {
+                "row": "front",
+                "pose": "both",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 41,
+            "off": 12,
+            "miss": 4,
+            "extra": 1
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT",
+        "transitionMs": 56,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 23,
+      "tag": "EXT 06",
+      "level": "extreme",
+      "pos": 6,
+      "id": 7,
+      "name": "THE GAUNTLET",
+      "bpm": 144,
+      "nBars": 8,
+      "passThreshold": 80,
+      "attemptsCount": 1,
+      "retriesCount": 0,
+      "passed": true,
+      "finalScore": 80,
+      "finalPill": "ALL CLEAR",
+      "finalCounts": {
+        "exact": 78,
+        "off": 26,
+        "miss": 8,
+        "extra": 2
+      },
+      "resStory": "「明日の試奏、何時から？」",
+      "resStorySlip": true,
+      "resNextNote": "今度は、歌の後ろで。",
+      "finalNextText": "NEXT: SONG",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 12301,
+          "score": 80,
+          "passed": true,
+          "firstClear": true,
+          "pill": "ALL CLEAR",
+          "heat": 0.113,
+          "resStory": "「明日の試奏、何時から？」",
+          "resStorySlip": true,
+          "resNextNote": "今度は、歌の後ろで。",
+          "midCrowd": {
+            "venue": "extreme",
+            "event": "exact",
+            "audOpacity": "0.7245",
+            "performerPose": "normal",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 11
+              },
+              {
+                "row": "rear",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 9
+              },
+              {
+                "row": "front",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 6
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "final-clear",
+            "audOpacity": "1",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "both",
+                "opacity": null
+              },
+              {
+                "row": "rear",
+                "pose": "both",
+                "opacity": null
+              },
+              {
+                "row": "front",
+                "pose": "both",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 78,
+            "off": 26,
+            "miss": 8,
+            "extra": 2
+          },
+          "nextDisabled": false,
+          "nextText": "NEXT: SONG"
+        }
+      ],
+      "navToNext": {
+        "method": "nextBtn",
+        "buttonText": "NEXT: SONG",
+        "transitionMs": 402,
+        "playActive": true
+      }
+    },
+    {
+      "idx": 24,
+      "tag": "SON 01",
+      "level": "song",
+      "pos": 1,
+      "id": "song-shining-star",
+      "name": "SHINING STAR",
+      "bpm": 158,
+      "nBars": 16,
+      "passThreshold": 85,
+      "attemptsCount": 2,
+      "retriesCount": 1,
+      "passed": true,
+      "finalScore": 87,
+      "finalPill": "CLEARED",
+      "finalCounts": {
+        "exact": 30,
+        "off": 9,
+        "miss": 0,
+        "extra": 1
+      },
+      "resStory": null,
+      "resStorySlip": false,
+      "resNextNote": null,
+      "finalNextText": "NEXT",
+      "sceneInResult": true,
+      "attempts": [
+        {
+          "attempt": 1,
+          "seed": 12401,
+          "score": 84,
+          "passed": false,
+          "firstClear": false,
+          "pill": "NEED 85+",
+          "heat": 0.486,
+          "resStory": null,
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "extreme",
+            "event": "exact",
+            "audOpacity": "0.822954",
+            "performerPose": "idle",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 11
+              },
+              {
+                "row": "rear",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 9
+              },
+              {
+                "row": "front",
+                "pose": "sway",
+                "opacity": null,
+                "childCount": 6
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "fail",
+            "audOpacity": "0.788062",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "listen",
+                "opacity": null
+              },
+              {
+                "row": "rear",
+                "pose": "listen",
+                "opacity": null
+              },
+              {
+                "row": "front",
+                "pose": "listen",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 28,
+            "off": 11,
+            "miss": 0,
+            "extra": 1
+          },
+          "nextDisabled": true,
+          "nextText": "NEXT"
+        },
+        {
+          "attempt": 2,
+          "seed": 12402,
+          "score": 87,
+          "passed": true,
+          "firstClear": true,
+          "pill": "CLEARED",
+          "heat": 0.572,
+          "resStory": null,
+          "resStorySlip": false,
+          "resNextNote": null,
+          "midCrowd": {
+            "venue": "extreme",
+            "event": "exact",
+            "audOpacity": "0.857415",
+            "performerPose": "idle",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "listen",
+                "opacity": null,
+                "childCount": 11
+              },
+              {
+                "row": "rear",
+                "pose": "sway",
+                "opacity": null,
+                "childCount": 9
+              },
+              {
+                "row": "front",
+                "pose": "sway",
+                "opacity": null,
+                "childCount": 6
+              }
+            ]
+          },
+          "resultCrowd": {
+            "event": "clear",
+            "audOpacity": "1",
+            "rows": [
+              {
+                "row": "balcony",
+                "pose": "cheer",
+                "opacity": null
+              },
+              {
+                "row": "rear",
+                "pose": "both",
+                "opacity": null
+              },
+              {
+                "row": "front",
+                "pose": "both",
+                "opacity": null
+              }
+            ]
+          },
+          "counts": {
+            "exact": 30,
+            "off": 9,
+            "miss": 0,
+            "extra": 1
+          },
+          "nextDisabled": true,
+          "nextText": "NEXT"
+        }
+      ],
+      "navToNext": null
+    }
+  ],
+  "errs": [],
+  "titleVenues": {
+    "beginner": {
+      "venueAttr": "beginner",
+      "band1": "BEG 01  /  1 B  /  80 BPMFIRST HITBEST 83",
+      "band3": "ドン。……ちゃんと鳴る。",
+      "tagline": "修理工房閉店。試奏の時間。",
+      "venueName": "修理工房",
+      "venueEntry": "閉店。試奏の時間。"
+    },
+    "intermediate": {
+      "venueAttr": "intermediate",
+      "band1": "INT 01  /  1 B  /  100 BPMOFFBEATBEST 90",
+      "band3": "足が床を離れたとこで、一発。",
+      "tagline": "地下の小箱五人。全員と目が合う。",
+      "venueName": "地下の小箱",
+      "venueEntry": "五人。全員と目が合う。"
+    },
+    "advanced": {
+      "venueAttr": "advanced",
+      "band1": "ADV 01  /  1 B  /  104 BPMTRIPLET ROLLBEST 82",
+      "band3": "三つ転がす。知らない肩が拍を取る。",
+      "tagline": "対バン知ってるシャツが、一枚もない。",
+      "venueName": "対バン",
+      "venueEntry": "知ってるシャツが、一枚もない。"
+    },
+    "extreme": {
+      "venueAttr": "extreme",
+      "band1": "EXT 01  /  2 B  /  132 BPMMACHINE GUNBEST 79",
+      "band3": "細かい連打が、二階へ駆け上がる。",
+      "tagline": "大ホールいちばん奥は、顔も見えない。",
+      "venueName": "大ホール",
+      "venueEntry": "いちばん奥は、顔も見えない。"
+    },
+    "song": {
+      "venueAttr": "extreme",
+      "band1": "SONG  /  16 B  /  158 BPMSHINING STARBEST 87",
+      "band3": null,
+      "tagline": "大ホールアンコール",
+      "venueName": "大ホール",
+      "venueEntry": "アンコール"
+    }
+  },
+  "localStorageAfter": {
+    "snare-mimic-v1": "{\"cleared\":{\"1\":true,\"2\":true,\"3\":true,\"4\":true,\"5\":true,\"6\":true,\"7\":true,\"b1\":true,\"b2\":true,\"b3\":true,\"b5\":true,\"b6\":true,\"i1\":true,\"i3\":true,\"i4\":true,\"i5\":true,\"i6\":true,\"a5\":true,\"a3\":true,\"x1\":true,\"x3\":true,\"x2\":true,\"x4\":true,\"x5\":true,\"song-shining-star\":true},\"best\":{\"1\":92,\"2\":88,\"3\":82,\"4\":80,\"5\":75,\"6\":75,\"7\":80,\"b1\":83,\"b2\":100,\"b3\":88,\"b5\":97,\"b6\":87,\"i1\":90,\"i3\":95,\"i4\":93,\"i5\":93,\"i6\":90,\"a5\":75,\"a3\":79,\"x1\":79,\"x3\":92,\"x2\":75,\"x4\":71,\"x5\":81,\"song-shining-star\":87}}",
+    "snare-mimic-story-v1": "{\"introSeen\":true,\"resume\":\"song-shining-star\"}"
+  }
+}
