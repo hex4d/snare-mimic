@@ -232,7 +232,7 @@ console.log('round4 cases ok');
   const { SONGS: S2, compile: c2 } = await import('../js/phrases.js');
   const { pickResponse: pr } = await import('../js/judge.js');
   const p = c2(S2[0]);
-  // 曲モードのゴーストは 0.42（ほかのステージは 0.3 のまま）
+  // 曲モードのゴーストは 0.42、練習ステージは 0.30
   assert.ok(p.units.filter((u) => u.ghost).every((u) => u.vel === 0.42));
   const gf = c2(STAGES.find((s) => s.name === 'GHOST FUNK'));
   assert.ok(gf.units.filter((u) => u.ghost).every((u) => u.vel === 0.3));
@@ -253,11 +253,18 @@ console.log('audibility cases ok');
   for (const s of SCENES) {
     const list = SCENE_STAGES.filter((x) => x.level === s.id);
     assert.ok(list.length >= 3 && list.length <= 6, s.id);
-    for (const st of list) { assert.equal(st.bpm, s.bpm); const p = compile(st); assert.ok(p.units.length >= 5); }
+    for (const st of list) {
+      assert.equal(st.bpm, s.bpm);
+      const p = compile(st);
+      assert.ok(p.units.length >= 5);
+      assert.deepEqual(p.tags, st.tags, st.id);
+    }
     // 入口は 6〜10打（カフェのクラーベだけ 5打）
     const first = compile(list[0]).units.length;
     assert.ok(first >= 5 && first <= 10, `${s.id} entry ${first}`);
   }
+  assert.deepEqual(compile(byName('GHOST FUNK')).tags, ['ACCENT', 'GHOST']);
+  assert.deepEqual(compile({ ...STAGES[0], bars: ['n4 | r4 | r4 | r4'] }).tags, ['STRAIGHT']);
   // BGM は場面の bgm で引き、差し替えられる（コード作曲・音声ファイルのループ）
   const { SCENE_BGM, fileLoop } = await import('../js/scenebgm.js');
   for (const s of SCENES) { assert.equal(typeof SCENE_BGM[s.bgm]?.play, 'function', s.id); }

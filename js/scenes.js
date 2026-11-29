@@ -10,15 +10,15 @@ export const SCENES = [
     entry: '四つ打ちの上で、2拍目と4拍目を鳴らす。' },
   { id: 'gyudon', bgm: 'gyudon', label: '牛丼屋', name: '牛丼屋の路地裏', genre: '換気口から漏れる lo-fi', bpm: 84, cap: 0.7,
     entry: 'ハネた後ろノリで、ゆっくり。' },
-  { id: 'cafe', bgm: 'cafe', label: 'カフェ', name: 'カフェの裏', genre: '裏口から漏れるボッサ・ノヴァ', bpm: 124, cap: 0.75,
+  { id: 'cafe', bgm: 'cafe', label: 'カフェ', name: 'カフェの裏', genre: '裏口から漏れるボッサ・ノヴァ', bpm: 124, cap: 0.75, ghostVel: 0.48,
     entry: 'クラーベのシンコペーションに乗る。' },
 ];
 
 // 各章は入口（6〜10打）→ 応用 → 締め（その場の見せ場）。BPM は場面の BPM
-const S = (scene, n, name, tags, line, bars, extra = {}) => ({
-  id: `sc-${scene}-${n}`, level: scene, scene: true, bgm: SCENES.find((x) => x.id === scene).bgm, name, tags, line, bars,
-  bpm: SCENES.find((x) => x.id === scene).bpm, ...extra,
-});
+const S = (scene, n, name, tags, line, bars, extra = {}) => {
+  const { bgm, bpm, ghostVel } = SCENES.find((x) => x.id === scene);
+  return { id: `sc-${scene}-${n}`, level: scene, scene: true, bgm, name, tags, line, bars, bpm, ghostVel, ...extra };
+};
 
 export const SCENE_STAGES = [
   // ---- スーパーの試打コーナー（112、イーブン）
@@ -48,8 +48,8 @@ export const SCENE_STAGES = [
     'r4 | A4 | r4 | A8 n16 n16',
   ]),
   S('club', 2, 'PICKUP CLAP', ['16TH'], 'クラップの前に、16分の拾いを足す。', [
-    'r4 | A4 | r8. n16 | A4',
-    'r4 | A4 | r16 n16 r16 n16 | A4',
+    'r8. n16 | A4 | r16 n16 r16 n16 | A4',
+    'r8. n16 | A4 | r16 n16 n16 n16 | A4',
   ]),
   S('club', 3, 'OFFBEAT', ['OFFBEAT', 'ACCENT'], 'ハットと一緒に裏を刻み、2・4拍で強く。', [
     'r8 n8 | A8 n8 | r8 n8 | A8 n8',
@@ -91,11 +91,11 @@ export const SCENE_STAGES = [
     'A8 g8 | g8 A8 | g8 g8 | A8 g8',
     'g8 g8 | A8 g8 | g8 A8 | g8 g8',
   ]),
-  S('cafe', 3, 'BACK DOOR', ['CLAVE', 'GHOST'], '裏口の前で、クラーベを2周。', [
-    'A8 g8 | g8 A8 | g8 g8 | A8 g8',
-    'g8 g8 | A8 g8 | g8 A8 | g8 g8',
-    'n8 r8 | r8 n8 | r4 | n8 r8',
-    'r4 | n8 r8 | r8 n8 | r4',
+  S('cafe', 3, 'BACK DOOR', ['CLAVE', 'GHOST'], 'クラーベを2周。後半はゴーストを増やして、16分でつなぐ。', [
+    'A8 g8 | r8 A8 | r8 g8 | A8 g8',
+    'r8 g8 | A8 g8 | r8 A8 | g8 g8',
+    'A8 g8 | g8 A8 | g8. g16 | A8 g8',
+    'g8 g8 | A8 r8 | g8 A8 | g8 g8',
   ]),
   S('cafe', 4, 'LAST CUP', ['CLAVE', 'GHOST', 'FILL'], '閉店前の一杯。クラーベから16分で締める。', [
     'A8 g8 | g8 A8 | g8 g8 | A8 g8',

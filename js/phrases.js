@@ -294,7 +294,7 @@ export function compile(stage) {
 
   return {
     ...stage, units, hits, msPerTick, totalTicks: tick, nBars: stage.bars.length,
-    beatMs: 60000 / stage.bpm, durMs: tick * msPerTick, tags: tags.length ? tags : ['STRAIGHT'],
+    beatMs: 60000 / stage.bpm, durMs: tick * msPerTick, tags: stage.tags ?? (tags.length ? tags : ['STRAIGHT']),
   };
 }
 
