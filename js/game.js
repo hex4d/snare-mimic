@@ -4,12 +4,35 @@ import { Snare } from './audio.js';
 import { drawLane, drawMinimap, windowStart, C } from './lane.js';
 import { fx } from './fx.js';
 import { INTRO, VENUES, LINES, SONG_VENUE, venueOf, resultStory, storyState, nextHeat } from './story.js';
+import { SCENES, SCENE_STAGES } from './scenes.js';
+import { SCENE_BGM } from './scenebgm.js';
 
 const $ = (id) => document.getElementById(id);
 const audio = new Snare();
-const compiled = [...STAGES, ...SONGS].map(compile);
+// 並び：24ステージ（0〜N-1）、曲（N）、場面のステージ（N+1〜）
+const compiled = [...STAGES, ...SONGS, ...SCENE_STAGES].map(compile);
 const N = STAGES.length; // 曲モードは NEXT の対象にしない
-const TABS = [...LEVELS, { id: 'song', label: 'SONG', short: 'SONG' }];
+const SCENE_TABS = SCENES.map((s) => ({ id: s.id, label: s.label, short: s.label, scene: true }));
+const TABS = [...SCENE_TABS, ...LEVELS, { id: 'song', label: 'SONG', short: 'SONG' }];
+const sceneOf = (ph) => SCENES.find((s) => s.id === ph.level);
+// 章は順番に開く：前の章の締め（最後のステージ）をクリアすると次の章が開く
+function sceneOpen(id) {
+  const k = SCENES.findIndex((s) => s.id === id);
+  if (k <= 0) return true;
+  const prev = compiled.filter((p) => p.level === SCENES[k - 1].id);
+  return !!progress.cleared[prev[prev.length - 1].id];
+}
+// NEXT の行き先（なければ -1）。24ステージは次の番号、場面は章の中の次、章の最後は次の章の頭
+function nextOf(i) {
+  const ph = compiled[i];
+  if (ph.song) return -1;
+  if (!ph.scene) return i + 1 < N ? i + 1 : -1;
+  const same = compiled.findIndex((p, j) => j > i && p.level === ph.level);
+  if (same >= 0) return same;
+  const k = SCENES.findIndex((s) => s.id === ph.level);
+  if (k + 1 >= SCENES.length) return -1;
+  return compiled.findIndex((p) => p.level === SCENES[k + 1].id);
+}
 const songAudio = {}; // id -> { buffer, version, source }
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -41,6 +64,7 @@ function badge(el, i) {
   const ph = compiled[i];
   const { n, of, level } = inLevel(i);
   if (ph.song) { el.textContent = `SONG · ${ph.credit}`; el.classList.remove('final'); return; }
+  if (ph.scene) { el.textContent = `${sceneOf(ph).label} ${pad2(n)} / ${pad2(of)}`; el.classList.remove('final'); return; }
   el.textContent = ph.final ? `FINAL ${level.short} ${pad2(n)} / ${pad2(of)}` : `${level.short} ${pad2(n)} / ${pad2(of)}`;
   el.classList.toggle('final', !!ph.final);
 }
@@ -59,12 +83,14 @@ function renderTitle() {
   TABS.forEach((L) => {
     const list = compiled.filter((p) => p.level === L.id);
     const done = list.filter((p) => progress.cleared[p.id]).length;
+    const open = !L.scene || sceneOpen(L.id);
     const b = document.createElement('button');
-    b.className = 'level-tab' + (L.id === cur ? ' sel' : '') + (done === list.length ? ' done' : '');
+    b.className = 'level-tab' + (L.scene ? ' scene' : '') + (open ? '' : ' locked') + (L.id === cur ? ' sel' : '') + (done === list.length ? ' done' : '');
     b.dataset.level = L.id;
-    b.innerHTML = `<b>${L.label}</b><small>${done} / ${list.length}</small>`;
+    b.disabled = !open;
+    b.innerHTML = `<b>${L.label}</b><small>${open ? `${done} / ${list.length}` : 'LOCKED'}</small>`;
     b.addEventListener('click', () => {
-      if (L.id === cur) return;
+      if (L.id === cur || !open) return;
       sel = compiled.findIndex((p) => p.level === L.id);
       renderTitle();
     });
@@ -87,10 +113,11 @@ function renderTitle() {
   const best = progress.best[ph.id] != null ? ` ｜ BEST ${progress.best[ph.id]}` : '';
   $('band1').innerHTML = `${ph.song ? 'SONG' : head} · ${ph.name} ｜ ${ph.nBars} B ｜ ${ph.bpm} BPM${best}`;
   $('band2').innerHTML = ph.tags.map((t) => `<span class="tag">${t}</span>`).join('');
-  $('band3').textContent = ph.song ? '' : LINES[ph.name] || '';
-  // タグラインの位置に会場名。章の先頭を選んだときだけ「入り」を小さく添える
+  $('band3').textContent = ph.song ? '' : ph.scene ? ph.line || '' : LINES[ph.name] || '';
+  // タグラインの位置に会場名（場面はその名前とジャンル）。章の先頭を選んだときだけ「入り」を小さく添える
   const vid = venueOf(ph);
-  const v = ph.song ? SONG_VENUE : VENUES[vid];
+  const sc = ph.scene ? sceneOf(ph) : null;
+  const v = ph.song ? SONG_VENUE : sc ? { name: sc.name, entry: `${sc.genre}。${sc.entry}` } : VENUES[vid];
   const entry = ph.song || n === 1 ? `<small class="venue-entry">${v.entry}</small>` : '';
   $('tagline').innerHTML = `<b class="venue-name">${v.name}</b>${entry}`;
   setVenue(ph, sel);
@@ -107,9 +134,37 @@ function setVenue(ph, i) {
   }
 }
 
+// ---- 場面の結果に添える一言：章の最後をクリアしたら次の章を案内する
+function sceneStory(i, passed) {
+  const out = { line: '', slip: false, next: '' };
+  const nx = nextOf(i);
+  if (passed && nx >= 0 && compiled[nx].level !== compiled[i].level) {
+    const s = sceneOf(compiled[nx]);
+    out.next = `次の章：${s.name}　${s.genre}`;
+  }
+  return out;
+}
+
+// ---- 場面の BGM：拍の格子に合わせて at から bars 小節。スネアの経路（コンプレッサー）は通さない
+function startBgm(ph, at, bars) {
+  const c = audio.ctx;
+  const g = c.createGain();
+  g.connect(c.destination);
+  const stop = SCENE_BGM[ph.bgm].play(c, g, at, { bpm: ph.bpm, bars });
+  return {
+    stop() { stop(); try { g.disconnect(); } catch (e) { /* 済み */ } },
+    fade(sec) {
+      const t = c.currentTime;
+      g.gain.setValueAtTime(g.gain.value, t);
+      g.gain.linearRampToValueAtTime(0.0001, t + sec);
+      setTimeout(() => this.stop(), sec * 1000 + 100);
+    },
+  };
+}
+
 // ---- 客席の熱量
 function crowd(r, event) {
-  const cap = VENUES[venueOf(r.ph)].cap;
+  const cap = r.ph.scene ? sceneOf(r.ph).cap : VENUES[venueOf(r.ph)].cap;
   r.heat = nextHeat(r.heat || 0, event, cap, r.ph.units.length);
   fx.crowd?.({ heat: r.heat, event });
 }
@@ -229,6 +284,7 @@ function goHome() {
 function stopRun() {
   if (run && run.bus) { try { run.bus.disconnect(); } catch (e) { /* 済み */ } }
   if (run && run.songGain) stopSong(run.songGain);
+  if (run && run.bgm) run.bgm.stop();
   if (run) run.dead = true;
   run = null;
 }
@@ -343,6 +399,8 @@ function schedule(r) {
   const t0 = c.currentTime + 0.3;
   r.t = { ci1: t0, listen: t0 + 4 * beat, ci2: t0 + 4 * beat + dur, play: t0 + 8 * beat + dur };
   r.t.end = r.t.play + dur + 0.22;
+  // 場面は BGM を、お手本のカウントから叩き終わりの1小節あとまで流す（カウント1小節＋お手本＋カウント1小節＋プレイ＋1小節）
+  if (ph.bgm) r.bgm = startBgm(ph, r.t.ci1, 3 + 2 * ph.nBars);
   for (let k = 0; k < 4; k++) {
     audio.click(r.t.ci1 + k * beat, k === 0, bus);
     audio.click(r.t.ci2 + k * beat, k === 0, bus);
@@ -521,7 +579,10 @@ function finish(r) {
   const firstClear = passed && !progress.cleared[ph.id];
   if (passed) progress.cleared[ph.id] = true;
   // 再開位置：クリアなら次（THE GAUNTLET の次は SONG、曲はそのまま）、未達なら同じステージ
-  storyState.setResume(passed && !ph.song ? compiled[Math.min(r.i + 1, N)].id : ph.id);
+  const nx = nextOf(r.i);
+  storyState.setResume(passed && !ph.song ? compiled[ph.final ? N : nx >= 0 ? nx : r.i].id : ph.id);
+  // 場面の BGM は切らずに短く消していく
+  if (r.bgm) { r.bgm.fade(0.8); r.bgm = null; }
   progress.best[ph.id] = Math.max(progress.best[ph.id] || 0, jr.score);
   save();
   res = { i: r.i, ph, taps: r.taps, jr, passed, firstClear, heat: r.heat, bar: 0, selRow: -1, replay: null };
@@ -548,11 +609,11 @@ function showResult() {
     nextBtn.disabled = false;
   } else {
     nextBtn.textContent = 'NEXT';
-    nextBtn.disabled = !passed || i >= N - 1;
+    nextBtn.disabled = !passed || nextOf(i) < 0;
   }
   const hasNext = !nextBtn.disabled;
   // 物語の一言（初クリア・節目・締め・次の会場）
-  const st = resultStory({ ph, n: inLevel(i).n, passed, firstClear: res.firstClear, nextPh: hasNext ? compiled[ph.final ? N : i + 1] : null });
+  const st = ph.scene ? sceneStory(i, passed) : resultStory({ ph, n: inLevel(i).n, passed, firstClear: res.firstClear, nextPh: hasNext ? compiled[ph.final ? N : i + 1] : null });
   const rs = $('resStory');
   rs.textContent = st.line;
   rs.hidden = !st.line;
@@ -659,7 +720,7 @@ $('retryBtn').addEventListener('click', () => { if (res) startWithSong(res.i); }
 $('nextBtn').addEventListener('click', () => {
   if (!res) return;
   if (res.passed && res.ph.final) { const k = compiled.findIndex((p) => p.song); if (k >= 0) startWithSong(k); }
-  else if (res.i < N - 1) startStage(res.i + 1);
+  else if (nextOf(res.i) >= 0) startStage(nextOf(res.i));
 });
 
 // ---- リプレイ（アクセントの強弱もそのまま鳴らす）
@@ -667,6 +728,7 @@ function stopReplay() {
   if (res && res.replay) {
     try { res.replay.bus.disconnect(); } catch (e) { /* 済み */ }
     if (res.replay.songGain) stopSong(res.replay.songGain);
+    if (res.replay.bgm) res.replay.bgm.stop();
     res.replay = null;
   }
   $('replayYou').classList.remove('on');
@@ -696,7 +758,9 @@ function startReplay(who) {
     });
   }
   if (!ph.song) for (let b = 0; b < ph.nBars * 4; b++) audio.click(t0 + (b * ph.beatMs) / 1000, b % 4 === 0, bus, 0.05);
-  res.replay = { who, bus, t0, tick: 0, lat: audio.latency(), songGain };
+  // 場面は BGM と一緒に聴き比べる
+  const bgm = ph.bgm ? startBgm(ph, t0, ph.nBars + 1) : null;
+  res.replay = { who, bus, t0, tick: 0, lat: audio.latency(), songGain, bgm };
   $(who === 'you' ? 'replayYou' : 'replayModel').classList.add('on');
   const rp = res.replay;
   const step = () => {

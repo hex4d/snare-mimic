@@ -48,7 +48,8 @@ function noiseBuffer(ctx) {
 export const cafeBossa = {
   name: 'カフェの裏（ボッサ）',
   bars: CHORDS.length,
-  play(ctx, dest, t0, { bpm = 120, loops = 1, gain = 0.5 } = {}) {
+  // rim：2・4拍のクロススティック、comp：ギターの刻み（2小節周期）、bars：鳴らす小節数（省くと loops 周）
+  play(ctx, dest, t0, { bpm = 120, loops = 1, gain = 0.5, rim: withRim = true, comp = COMP, bars } = {}) {
     const beat = 60 / bpm, e8 = beat / 2, barSec = beat * 4;
     const out = ctx.createGain();
     out.gain.value = gain;
@@ -110,7 +111,7 @@ export const cafeBossa = {
       o.connect(bp); bp.connect(g); g.connect(out); o.start(t); o.stop(t + 0.06);
     }
 
-    const total = CHORDS.length * loops;
+    const total = bars ?? CHORDS.length * loops;
     for (let b = 0; b < total; b++) {
       const bt = t0 + b * barSec;
       const bar = b % CHORDS.length;
@@ -122,7 +123,7 @@ export const cafeBossa = {
       bass(bt, hz(low(c1.root)), beat * 1.45);
       bass(bt + beat * 2, hz(c3.root === c1.root ? fifth(c1.root) : low(c3.root)), beat * 1.45);
       // ギター：2小節周期の刻み。コードの構成音を G3〜F#4 に並べる
-      for (const s of COMP[b % 2]) {
+      for (const s of comp[b % 2]) {
         const c = chordAt(bar, s / 2);
         const t = bt + s * e8;
         c.ints.slice(0, 4).forEach((iv, k) => pluck(t + k * 0.007, hz(55 + ((c.root + iv - 7 + 120) % 12)), 0.09, 0.5));
@@ -135,7 +136,7 @@ export const cafeBossa = {
       // ブラシ：8分のスウィープとタップ、2・4拍にクロススティック
       for (let s = 0; s < 8; s++) brush(bt + s * e8, s % 2 ? 0.05 : 0.08, e8 * 0.9, 5200);
       brush(bt, 0.06, beat * 1.9, 2600); brush(bt + beat * 2, 0.06, beat * 1.9, 2600);
-      rim(bt + beat * 1, 0.11); rim(bt + beat * 3, 0.09);
+      if (withRim) { rim(bt + beat * 1, 0.11); rim(bt + beat * 3, 0.09); }
       // メロディ（鍵盤の音色で少し前へ）
       for (const [mb, p, len, note] of MEL) if (mb === bar) keys(bt + p * e8, hz(note), 0.11, len * e8 * 1.05 + 0.15);
     }

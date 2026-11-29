@@ -31,7 +31,8 @@ const poses = ['listen', 'sway', 'cheer', 'both'];
 
 function populate() {
   const symbol = defs.querySelector('#' + venue);
-  cast.replaceChildren(...Array.from(symbol.children, row => row.cloneNode(true)));
+  // 客席の絵がまだない会場（場面＝ジャンルの章）は空にしておく
+  cast.replaceChildren(...(symbol ? Array.from(symbol.children, row => row.cloneNode(true)) : []));
   drawCrowd();
 }
 

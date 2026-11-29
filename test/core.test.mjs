@@ -244,3 +244,18 @@ console.log('round4 cases ok');
   assert.equal(pr(p.hits, new Array(p.hits.length).fill(false), p.hits[gi].ms + 10).ghost, true);
 }
 console.log('audibility cases ok');
+
+// ---- 場面＝ジャンル（design/scenes/SCENES.md）
+{
+  const { SCENES, SCENE_STAGES } = await import('../js/scenes.js');
+  assert.deepEqual(SCENES.map((s) => s.id), ['super', 'club', 'gyudon', 'cafe']);
+  for (const s of SCENES) {
+    const list = SCENE_STAGES.filter((x) => x.level === s.id);
+    assert.ok(list.length >= 3 && list.length <= 6, s.id);
+    for (const st of list) { assert.equal(st.bpm, s.bpm); const p = compile(st); assert.ok(p.units.length >= 5); }
+    // 入口は 6〜10打（カフェのクラーベだけ 5打）
+    const first = compile(list[0]).units.length;
+    assert.ok(first >= 5 && first <= 10, `${s.id} entry ${first}`);
+  }
+}
+console.log('scene cases ok');
