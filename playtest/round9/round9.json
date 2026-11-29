@@ -1,0 +1,1080 @@
+{
+  "songMeta": {
+    "id": "song-shining-star",
+    "name": "SHINING STAR",
+    "bpm": 158,
+    "nBars": 17,
+    "durMs": 25823,
+    "pass": 85,
+    "startBar": -1,
+    "leadInBars": 3,
+    "unitsCount": 64,
+    "hitsCount": 66,
+    "minMs": 1049.2,
+    "t": {
+      "ci1": 1.3100680272108844,
+      "listen": 3.968320391767848,
+      "ci2": 3.968320391767848,
+      "play": 4.348067227210886,
+      "go": 5.48730773354,
+      "end": 30.390852037337467
+    },
+    "ghostCount": 20,
+    "accentCount": 34,
+    "flamCount": 2,
+    "firstUnit": {
+      "i": 0,
+      "bar": 0,
+      "beat": 3,
+      "pos": "1.4",
+      "type": "ACCENT",
+      "tick": 1440,
+      "ms": 1139.240506329114,
+      "dur": 480,
+      "div": null,
+      "grace": null,
+      "graces": [],
+      "exact": 35,
+      "good": 90,
+      "early": {
+        "exact": 35,
+        "good": 90,
+        "loose": 120
+      },
+      "late": {
+        "exact": 35,
+        "good": 90,
+        "loose": 120
+      },
+      "accent": true,
+      "ghost": false,
+      "vel": 1
+    }
+  },
+  "titleSongState": {
+    "band1": "SONG  /  17 B  /  158 BPMSHINING STAR",
+    "band2": [
+      "ACCENT",
+      "GHOST",
+      "FLAM"
+    ],
+    "band3": "",
+    "songTitle": "シャイニングスター音楽：魔王魂（作詞・作曲：森田交一　歌：詩歩）",
+    "songState": "READY · SHORT 版（同梱）",
+    "songHelp": "サビ16小節に合わせて叩く。ほかの版（フル版・カラオケ版）で遊ぶときは、曲ページからダウンロードして LOAD MP3 で選ぶ。",
+    "tagline": "大ホールアンコール"
+  },
+  "flowTimeline": [
+    {
+      "label": "lead_in_start",
+      "vnRelPlayMs": -2810,
+      "phase": "countin-listen",
+      "hSmall": "シャイニングスター · 音楽：魔王魂",
+      "hBig": "LEAD IN",
+      "padLabel": "WAIT",
+      "padLive": false,
+      "metaBar": "BAR 1 / 17",
+      "heat": 0.1,
+      "rows": [
+        {
+          "row": "balcony",
+          "pose": "listen"
+        },
+        {
+          "row": "rear",
+          "pose": "listen"
+        },
+        {
+          "row": "front",
+          "pose": "listen"
+        }
+      ]
+    },
+    {
+      "label": "lead_in_mid",
+      "vnRelPlayMs": -1765,
+      "phase": "countin-listen",
+      "hSmall": "シャイニングスター · 音楽：魔王魂",
+      "hBig": "LEAD IN",
+      "padLabel": "WAIT",
+      "padLive": false,
+      "metaBar": "BAR 1 / 17",
+      "heat": 0.1,
+      "rows": [
+        {
+          "row": "balcony",
+          "pose": "listen"
+        },
+        {
+          "row": "rear",
+          "pose": "listen"
+        },
+        {
+          "row": "front",
+          "pose": "listen"
+        }
+      ]
+    },
+    {
+      "label": "get_ready_4",
+      "vnRelPlayMs": -372,
+      "phase": "countin-play",
+      "hSmall": "GET READY",
+      "hBig": "4",
+      "padLabel": "READY",
+      "padLive": false,
+      "metaBar": "BAR 1 / 17",
+      "heat": 0.1,
+      "rows": [
+        {
+          "row": "balcony",
+          "pose": "listen"
+        },
+        {
+          "row": "rear",
+          "pose": "listen"
+        },
+        {
+          "row": "front",
+          "pose": "listen"
+        }
+      ]
+    },
+    {
+      "label": "get_ready_3",
+      "vnRelPlayMs": -23,
+      "phase": "countin-play",
+      "hSmall": "GET READY",
+      "hBig": "4",
+      "padLabel": "READY",
+      "padLive": false,
+      "metaBar": "BAR 1 / 17",
+      "heat": 0.1,
+      "rows": [
+        {
+          "row": "balcony",
+          "pose": "listen"
+        },
+        {
+          "row": "rear",
+          "pose": "listen"
+        },
+        {
+          "row": "front",
+          "pose": "listen"
+        }
+      ]
+    },
+    {
+      "label": "get_ready_2",
+      "vnRelPlayMs": 348,
+      "phase": "countin-play",
+      "hSmall": "GET READY",
+      "hBig": "3",
+      "padLabel": "READY",
+      "padLive": false,
+      "metaBar": "BAR 1 / 17",
+      "heat": 0.1,
+      "rows": [
+        {
+          "row": "balcony",
+          "pose": "listen"
+        },
+        {
+          "row": "rear",
+          "pose": "listen"
+        },
+        {
+          "row": "front",
+          "pose": "listen"
+        }
+      ]
+    },
+    {
+      "label": "get_ready_1_early",
+      "vnRelPlayMs": 720,
+      "phase": "countin-play",
+      "hSmall": "GET READY",
+      "hBig": "2",
+      "padLabel": "READY",
+      "padLive": false,
+      "metaBar": "BAR 1 / 17",
+      "heat": 0.1,
+      "rows": [
+        {
+          "row": "balcony",
+          "pose": "listen"
+        },
+        {
+          "row": "rear",
+          "pose": "listen"
+        },
+        {
+          "row": "front",
+          "pose": "listen"
+        }
+      ]
+    },
+    {
+      "label": "get_ready_1_liveSoon",
+      "vnRelPlayMs": 1021,
+      "phase": "countin-play",
+      "hSmall": "GET READY",
+      "hBig": "1",
+      "padLabel": "READY",
+      "padLive": false,
+      "metaBar": "BAR 1 / 17",
+      "heat": 0.1,
+      "rows": [
+        {
+          "row": "balcony",
+          "pose": "listen"
+        },
+        {
+          "row": "rear",
+          "pose": "listen"
+        },
+        {
+          "row": "front",
+          "pose": "listen"
+        }
+      ]
+    },
+    {
+      "label": "your_turn_first_hit",
+      "vnRelPlayMs": 1207,
+      "phase": "play",
+      "hSmall": "",
+      "hBig": "YOUR TURN.",
+      "padLabel": "TAP",
+      "padLive": true,
+      "metaBar": "BAR 1 / 17",
+      "heat": 0.114,
+      "rows": [
+        {
+          "row": "balcony",
+          "pose": "listen"
+        },
+        {
+          "row": "rear",
+          "pose": "listen"
+        },
+        {
+          "row": "front",
+          "pose": "listen"
+        }
+      ]
+    },
+    {
+      "label": "bar2_flam_ghost",
+      "vnRelPlayMs": 2531,
+      "phase": "play",
+      "hSmall": "",
+      "hBig": "YOUR TURN.",
+      "padLabel": "TAP",
+      "padLive": true,
+      "metaBar": "BAR 2 / 17",
+      "heat": 0.128,
+      "rows": [
+        {
+          "row": "balcony",
+          "pose": "listen"
+        },
+        {
+          "row": "rear",
+          "pose": "listen"
+        },
+        {
+          "row": "front",
+          "pose": "listen"
+        }
+      ]
+    },
+    {
+      "label": "bar9_fill",
+      "vnRelPlayMs": 13026,
+      "phase": "play",
+      "hSmall": "",
+      "hBig": "YOUR TURN.",
+      "padLabel": "TAP",
+      "padLive": true,
+      "metaBar": "BAR 9 / 17",
+      "heat": 0.241,
+      "rows": [
+        {
+          "row": "balcony",
+          "pose": "listen"
+        },
+        {
+          "row": "rear",
+          "pose": "listen"
+        },
+        {
+          "row": "front",
+          "pose": "listen"
+        }
+      ]
+    },
+    {
+      "label": "bar17_fill",
+      "vnRelPlayMs": 25193,
+      "phase": "play",
+      "hSmall": "",
+      "hBig": "YOUR TURN.",
+      "padLabel": "TAP",
+      "padLive": true,
+      "metaBar": "BAR 17 / 17",
+      "heat": 0.452,
+      "rows": [
+        {
+          "row": "balcony",
+          "pose": "listen"
+        },
+        {
+          "row": "rear",
+          "pose": "sway"
+        },
+        {
+          "row": "front",
+          "pose": "sway"
+        }
+      ]
+    }
+  ],
+  "normalRuns": [
+    {
+      "attempt": 1,
+      "seed": 9001,
+      "score": 80,
+      "passed": false,
+      "pill": "NEED 85+",
+      "counts": {
+        "exact": 43,
+        "off": 19,
+        "miss": 2,
+        "extra": 3
+      },
+      "heat": 0.515,
+      "ghostStats": {
+        "total": 20,
+        "exact": 13,
+        "off": 5,
+        "miss": 2
+      },
+      "flamStats": {
+        "total": 2,
+        "exact": 2,
+        "off": 0,
+        "miss": 0,
+        "graceOk": 2
+      },
+      "fillStats": {
+        "total": 18,
+        "exact": 13,
+        "off": 5,
+        "miss": 0
+      },
+      "accentStats": {
+        "total": 34,
+        "exact": 23,
+        "off": 11,
+        "miss": 0
+      },
+      "firstUnitResult": {
+        "i": 0,
+        "bar": 0,
+        "pos": "1.4",
+        "type": "ACCENT",
+        "ghost": false,
+        "accent": true,
+        "grace": null,
+        "status": "exact",
+        "delta": 21.5,
+        "graceNeed": 0,
+        "graceHit": 0,
+        "graceAfter": false,
+        "graceOk": true
+      },
+      "extras": [
+        {
+          "tapIdx": 9,
+          "ms": 5665.4,
+          "bar": 3
+        },
+        {
+          "tapIdx": 24,
+          "ms": 12143.8,
+          "bar": 7
+        },
+        {
+          "tapIdx": 39,
+          "ms": 16300.1,
+          "bar": 10
+        }
+      ]
+    },
+    {
+      "attempt": 2,
+      "seed": 9002,
+      "score": 89,
+      "passed": true,
+      "pill": "CLEARED",
+      "counts": {
+        "exact": 51,
+        "off": 13,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.726,
+      "ghostStats": {
+        "total": 20,
+        "exact": 16,
+        "off": 4,
+        "miss": 0
+      },
+      "flamStats": {
+        "total": 2,
+        "exact": 1,
+        "off": 1,
+        "miss": 0,
+        "graceOk": 1
+      },
+      "fillStats": {
+        "total": 18,
+        "exact": 13,
+        "off": 5,
+        "miss": 0
+      },
+      "accentStats": {
+        "total": 34,
+        "exact": 26,
+        "off": 8,
+        "miss": 0
+      },
+      "firstUnitResult": {
+        "i": 0,
+        "bar": 0,
+        "pos": "1.4",
+        "type": "ACCENT",
+        "ghost": false,
+        "accent": true,
+        "grace": null,
+        "status": "exact",
+        "delta": 28.7,
+        "graceNeed": 0,
+        "graceHit": 0,
+        "graceAfter": false,
+        "graceOk": true
+      },
+      "extras": []
+    },
+    {
+      "attempt": 3,
+      "seed": 9003,
+      "score": 88,
+      "passed": true,
+      "pill": "CLEARED",
+      "counts": {
+        "exact": 49,
+        "off": 15,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.726,
+      "ghostStats": {
+        "total": 20,
+        "exact": 15,
+        "off": 5,
+        "miss": 0
+      },
+      "flamStats": {
+        "total": 2,
+        "exact": 0,
+        "off": 2,
+        "miss": 0,
+        "graceOk": 0
+      },
+      "fillStats": {
+        "total": 18,
+        "exact": 13,
+        "off": 5,
+        "miss": 0
+      },
+      "accentStats": {
+        "total": 34,
+        "exact": 26,
+        "off": 8,
+        "miss": 0
+      },
+      "firstUnitResult": {
+        "i": 0,
+        "bar": 0,
+        "pos": "1.4",
+        "type": "ACCENT",
+        "ghost": false,
+        "accent": true,
+        "grace": null,
+        "status": "exact",
+        "delta": 28.7,
+        "graceNeed": 0,
+        "graceHit": 0,
+        "graceAfter": false,
+        "graceOk": true
+      },
+      "extras": []
+    },
+    {
+      "attempt": 4,
+      "seed": 9004,
+      "score": 81,
+      "passed": false,
+      "pill": "NEED 85+",
+      "counts": {
+        "exact": 43,
+        "off": 20,
+        "miss": 1,
+        "extra": 2
+      },
+      "heat": 0.564,
+      "ghostStats": {
+        "total": 20,
+        "exact": 14,
+        "off": 6,
+        "miss": 0
+      },
+      "flamStats": {
+        "total": 2,
+        "exact": 0,
+        "off": 2,
+        "miss": 0,
+        "graceOk": 0
+      },
+      "fillStats": {
+        "total": 18,
+        "exact": 13,
+        "off": 4,
+        "miss": 1
+      },
+      "accentStats": {
+        "total": 34,
+        "exact": 23,
+        "off": 11,
+        "miss": 0
+      },
+      "firstUnitResult": {
+        "i": 0,
+        "bar": 0,
+        "pos": "1.4",
+        "type": "ACCENT",
+        "ghost": false,
+        "accent": true,
+        "grace": null,
+        "status": "off",
+        "delta": 51.9,
+        "graceNeed": 0,
+        "graceHit": 0,
+        "graceAfter": false,
+        "graceOk": true
+      },
+      "extras": [
+        {
+          "tapIdx": 49,
+          "ms": 21044.2,
+          "bar": 13
+        },
+        {
+          "tapIdx": 63,
+          "ms": 25688.2,
+          "bar": 16
+        }
+      ]
+    },
+    {
+      "attempt": 5,
+      "seed": 9005,
+      "score": 90,
+      "passed": true,
+      "pill": "CLEARED",
+      "counts": {
+        "exact": 52,
+        "off": 12,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.768,
+      "ghostStats": {
+        "total": 20,
+        "exact": 13,
+        "off": 7,
+        "miss": 0
+      },
+      "flamStats": {
+        "total": 2,
+        "exact": 1,
+        "off": 1,
+        "miss": 0,
+        "graceOk": 1
+      },
+      "fillStats": {
+        "total": 18,
+        "exact": 15,
+        "off": 3,
+        "miss": 0
+      },
+      "accentStats": {
+        "total": 34,
+        "exact": 30,
+        "off": 4,
+        "miss": 0
+      },
+      "firstUnitResult": {
+        "i": 0,
+        "bar": 0,
+        "pos": "1.4",
+        "type": "ACCENT",
+        "ghost": false,
+        "accent": true,
+        "grace": null,
+        "status": "exact",
+        "delta": 20.7,
+        "graceNeed": 0,
+        "graceHit": 0,
+        "graceAfter": false,
+        "graceOk": true
+      },
+      "extras": []
+    }
+  ],
+  "skilledRuns": [
+    {
+      "attempt": 1,
+      "seed": 9101,
+      "score": 97,
+      "passed": true,
+      "pill": "CLEARED",
+      "counts": {
+        "exact": 61,
+        "off": 3,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.937,
+      "ghostStats": {
+        "total": 20,
+        "exact": 20,
+        "off": 0,
+        "miss": 0
+      },
+      "flamStats": {
+        "total": 2,
+        "exact": 2,
+        "off": 0,
+        "miss": 0,
+        "graceOk": 2
+      },
+      "fillStats": {
+        "total": 18,
+        "exact": 16,
+        "off": 2,
+        "miss": 0
+      }
+    },
+    {
+      "attempt": 2,
+      "seed": 9102,
+      "score": 100,
+      "passed": true,
+      "pill": "CLEARED",
+      "counts": {
+        "exact": 64,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 1,
+      "ghostStats": {
+        "total": 20,
+        "exact": 20,
+        "off": 0,
+        "miss": 0
+      },
+      "flamStats": {
+        "total": 2,
+        "exact": 2,
+        "off": 0,
+        "miss": 0,
+        "graceOk": 2
+      },
+      "fillStats": {
+        "total": 18,
+        "exact": 18,
+        "off": 0,
+        "miss": 0
+      }
+    },
+    {
+      "attempt": 3,
+      "seed": 9103,
+      "score": 98,
+      "passed": true,
+      "pill": "CLEARED",
+      "counts": {
+        "exact": 62,
+        "off": 2,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.979,
+      "ghostStats": {
+        "total": 20,
+        "exact": 19,
+        "off": 1,
+        "miss": 0
+      },
+      "flamStats": {
+        "total": 2,
+        "exact": 1,
+        "off": 1,
+        "miss": 0,
+        "graceOk": 1
+      },
+      "fillStats": {
+        "total": 18,
+        "exact": 17,
+        "off": 1,
+        "miss": 0
+      }
+    }
+  ],
+  "edgeRuns": {
+    "noGhosts": {
+      "score": 68,
+      "passed": false,
+      "counts": {
+        "exact": 44,
+        "off": 0,
+        "miss": 20,
+        "extra": 0
+      },
+      "heat": 0.297
+    },
+    "skipAdded14GhostsAndGraces": {
+      "score": 76,
+      "passed": false,
+      "counts": {
+        "exact": 48,
+        "off": 2,
+        "miss": 14,
+        "extra": 0
+      },
+      "heat": 0.508
+    },
+    "earlyGhostMinus45": {
+      "score": 89,
+      "passed": true,
+      "counts": {
+        "exact": 50,
+        "off": 14,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.705,
+      "ghostSample": [
+        {
+          "i": 2,
+          "bar": 1,
+          "pos": "2.3",
+          "type": "GHOST",
+          "ghost": true,
+          "accent": false,
+          "grace": null,
+          "status": "off",
+          "delta": -41.4,
+          "graceNeed": 0,
+          "graceHit": 0,
+          "graceAfter": false,
+          "graceOk": true
+        },
+        {
+          "i": 5,
+          "bar": 2,
+          "pos": "3.3",
+          "type": "GHOST",
+          "ghost": true,
+          "accent": false,
+          "grace": null,
+          "status": "off",
+          "delta": -51.1,
+          "graceNeed": 0,
+          "graceHit": 0,
+          "graceAfter": false,
+          "graceOk": true
+        },
+        {
+          "i": 8,
+          "bar": 3,
+          "pos": "4.3",
+          "type": "GHOST",
+          "ghost": true,
+          "accent": false,
+          "grace": null,
+          "status": "off",
+          "delta": -37.5,
+          "graceNeed": 0,
+          "graceHit": 0,
+          "graceAfter": false,
+          "graceOk": true
+        },
+        {
+          "i": 11,
+          "bar": 4,
+          "pos": "5.3",
+          "type": "GHOST",
+          "ghost": true,
+          "accent": false,
+          "grace": null,
+          "status": "off",
+          "delta": -47.2,
+          "graceNeed": 0,
+          "graceHit": 0,
+          "graceAfter": false,
+          "graceOk": true
+        },
+        {
+          "i": 14,
+          "bar": 5,
+          "pos": "6.3",
+          "type": "GHOST",
+          "ghost": true,
+          "accent": false,
+          "grace": null,
+          "status": "off",
+          "delta": -56.9,
+          "graceNeed": 0,
+          "graceHit": 0,
+          "graceAfter": false,
+          "graceOk": true
+        }
+      ],
+      "extras": []
+    },
+    "tapsDuringLeadIn": {
+      "score": 100,
+      "counts": {
+        "exact": 64,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "tapsCount": 66
+    }
+  },
+  "replayCheck": {
+    "youStart": {
+      "youOn": true,
+      "modelOn": false,
+      "who": "you",
+      "bar": 0,
+      "barLabel": "BAR 1 / 17",
+      "tick": 250.2
+    },
+    "youMid": {
+      "who": "you",
+      "bar": 1,
+      "barLabel": "BAR 2 / 17",
+      "tick": 3420
+    },
+    "modelStart": {
+      "youOn": false,
+      "modelOn": true,
+      "who": "model",
+      "bar": 0,
+      "barLabel": "BAR 1 / 17",
+      "tick": 250.2
+    },
+    "modelMid": {
+      "who": "model",
+      "bar": 1,
+      "barLabel": "BAR 2 / 17",
+      "tick": 3801.6
+    },
+    "afterToggleOff": {
+      "youOn": false,
+      "modelOn": false,
+      "replay": null
+    }
+  },
+  "storyRegression": [
+    {
+      "label": "BEG 01",
+      "name": "FIRST HIT",
+      "score": 91,
+      "passed": true,
+      "pill": "CLEARED",
+      "counts": {
+        "exact": 5,
+        "off": 1,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.33,
+      "storyText": "ドン。……ちゃんと鳴る。"
+    },
+    {
+      "label": "ADV 02",
+      "name": "FLAM FILL",
+      "score": 76,
+      "passed": true,
+      "pill": "CLEARED",
+      "counts": {
+        "exact": 10,
+        "off": 3,
+        "miss": 2,
+        "extra": 0
+      },
+      "heat": 0.548,
+      "storyText": "二本で、ぶ厚い一発。"
+    }
+  ],
+  "viewports": {
+    "iphone13_844": {
+      "titleSongState": {
+        "band1": "SONG  /  17 B  /  158 BPMSHINING STAR",
+        "band2": [
+          "ACCENT",
+          "GHOST",
+          "FLAM"
+        ],
+        "band3": "",
+        "songTitle": "シャイニングスター音楽：魔王魂（作詞・作曲：森田交一　歌：詩歩）",
+        "songState": "READY · SHORT 版（同梱）",
+        "songHelp": "サビ16小節に合わせて叩く。ほかの版（フル版・カラオケ版）で遊ぶときは、曲ページからダウンロードして LOAD MP3 で選ぶ。",
+        "tagline": "大ホールアンコール"
+      },
+      "titleMetrics": {
+        "innerW": 390,
+        "scrollW": 390,
+        "innerH": 844,
+        "scrollH": 844,
+        "taglineVisible": true,
+        "startBottom": 830
+      },
+      "playMetrics": {
+        "innerW": 390,
+        "scrollW": 390,
+        "innerH": 844,
+        "scrollH": 844,
+        "laneH": 104,
+        "mmW": 358,
+        "mmH": 40,
+        "padD": 317
+      },
+      "resultMetrics": {
+        "innerW": 390,
+        "scrollW": 390,
+        "innerH": 844,
+        "scrollH": 844,
+        "resClientH": 844,
+        "resScrollH": 844,
+        "mmW": 358,
+        "actionsBottom": 830,
+        "replayTop": 224
+      },
+      "songScore": 98,
+      "errs": []
+    },
+    "w320_568": {
+      "titleSongState": {
+        "band1": "SONG  /  17 B  /  158 BPMSHINING STAR",
+        "band2": [
+          "ACCENT",
+          "GHOST",
+          "FLAM"
+        ],
+        "band3": "",
+        "songTitle": "シャイニングスター音楽：魔王魂（作詞・作曲：森田交一　歌：詩歩）",
+        "songState": "READY · SHORT 版（同梱）",
+        "songHelp": "サビ16小節に合わせて叩く。ほかの版（フル版・カラオケ版）で遊ぶときは、曲ページからダウンロードして LOAD MP3 で選ぶ。",
+        "tagline": "大ホールアンコール"
+      },
+      "titleMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 568,
+        "scrollH": 568,
+        "taglineVisible": false,
+        "startBottom": 554
+      },
+      "playMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 568,
+        "scrollH": 568,
+        "laneH": 104,
+        "mmW": 288,
+        "mmH": 40,
+        "padD": 255
+      },
+      "resultMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 568,
+        "scrollH": 568,
+        "resClientH": 568,
+        "resScrollH": 568,
+        "mmW": 288,
+        "actionsBottom": 554,
+        "replayTop": 177
+      },
+      "songScore": 99,
+      "errs": []
+    },
+    "w320_480": {
+      "titleSongState": {
+        "band1": "SONG  /  17 B  /  158 BPMSHINING STAR",
+        "band2": [
+          "ACCENT",
+          "GHOST",
+          "FLAM"
+        ],
+        "band3": "",
+        "songTitle": "シャイニングスター音楽：魔王魂（作詞・作曲：森田交一　歌：詩歩）",
+        "songState": "READY · SHORT 版（同梱）",
+        "songHelp": "サビ16小節に合わせて叩く。ほかの版（フル版・カラオケ版）で遊ぶときは、曲ページからダウンロードして LOAD MP3 で選ぶ。",
+        "tagline": "大ホールアンコール"
+      },
+      "titleMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 480,
+        "scrollH": 480,
+        "taglineVisible": false,
+        "startBottom": 466
+      },
+      "playMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 480,
+        "scrollH": 480,
+        "laneH": 104,
+        "mmW": 288,
+        "mmH": 40,
+        "padD": 186
+      },
+      "resultMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 480,
+        "scrollH": 480,
+        "resClientH": 480,
+        "resScrollH": 480,
+        "mmW": 288,
+        "actionsBottom": 466,
+        "replayTop": 133
+      },
+      "songScore": 98,
+      "errs": []
+    }
+  },
+  "errs": []
+}

@@ -136,16 +136,22 @@ export function judge(ph, taps, upToMs = Infinity) {
 // consumed[i] は、その音を返した打撃との距離（ms）。未使用は false。
 // 先に使われた音でも、今の打撃のほうが近ければもう一度返す
 // （GET READY の終わりのフライングが1拍目のアクセントを先に使ってしまう、を防ぐ）。
+// ゴーストを返すときの距離の重み（design/AUDIBILITY.md）
+export const GHOST_PICK = 1.6;
 export function pickResponse(hits, consumed, ms, window = 120) {
   const free = (i, d) => !consumed[i] || d < consumed[i];
   let best = -1;
   let bd = Infinity;
+  let real = Infinity;
   for (let i = 0; i < hits.length; i++) {
     const d = Math.abs(hits[i].ms - ms);
-    if (free(i, d) && d < bd) { bd = d; best = i; }
+    // ゴーストは、はっきりゴーストに近いときだけ返す。隣の強い音を少し早め・遅めに叩いたのに
+    // ゴーストの小さい音が返らないように（距離を GHOST_PICK 倍に見る）
+    const de = hits[i].ghost ? d * GHOST_PICK : d;
+    if (free(i, d) && de < bd) { bd = de; real = d; best = i; }
     if (hits[i].ms - ms > window) break;
   }
-  if (best < 0 || bd > window) return null;
+  if (best < 0 || real > window) return null;
   // 単打を少し早めに叩いて装飾音に近くなっても、本体の音（アクセント）を返す
   // （装飾音と本体の中間より後ろなら本体とみなす）
   const h = hits[best];

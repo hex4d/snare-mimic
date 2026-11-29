@@ -211,7 +211,7 @@ export function compile(stage) {
         const mod = MOD[m[1]];
         if (mod) {
           units.push({
-            tick, vel: mod.v, accent: !!mod.accent, ghost: !!mod.ghost, grace: mod.grace || null,
+            tick, vel: mod.ghost && stage.ghostVel ? stage.ghostVel : mod.v, accent: !!mod.accent, ghost: !!mod.ghost, grace: mod.grace || null,
             div: d === 80 || d === 160 ? 'triplet' : d === 60 ? '32nd' : null, dur: d,
           });
         }
@@ -277,7 +277,7 @@ export function compile(stage) {
   const hits = [];
   units.forEach((u) => {
     u.graces.forEach((g) => hits.push({ ms: g.ms, vel: GRACE_VEL, accent: false, grace: true, unit: u.i }));
-    hits.push({ ms: u.ms, vel: u.vel, accent: u.accent, grace: false, unit: u.i });
+    hits.push({ ms: u.ms, vel: u.vel, accent: u.accent, ghost: !!u.ghost, grace: false, unit: u.i });
   });
   hits.sort((a, b) => a.ms - b.ms);
 
@@ -320,7 +320,12 @@ export const SONGS = [
     // その4拍目からの弱起なので、最初の打をそこに置く（design/SONG-ANALYSIS.md「サビの歌い出し」）。
     // 曲はその3小節前から鳴らし、最初の打の直前4拍でカウントする
     startBar: -1, leadInBars: 3, tailSec: 3,
-    pass: 85,
+    // 曲の音量。スネア（ゴーストまで）が曲に埋もれないよう下げてある（design/AUDIBILITY.md）
+    gain: 0.45,
+    // 曲の上ではゴーストを少し強めに（それでもアクセントとの差は保つ）
+    ghostVel: 0.42,
+    // 合格は 80。ゴーストやフィルを抜くと届かない（ゴースト全抜きで 68、足したゴースト抜きで 76。実プレイ9周目）
+    pass: 80,
     note: 'サビの歌い出しから16小節。原曲どおり2・4拍のバックビートが芯。4拍目の前のゴースト、前半・後半の頭のフラム、8小節目と16小節目に広げたフィルを足した。',
     bars: [
       // 原曲のサビ（フル版 37〜52 小節）のスネアを土台に、ノリの範囲で足した。
