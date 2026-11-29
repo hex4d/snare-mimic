@@ -1,0 +1,28 @@
+{
+  "beg02": {
+    "id": "b2",
+    "score": 46,
+    "counts": {
+      "exact": 4,
+      "off": 1,
+      "miss": 4,
+      "extra": 1
+    },
+    "endHeat": 0.05,
+    "peak": 0.2,
+    "cooled": 0.05
+  },
+  "beg06": {
+    "id": "b6",
+    "score": 53,
+    "counts": {
+      "exact": 14,
+      "off": 1,
+      "miss": 12,
+      "extra": 0
+    },
+    "endHeat": 0,
+    "peak": 0.213,
+    "cooled": 0
+  }
+}

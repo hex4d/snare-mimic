@@ -1,0 +1,1286 @@
+{
+  "skilledExtremeAndSong": [
+    {
+      "label": "EXT 01",
+      "name": "MACHINE GUN",
+      "afterSkipStage": "b1",
+      "attemptsCount": 1,
+      "finalScore": 98,
+      "finalPill": "CLEARED",
+      "midHeat": 0.854,
+      "midRows": [
+        {
+          "row": "balcony",
+          "pose": "cheer"
+        },
+        {
+          "row": "rear",
+          "pose": "cheer"
+        },
+        {
+          "row": "front",
+          "pose": "both"
+        }
+      ],
+      "resStory": "細かい連打が、二階へ駆け上がる。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "score": 98,
+          "passed": true,
+          "pill": "CLEARED",
+          "heat": 0.96,
+          "midHeat": 0.854,
+          "midRows": [
+            {
+              "row": "balcony",
+              "pose": "cheer"
+            },
+            {
+              "row": "rear",
+              "pose": "cheer"
+            },
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "resStory": "細かい連打が、二階へ駆け上がる。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "counts": {
+            "exact": 33,
+            "off": 1,
+            "miss": 0,
+            "extra": 0
+          }
+        }
+      ]
+    },
+    {
+      "label": "EXT 02",
+      "name": "GHOST RIOT",
+      "attemptsCount": 1,
+      "finalScore": 94,
+      "finalPill": "CLEARED",
+      "midHeat": 0.75,
+      "midRows": [
+        {
+          "row": "balcony",
+          "pose": "sway"
+        },
+        {
+          "row": "rear",
+          "pose": "cheer"
+        },
+        {
+          "row": "front",
+          "pose": "cheer"
+        }
+      ],
+      "resStory": "この広さで、小さい音を待ってる。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "score": 94,
+          "passed": true,
+          "pill": "CLEARED",
+          "heat": 0.85,
+          "midHeat": 0.75,
+          "midRows": [
+            {
+              "row": "balcony",
+              "pose": "sway"
+            },
+            {
+              "row": "rear",
+              "pose": "cheer"
+            },
+            {
+              "row": "front",
+              "pose": "cheer"
+            }
+          ],
+          "resStory": "この広さで、小さい音を待ってる。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "counts": {
+            "exact": 24,
+            "off": 3,
+            "miss": 0,
+            "extra": 0
+          }
+        }
+      ]
+    },
+    {
+      "label": "EXT 03",
+      "name": "DRUM CORPS",
+      "attemptsCount": 1,
+      "finalScore": 95,
+      "finalPill": "CLEARED",
+      "midHeat": 0.755,
+      "midRows": [
+        {
+          "row": "balcony",
+          "pose": "sway"
+        },
+        {
+          "row": "rear",
+          "pose": "cheer"
+        },
+        {
+          "row": "front",
+          "pose": "both"
+        }
+      ],
+      "resStory": "二階の手まで、拍が合った。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "score": 95,
+          "passed": true,
+          "pill": "CLEARED",
+          "heat": 0.885,
+          "midHeat": 0.755,
+          "midRows": [
+            {
+              "row": "balcony",
+              "pose": "sway"
+            },
+            {
+              "row": "rear",
+              "pose": "cheer"
+            },
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "resStory": "二階の手まで、拍が合った。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "counts": {
+            "exact": 51,
+            "off": 3,
+            "miss": 1,
+            "extra": 0
+          }
+        }
+      ]
+    },
+    {
+      "label": "EXT 04",
+      "name": "TRIPLET STORM",
+      "attemptsCount": 1,
+      "finalScore": 93,
+      "finalPill": "CLEARED",
+      "midHeat": 0.781,
+      "midRows": [
+        {
+          "row": "balcony",
+          "pose": "sway"
+        },
+        {
+          "row": "rear",
+          "pose": "cheer"
+        },
+        {
+          "row": "front",
+          "pose": "both"
+        }
+      ],
+      "resStory": "三連の頭が、隣の拍へ飛ぶ。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "score": 93,
+          "passed": true,
+          "pill": "CLEARED",
+          "heat": 0.827,
+          "midHeat": 0.781,
+          "midRows": [
+            {
+              "row": "balcony",
+              "pose": "sway"
+            },
+            {
+              "row": "rear",
+              "pose": "cheer"
+            },
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "resStory": "三連の頭が、隣の拍へ飛ぶ。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "counts": {
+            "exact": 34,
+            "off": 5,
+            "miss": 0,
+            "extra": 0
+          }
+        }
+      ]
+    },
+    {
+      "label": "EXT 05",
+      "name": "BLAST CHAMBER",
+      "attemptsCount": 1,
+      "finalScore": 97,
+      "finalPill": "CLEARED",
+      "midHeat": 0.85,
+      "midRows": [
+        {
+          "row": "balcony",
+          "pose": "cheer"
+        },
+        {
+          "row": "rear",
+          "pose": "cheer"
+        },
+        {
+          "row": "front",
+          "pose": "both"
+        }
+      ],
+      "resStory": "四小節、丸眼鏡がずり落ちる。",
+      "resStorySlip": false,
+      "resNextNote": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "score": 97,
+          "passed": true,
+          "pill": "CLEARED",
+          "heat": 0.945,
+          "midHeat": 0.85,
+          "midRows": [
+            {
+              "row": "balcony",
+              "pose": "cheer"
+            },
+            {
+              "row": "rear",
+              "pose": "cheer"
+            },
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "resStory": "四小節、丸眼鏡がずり落ちる。",
+          "resStorySlip": false,
+          "resNextNote": null,
+          "counts": {
+            "exact": 54,
+            "off": 3,
+            "miss": 0,
+            "extra": 0
+          }
+        }
+      ]
+    },
+    {
+      "label": "EXT 06",
+      "name": "THE GAUNTLET",
+      "attemptsCount": 1,
+      "finalScore": 94,
+      "finalPill": "ALL CLEAR",
+      "midHeat": 0.795,
+      "midRows": [
+        {
+          "row": "balcony",
+          "pose": "sway"
+        },
+        {
+          "row": "rear",
+          "pose": "cheer"
+        },
+        {
+          "row": "front",
+          "pose": "both"
+        }
+      ],
+      "resStory": "「明日の試奏、何時から？」",
+      "resStorySlip": true,
+      "resNextNote": "今度は、歌の後ろで。",
+      "attempts": [
+        {
+          "attempt": 1,
+          "score": 94,
+          "passed": true,
+          "pill": "ALL CLEAR",
+          "heat": 0.883,
+          "midHeat": 0.795,
+          "midRows": [
+            {
+              "row": "balcony",
+              "pose": "sway"
+            },
+            {
+              "row": "rear",
+              "pose": "cheer"
+            },
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "resStory": "「明日の試奏、何時から？」",
+          "resStorySlip": true,
+          "resNextNote": "今度は、歌の後ろで。",
+          "counts": {
+            "exact": 102,
+            "off": 8,
+            "miss": 2,
+            "extra": 0
+          }
+        }
+      ]
+    },
+    {
+      "label": "SONG",
+      "name": "SHINING STAR",
+      "attemptsCount": 1,
+      "finalScore": 100,
+      "finalPill": "CLEARED",
+      "midHeat": 0.838,
+      "midRows": [
+        {
+          "row": "balcony",
+          "pose": "sway"
+        },
+        {
+          "row": "rear",
+          "pose": "cheer"
+        },
+        {
+          "row": "front",
+          "pose": "both"
+        }
+      ],
+      "resStory": null,
+      "resStorySlip": false,
+      "resNextNote": null,
+      "attempts": [
+        {
+          "attempt": 1,
+          "score": 100,
+          "passed": true,
+          "pill": "CLEARED",
+          "heat": 1,
+          "midHeat": 0.838,
+          "midRows": [
+            {
+              "row": "balcony",
+              "pose": "sway"
+            },
+            {
+              "row": "rear",
+              "pose": "cheer"
+            },
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "resStory": null,
+          "resStorySlip": false,
+          "resNextNote": null,
+          "counts": {
+            "exact": 39,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          }
+        }
+      ]
+    }
+  ],
+  "ext06SecondClear": {
+    "id": 7,
+    "level": "extreme",
+    "name": "THE GAUNTLET",
+    "score": 95,
+    "passed": true,
+    "firstClear": false,
+    "heat": 0.92,
+    "counts": {
+      "exact": 102,
+      "off": 10,
+      "miss": 0,
+      "extra": 0
+    },
+    "pill": "ALL CLEAR",
+    "resStory": null,
+    "resStorySlip": false,
+    "resNextNote": "今度は、歌の後ろで。",
+    "nextDisabled": false,
+    "nextText": "NEXT: SONG",
+    "crowdEvent": "final-clear",
+    "audOpacity": "1",
+    "rows": [
+      {
+        "row": "balcony",
+        "pose": "both",
+        "opacity": null
+      },
+      {
+        "row": "rear",
+        "pose": "both",
+        "opacity": null
+      },
+      {
+        "row": "front",
+        "pose": "both",
+        "opacity": null
+      }
+    ]
+  },
+  "ritsuAccuracy": {
+    "stage": 2,
+    "score": 100,
+    "latMs": 67.6,
+    "expectedCount": 21,
+    "listenMatchCount": 21,
+    "listenDeltaMinMaxMs": [
+      -14.2,
+      18.8
+    ],
+    "playMatchCount": 21,
+    "playDeltaMinMaxMs": [
+      -9.5,
+      10.5
+    ],
+    "listenDeltas": [
+      {
+        "idx": 0,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 0,
+        "obsMs": 18.8,
+        "deltaMs": 18.8
+      },
+      {
+        "idx": 1,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 300,
+        "obsMs": 297.4,
+        "deltaMs": -2.6
+      },
+      {
+        "idx": 2,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 450,
+        "obsMs": 436.7,
+        "deltaMs": -13.3
+      },
+      {
+        "idx": 3,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 750,
+        "obsMs": 738.6,
+        "deltaMs": -11.4
+      },
+      {
+        "idx": 4,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 900,
+        "obsMs": 901.1,
+        "deltaMs": 1.1
+      },
+      {
+        "idx": 5,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 1200,
+        "obsMs": 1203,
+        "deltaMs": 3
+      },
+      {
+        "idx": 6,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 1350,
+        "obsMs": 1342.3,
+        "deltaMs": -7.7
+      },
+      {
+        "idx": 7,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 1650,
+        "obsMs": 1644.2,
+        "deltaMs": -5.8
+      },
+      {
+        "idx": 8,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 1800,
+        "obsMs": 1806.7,
+        "deltaMs": 6.7
+      },
+      {
+        "idx": 9,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 2400,
+        "obsMs": 2387.2,
+        "deltaMs": -12.8
+      },
+      {
+        "idx": 10,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 2700,
+        "obsMs": 2689.1,
+        "deltaMs": -10.9
+      },
+      {
+        "idx": 11,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 2850,
+        "obsMs": 2851.6,
+        "deltaMs": 1.6
+      },
+      {
+        "idx": 12,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 3150,
+        "obsMs": 3153.5,
+        "deltaMs": 3.5
+      },
+      {
+        "idx": 13,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 3300,
+        "obsMs": 3292.8,
+        "deltaMs": -7.2
+      },
+      {
+        "idx": 14,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 3450,
+        "obsMs": 3455.3,
+        "deltaMs": 5.3
+      },
+      {
+        "idx": 15,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 3600,
+        "obsMs": 3594.7,
+        "deltaMs": -5.3
+      },
+      {
+        "idx": 16,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 3750,
+        "obsMs": 3757.2,
+        "deltaMs": 7.2
+      },
+      {
+        "idx": 17,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 4050,
+        "obsMs": 4035.8,
+        "deltaMs": -14.2
+      },
+      {
+        "idx": 18,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 4200,
+        "obsMs": 4198.4,
+        "deltaMs": -1.6
+      },
+      {
+        "idx": 19,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 4350,
+        "obsMs": 4337.7,
+        "deltaMs": -12.3
+      },
+      {
+        "idx": 20,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 4500,
+        "obsMs": 4500.2,
+        "deltaMs": 0.2
+      }
+    ],
+    "playDeltas": [
+      {
+        "idx": 0,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 0,
+        "obsMs": -6.2,
+        "deltaMs": -6.2
+      },
+      {
+        "idx": 1,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 300,
+        "obsMs": 295.6,
+        "deltaMs": -4.4
+      },
+      {
+        "idx": 2,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 450,
+        "obsMs": 458.1,
+        "deltaMs": 8.1
+      },
+      {
+        "idx": 3,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 750,
+        "obsMs": 760,
+        "deltaMs": 10
+      },
+      {
+        "idx": 4,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 900,
+        "obsMs": 899.3,
+        "deltaMs": -0.7
+      },
+      {
+        "idx": 5,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 1200,
+        "obsMs": 1201.2,
+        "deltaMs": 1.2
+      },
+      {
+        "idx": 6,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 1350,
+        "obsMs": 1340.5,
+        "deltaMs": -9.5
+      },
+      {
+        "idx": 7,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 1650,
+        "obsMs": 1642.4,
+        "deltaMs": -7.6
+      },
+      {
+        "idx": 8,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 1800,
+        "obsMs": 1804.9,
+        "deltaMs": 4.9
+      },
+      {
+        "idx": 9,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 2400,
+        "obsMs": 2408.6,
+        "deltaMs": 8.6
+      },
+      {
+        "idx": 10,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 2700,
+        "obsMs": 2710.5,
+        "deltaMs": 10.5
+      },
+      {
+        "idx": 11,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 2850,
+        "obsMs": 2849.8,
+        "deltaMs": -0.2
+      },
+      {
+        "idx": 12,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 3150,
+        "obsMs": 3151.7,
+        "deltaMs": 1.7
+      },
+      {
+        "idx": 13,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 3300,
+        "obsMs": 3291,
+        "deltaMs": -9
+      },
+      {
+        "idx": 14,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 3450,
+        "obsMs": 3453.5,
+        "deltaMs": 3.5
+      },
+      {
+        "idx": 15,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 3600,
+        "obsMs": 3592.8,
+        "deltaMs": -7.2
+      },
+      {
+        "idx": 16,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 3750,
+        "obsMs": 3755.4,
+        "deltaMs": 5.4
+      },
+      {
+        "idx": 17,
+        "expectedPose": "ghost",
+        "obsPose": "ghost",
+        "match": true,
+        "hitMs": 4050,
+        "obsMs": 4057.2,
+        "deltaMs": 7.2
+      },
+      {
+        "idx": 18,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 4200,
+        "obsMs": 4196.6,
+        "deltaMs": -3.4
+      },
+      {
+        "idx": 19,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 4350,
+        "obsMs": 4359.1,
+        "deltaMs": 9.1
+      },
+      {
+        "idx": 20,
+        "expectedPose": "accent",
+        "obsPose": "accent",
+        "match": true,
+        "hitMs": 4500,
+        "obsMs": 4498.4,
+        "deltaMs": -1.6
+      }
+    ]
+  },
+  "coolingAndGauntletFail": {
+    "beg02Cool": {
+      "score": 83,
+      "passed": true,
+      "peak": {
+        "heat": 0.2,
+        "rows": [
+          {
+            "row": "front"
+          }
+        ]
+      },
+      "cooled": {
+        "heat": 0.25,
+        "rows": [
+          {
+            "row": "front"
+          }
+        ]
+      },
+      "resultHeat": 0.25
+    },
+    "adv03Cool": {
+      "score": 60,
+      "passed": false,
+      "peak": {
+        "heat": 0.467,
+        "audOpacity": "0.8509",
+        "rows": [
+          {
+            "row": "rear",
+            "pose": "sway"
+          },
+          {
+            "row": "front",
+            "pose": "sway"
+          }
+        ]
+      },
+      "cooled": {
+        "heat": 0.197,
+        "audOpacity": "0.775037",
+        "rows": [
+          {
+            "row": "rear",
+            "pose": "listen"
+          },
+          {
+            "row": "front",
+            "pose": "listen"
+          }
+        ]
+      },
+      "resultCrowd": {
+        "event": "fail",
+        "audOpacity": "0.740825",
+        "rows": [
+          {
+            "row": "rear",
+            "pose": "listen",
+            "opacity": null
+          },
+          {
+            "row": "front",
+            "pose": "listen",
+            "opacity": null
+          }
+        ]
+      }
+    },
+    "ext06Fail": {
+      "score": 54,
+      "passed": false,
+      "pill": "NEED 80+",
+      "resStory": "もう一回、聴かせて。",
+      "peak": {
+        "heat": 0.59,
+        "audOpacity": "0.88525",
+        "rows": [
+          {
+            "row": "balcony",
+            "pose": "listen"
+          },
+          {
+            "row": "rear",
+            "pose": "sway"
+          },
+          {
+            "row": "front",
+            "pose": "cheer"
+          }
+        ]
+      },
+      "cooled": {
+        "heat": 0,
+        "audOpacity": "0.72",
+        "rows": [
+          {
+            "row": "balcony",
+            "pose": "listen"
+          },
+          {
+            "row": "rear",
+            "pose": "listen"
+          },
+          {
+            "row": "front",
+            "pose": "listen"
+          }
+        ]
+      },
+      "resultCrowd": {
+        "event": "final-fail",
+        "audOpacity": "0.72",
+        "rows": [
+          {
+            "row": "balcony",
+            "pose": "listen",
+            "opacity": null
+          },
+          {
+            "row": "rear",
+            "pose": "listen",
+            "opacity": null
+          },
+          {
+            "row": "front",
+            "pose": "wait",
+            "opacity": null
+          }
+        ]
+      }
+    }
+  },
+  "resumeAndHome": {
+    "storyStorageAfterBeg01": "{\"introSeen\":true,\"resume\":\"b2\"}",
+    "reopenAfterClear": {
+      "introActive": false,
+      "titleActive": true,
+      "band1": "BEG 02  /  1 B  /  84 BPMROCK FILL",
+      "selectedLevel": "beginner",
+      "selectedPill": "02"
+    },
+    "homeMidRun": {
+      "band1": "BEG 02  /  1 B  /  84 BPMROCK FILL",
+      "selectedPill": "02"
+    },
+    "reopenAfterFail": {
+      "introActive": false,
+      "titleActive": true,
+      "band1": "BEG 02  /  1 B  /  84 BPMROCK FILLBEST 0",
+      "selectedPill": "02"
+    },
+    "homeAfterExt06AllClear": {
+      "selectedLevel": "song",
+      "band1": "SONG  /  16 B  /  158 BPMSHINING STAR"
+    }
+  },
+  "viewports": {
+    "iphone13": {
+      "introMetrics": {
+        "innerW": 390,
+        "scrollW": 390,
+        "innerH": 844,
+        "scrollH": 844,
+        "goBottom": 830,
+        "skipBottom": 52,
+        "t1Lines": 1,
+        "t2Lines": 1
+      },
+      "titleMetrics": {
+        "innerW": 390,
+        "scrollW": 390,
+        "innerH": 844,
+        "scrollH": 844,
+        "snareArtBox": {
+          "x": 0,
+          "y": 446.625,
+          "width": 390,
+          "height": 282.375,
+          "top": 446.625,
+          "right": 390,
+          "bottom": 729,
+          "left": 0
+        },
+        "startBottom": 833
+      },
+      "titleSongMetrics": {
+        "innerW": 390,
+        "scrollW": 390,
+        "innerH": 844,
+        "scrollH": 844,
+        "taglineText": "大ホールアンコール",
+        "taglineDisplay": "flex",
+        "taglineVisible": true,
+        "taglineBottom": 765,
+        "snareArtH": 331,
+        "startBottom": 830
+      },
+      "begPlayMetrics": {
+        "innerW": 390,
+        "scrollW": 390,
+        "innerH": 844,
+        "scrollH": 844,
+        "padD": 317,
+        "stripBox": {
+          "top": 295,
+          "bottom": 398,
+          "h": 103
+        },
+        "laneBottom": 224,
+        "metaBottom": 248,
+        "padTop": 401,
+        "padBottom": 717,
+        "stripOverlapsPad": false,
+        "perfRight": 112,
+        "padLeft": 37,
+        "padRight": 353,
+        "audLeft": 278
+      },
+      "ext06PlayMetrics": {
+        "minimapBottom": 288,
+        "stripTop": 295,
+        "stripBottom": 398,
+        "padTop": 401
+      },
+      "ext06ResultMetrics": {
+        "innerW": 390,
+        "scrollW": 390,
+        "innerH": 844,
+        "scrollH": 844,
+        "resClientH": 844,
+        "resScrollH": 844,
+        "storyBottom": 757,
+        "nextNoteBottom": 776,
+        "actionsBottom": 830
+      },
+      "songPlayMetrics": {
+        "innerW": 390,
+        "scrollW": 390,
+        "innerH": 844,
+        "scrollH": 844
+      },
+      "songResultMetrics": {
+        "innerW": 390,
+        "scrollW": 390,
+        "innerH": 844,
+        "scrollH": 844
+      },
+      "errs": []
+    },
+    "w320_568": {
+      "introMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 568,
+        "scrollH": 568,
+        "goBottom": 554,
+        "skipBottom": 52,
+        "t1Lines": 1,
+        "t2Lines": 1
+      },
+      "titleMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 568,
+        "scrollH": 568,
+        "snareArtBox": {
+          "x": 0,
+          "y": 378.796875,
+          "width": 320,
+          "height": 81.484375,
+          "top": 378.796875,
+          "right": 320,
+          "bottom": 460.28125,
+          "left": 0
+        },
+        "startBottom": 557
+      },
+      "titleSongMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 568,
+        "scrollH": 568,
+        "taglineText": "大ホールアンコール",
+        "taglineDisplay": "none",
+        "taglineVisible": false,
+        "taglineBottom": 0,
+        "snareArtH": 82,
+        "startBottom": 554
+      },
+      "begPlayMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 568,
+        "scrollH": 568,
+        "padD": 255,
+        "stripBox": {
+          "top": 277,
+          "bottom": 340,
+          "h": 63
+        },
+        "laneBottom": 212,
+        "metaBottom": 236,
+        "padTop": 288,
+        "padBottom": 542,
+        "stripOverlapsPad": true,
+        "perfRight": 59,
+        "padLeft": 33,
+        "padRight": 287,
+        "audLeft": 261
+      },
+      "ext06PlayMetrics": {
+        "minimapBottom": 276,
+        "stripTop": 277,
+        "stripBottom": 340,
+        "padTop": 288
+      },
+      "ext06ResultMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 568,
+        "scrollH": 568,
+        "resClientH": 568,
+        "resScrollH": 568,
+        "storyBottom": 481,
+        "nextNoteBottom": 500,
+        "actionsBottom": 554
+      },
+      "songPlayMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 568,
+        "scrollH": 568
+      },
+      "songResultMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 568,
+        "scrollH": 568
+      },
+      "errs": []
+    },
+    "w320_480": {
+      "introMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 480,
+        "scrollH": 480,
+        "goBottom": 466,
+        "skipBottom": 52,
+        "t1Lines": 1,
+        "t2Lines": 1
+      },
+      "titleMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 480,
+        "scrollH": 480,
+        "snareArtBox": {
+          "x": 0,
+          "y": 311.53125,
+          "width": 320,
+          "height": 63.46875,
+          "top": 311.53125,
+          "right": 320,
+          "bottom": 375,
+          "left": 0
+        },
+        "startBottom": 469
+      },
+      "titleSongMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 480,
+        "scrollH": 480,
+        "taglineText": "大ホールアンコール",
+        "taglineDisplay": "none",
+        "taglineVisible": false,
+        "taglineBottom": 0,
+        "snareArtH": 17,
+        "startBottom": 466
+      },
+      "begPlayMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 480,
+        "scrollH": 480,
+        "padD": 186,
+        "stripBox": {
+          "top": 269,
+          "bottom": 334,
+          "h": 65
+        },
+        "laneBottom": 204,
+        "metaBottom": 228,
+        "padTop": 274,
+        "padBottom": 460,
+        "stripOverlapsPad": true,
+        "perfRight": 70,
+        "padLeft": 67,
+        "padRight": 253,
+        "audLeft": 250
+      },
+      "ext06PlayMetrics": {
+        "minimapBottom": 268,
+        "stripTop": 269,
+        "stripBottom": 334,
+        "padTop": 274
+      },
+      "ext06ResultMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 480,
+        "scrollH": 480,
+        "resClientH": 480,
+        "resScrollH": 480,
+        "storyBottom": 393,
+        "nextNoteBottom": 412,
+        "actionsBottom": 466
+      },
+      "songPlayMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 480,
+        "scrollH": 480
+      },
+      "songResultMetrics": {
+        "innerW": 320,
+        "scrollW": 320,
+        "innerH": 480,
+        "scrollH": 480
+      },
+      "errs": []
+    }
+  },
+  "errs": []
+}
