@@ -18,6 +18,8 @@ strip.append(nao, audience);
 anchor.append(strip);
 
 let venue;
+let song = false;
+let fill = false;
 let heat = 0;
 let event = 'reset';
 let defs;
@@ -70,6 +72,7 @@ function drawCrowd() {
     const delay = layer === 'balcony' ? .35 : layer === 'rear' ? .15 : 0;
     const level = Math.min(3, Math.max(0, Math.floor((fraction - delay) * 4)));
     let pose = listening ? 'listen' : poses[level];
+    if (fill && layer === 'front') pose = 'cheer';
     if (cleared) pose = 'both';
     if (layer === 'balcony' && pose === 'both' && event !== 'final-clear') pose = 'cheer';
     if (row.dataset.pose === pose) continue;
@@ -79,6 +82,7 @@ function drawCrowd() {
 }
 
 export function setVenue(info) {
+  song = !!info.song;
   if (venue !== info.venue) {
     venue = info.venue;
     heat = 0;
@@ -95,6 +99,7 @@ export function setCrowd(info) {
 }
 
 export function scenePhase(phase) {
+  fill = false;
   clearTimeout(returnTimer);
   beatAnimation?.cancel();
   nao.dataset.pose = 'idle';
@@ -124,8 +129,18 @@ export function strike(pose) {
   }
 }
 
-export function crowdBeat(reduced) {
-  if (event === 'reset' || event === 'listen' || heat < VENUES[venue].cap * .25) return;
+export function crowdBeat(index, reduced) {
+  if (song) {
+    // サビは2・4拍で肩が揺れ、8・16小節目のフィルで前列の腕が返る。
+    const fillBeat = index % 32 === 31;
+    if (fill !== fillBeat) {
+      fill = fillBeat;
+      if (!paint) paint = requestAnimationFrame(drawCrowd);
+    }
+    if (index % 2 === 0) return;
+  } else if (event === 'reset' || event === 'listen' || heat < VENUES[venue].cap * .25) {
+    return;
+  }
   beatAnimation?.cancel();
   beatAnimation = audience.animate(reduced
     ? [{ filter: 'brightness(1.22)' }, { filter: 'brightness(1)' }]

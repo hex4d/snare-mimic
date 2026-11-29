@@ -144,7 +144,7 @@ export const fx = {
     delete resultScreen.dataset.outcome;
   },
   beat({ index, barHead, mode }) {
-    if (mode === 'play') crowdBeat(motion.matches);
+    if (mode === 'play') crowdBeat(index, motion.matches);
     if (mode === 'listen') pulse('beat', barHead ? 1 : .46);
     for (let i = 0; i < lamps.length; i++) lamps[i].classList.toggle('lit', i === index % lamps.length);
   },
