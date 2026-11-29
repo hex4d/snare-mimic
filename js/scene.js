@@ -1,12 +1,12 @@
-// ナオと客席は同じ舞台を共有する。結果ではその舞台を結果ヘッダーへ移す。
+// 奏者と客席は同じ舞台を共有する。結果ではその舞台を結果ヘッダーへ移す。
 import { VENUE_ORDER } from './story.js';
 
 const anchor = document.getElementById('scene');
 const strip = document.createElement('div');
 strip.className = 'scene-strip';
 strip.setAttribute('aria-hidden', 'true');
-const nao = document.createElement('i');
-nao.className = 'scene-nao';
+const performer = document.createElement('i');
+performer.className = 'scene-performer';
 const ns = 'http://www.w3.org/2000/svg';
 const audience = document.createElementNS(ns, 'svg');
 audience.classList.add('audience');
@@ -14,7 +14,7 @@ audience.setAttribute('viewBox', '0 0 72 64');
 const cast = document.createElementNS(ns, 'g');
 cast.classList.add('scene-guests');
 audience.append(cast);
-strip.append(nao, audience);
+strip.append(performer, audience);
 anchor.append(strip);
 
 let venue;
@@ -101,7 +101,7 @@ export function scenePhase(phase) {
   fill = false;
   clearTimeout(returnTimer);
   beatAnimation?.cancel();
-  nao.dataset.pose = 'idle';
+  performer.dataset.pose = 'idle';
   if (phase === 'result') {
     document.querySelector('.res-head').after(strip);
     const next = VENUE_ORDER[VENUE_ORDER.indexOf(venue) + 1];
@@ -117,14 +117,14 @@ export function scenePhase(phase) {
 
 export function strike(pose) {
   clearTimeout(returnTimer);
-  nao.dataset.pose = pose;
+  performer.dataset.pose = pose;
   if (pose === 'accent') {
     returnTimer = setTimeout(() => {
-      nao.dataset.pose = 'rebound';
-      returnTimer = setTimeout(() => { nao.dataset.pose = 'idle'; }, 90);
+      performer.dataset.pose = 'rebound';
+      returnTimer = setTimeout(() => { performer.dataset.pose = 'idle'; }, 90);
     }, 70);
   } else {
-    returnTimer = setTimeout(() => { nao.dataset.pose = 'idle'; }, pose === 'ghost' ? 65 : 105);
+    returnTimer = setTimeout(() => { performer.dataset.pose = 'idle'; }, pose === 'ghost' ? 65 : 105);
   }
 }
 

@@ -300,7 +300,7 @@ canvas.minimap.result { height: 44px; }
 .band-3 { font: 700 13px/1.4 var(--mono); }
 .band-3:empty { display: none; }
 .snare-art { position: relative; background: var(--recessed) var(--room, none) right center / cover; }
-.snare-art::after, .scene-nao { background: left bottom / 500% 100% no-repeat url('assets/story/nao.webp'); }
+.snare-art::after, .scene-performer { background: left bottom / 500% 100% no-repeat url('assets/story/performer.webp'); }
 .snare-art::after { content: ""; position: absolute; bottom: 0; left: 5%; height: min(94%, 220px); aspect-ratio: 1; }
 .song-panel:not([hidden]) ~ .snare-art::after { display: none; }
 .venue-name { flex: none; font-style: normal; }
@@ -312,11 +312,11 @@ canvas.minimap.result { height: 44px; }
 .scene-strip { --wing: 96px; display: flex; justify-content: space-between; align-items: start;
   position: absolute; z-index: 1; top: 7px; inset-inline: 0; height: 103px; padding: 1px 16px 0;
   overflow: hidden; pointer-events: none; background: linear-gradient(#18171442,#18171450), var(--room, none) center / 100% 100%; }
-.scene-nao, .audience { display: block; width: var(--wing); height: var(--wing); }
-.scene-nao[data-pose="ghost"] { background-position-x: 25%; }
-.scene-nao[data-pose="normal"] { background-position-x: 50%; }
-.scene-nao[data-pose="accent"] { background-position-x: 75%; }
-.scene-nao[data-pose="rebound"] { background-position-x: 100%; }
+.scene-performer, .audience { display: block; width: var(--wing); height: var(--wing); }
+.scene-performer[data-pose="ghost"] { background-position-x: 25%; }
+.scene-performer[data-pose="normal"] { background-position-x: 50%; }
+.scene-performer[data-pose="accent"] { background-position-x: 75%; }
+.scene-performer[data-pose="rebound"] { background-position-x: 100%; }
 .audience { overflow: visible; }
 #game.song .pad-area { isolation: auto; }
 #game.song .pad-area::before { z-index: 0; }
