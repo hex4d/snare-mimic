@@ -1,5 +1,7 @@
 # スネア、ひとつ。｜ストーリーモード案
 
+現在の主人公は楽器修理の見習い、リツ。文面と素材は [リツ版](RITSU.md)、実画面は [末尾の一覧](#実装版の画面) に掲載する。以下の企画案と配置比較はナオ版の記録。
+
 ## あらすじ
 
 ナオが「ドラム、ひとつお願いします」と書いたら、搬入口にスネアが一台届いた。<br>
@@ -160,21 +162,21 @@ A はナオとスネアの間に、ドラムセットひとつ分の空いた床
 
 ## 実装版の画面
 
-初回の導入から演奏・結果までを Chromium のタッチ入力で撮影した。画像は各列の CSS ピクセルと等倍。320×480 は「動きを減らす」を有効にした。各列の演奏中の打面直径は順に316.55、254.64、186px。
+撮影時は文面案（導入A）をブラウザーのプレビューに適用し、初回の導入から演奏・結果までを Chromium のタッチ入力で撮影した。画像は各列の CSS ピクセルと等倍。320×480 は「動きを減らす」を有効にした。各列の演奏中の打面直径は順に316.55、254.64、186px。
 
 | 場面 | 390×844 | 320×568 | 320×480 |
 | --- | --- | --- | --- |
-| 導入・搬入口の伝票 | [390×844](shots/390x844-intro.webp) | [320×568](shots/320x568-intro.webp) | [320×480](shots/320x480-intro.webp) |
+| 導入・閉店後の試奏 | [390×844](shots/390x844-intro.webp) | [320×568](shots/320x568-intro.webp) | [320×480](shots/320x480-intro.webp) |
 | 選択・大ホールの入り | [390×844](shots/390x844-select.webp) | [320×568](shots/320x568-select.webp) | [320×480](shots/320x480-select.webp) |
-| 搬入口・FIRST HIT | [390×844](shots/390x844-beginner.webp) | [320×568](shots/320x568-beginner.webp) | [320×480](shots/320x480-beginner.webp) |
+| 修理工房・FIRST HIT | [390×844](shots/390x844-beginner.webp) | [320×568](shots/320x568-beginner.webp) | [320×480](shots/320x480-beginner.webp) |
 | 地下の小箱・GHOST FUNK | [390×844](shots/390x844-intermediate.webp) | [320×568](shots/320x568-intermediate.webp) | [320×480](shots/320x480-intermediate.webp) |
 | 対バン・LESSON 25 | [390×844](shots/390x844-advanced.webp) | [320×568](shots/320x568-advanced.webp) | [320×480](shots/320x480-advanced.webp) |
 | 大ホール・THE GAUNTLET | [390×844](shots/390x844-extreme.webp) | [320×568](shots/320x568-extreme.webp) | [320×480](shots/320x480-extreme.webp) |
 | 初クリアの一言 | [390×844](shots/390x844-result.webp) | [320×568](shots/320x568-result.webp) | [320×480](shots/320x480-result.webp) |
-| THE GAUNTLET 初合格・伝票 | [390×844](shots/390x844-final-clear.webp) | [320×568](shots/320x568-final-clear.webp) | [320×480](shots/320x480-final-clear.webp) |
+| THE GAUNTLET 初合格・試奏済の札 | [390×844](shots/390x844-final-clear.webp) | [320×568](shots/320x568-final-clear.webp) | [320×480](shots/320x480-final-clear.webp) |
 | THE GAUNTLET 未達・靴の返事 | [390×844](shots/390x844-final-fail.webp) | [320×568](shots/320x568-final-fail.webp) | [320×480](shots/320x480-final-fail.webp) |
 | NEXT: SONG からのアンコール | [390×844](shots/390x844-encore.webp) | [320×568](shots/320x568-encore.webp) | [320×480](shots/320x480-encore.webp) |
 
-本素材は、54px角に縮めてもゴーストの上向きの顔・寝かせたチップと通常打の下向きの顔・立った左手が判別できる5コマを採用した。会場は小さい灯具や手すりの線が残る太い版、導入は数量欄の大きい構図、結果の伝票は小さくても朱印が読める横型を使う。背景と客席を別に描くので、手を下ろしたときも会場の奥行きが残る。演奏中に熱量が上限に達すると、地下の五人は片腕を上げ、対バンでは前列が両手を上げる。大ホールの二階が両手を上げるのは THE GAUNTLET の合格時。
+工房では演奏に応じて、窓辺に一人の横顔が現れる。地下の五人は熱量の上限で片腕を上げ、対バンでは前列が両手を上げる。大ホールの二階が両手を上げるのは THE GAUNTLET の合格時。
 
-演奏開始時の素材量はナオ56,438 B、客席SVG 4,265 B、1会場の背景27,586〜37,178 Bで、合計88,289〜97,881 B。導入絵224,836 Bは未読時に取得し、結果用の伝票20,060 Bは初めて最終ステージに合格したときに表示する。
+演奏開始時は、奏者44,120 B、客席SVG 4,502 B、選んだ会場の背景27,586〜39,652 B、合計76,208〜88,274 B。導入絵209,868 Bは未読時に取得し、札16,216 Bは最終ステージの初合格時に表示する。
