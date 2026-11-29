@@ -89,7 +89,7 @@ def synth(work, name, *, bars=12, meter=4, rhythm="straight", harmony_beat=0,
                 continue
             if clicks:
                 mix(y, at, np.array([0.42 if q == 0 else 0.28]))
-            subdivisions = ((0, 1 / 3, 2 / 3) if rhythm == "compound" else
+            subdivisions = ((0, 1 / 3, 2 / 3) if rhythm in ("compound", "mixed-subdivision") else
                             (0, 2 / 3) if rhythm in ("swing", "triplet-snare") else (0, 0.5))
             local_shift = rhythm == "td-local" and 4 <= bar < 8 and q % 2
             if local_shift:
@@ -101,6 +101,8 @@ def synth(work, name, *, bars=12, meter=4, rhythm="straight", harmony_beat=0,
                 if rhythm == "offbeat-backbeat" and sub:
                     gain = 0.44
                 mix(y, at + sub * step, gain * noise(drum_rng, 4100, 10500, 0.075, 0.019))
+            if rhythm == "mixed-subdivision" and q in (0, 2):
+                mix(y, at + step / 2, 0.46 * noise(drum_rng, 1700, 6400, 0.065, 0.022))
             if q == 0 or (meter == 4 and q == 2):
                 mix(y, at, tone(58, 0.14, 0.004, 0.31 if q == 0 else 0.21))
                 mix(y, at, 0.19 * noise(drum_rng, 170, 1700, 0.05, 0.016))
@@ -181,6 +183,7 @@ def fixtures(work, bgm):
         synth(work, "switch", rhythm="switch", options=("--span", "15")),
         synth(work, "swing", rhythm="swing"),
         synth(work, "triplet-snare", rhythm="triplet-snare", options=("--grid", "120", "0.18")),
+        synth(work, "mixed-subdivision", rhythm="mixed-subdivision", options=("--grid", "120", "0.18")),
         synth(work, "offbeat-backbeat", rhythm="offbeat-backbeat"),
         synth(work, "tom-fill", rhythm="tom-fill", options=("--grid", "120", "0.18")),
         synth(work, "three", meter=3),
@@ -259,6 +262,8 @@ def metric(trial, result):
         "downbeat_detail": c.get("downbeat_detail") if trial.name == "chord-shift" else None,
         "downbeat_conflicting_cues": c.get("downbeat_conflicting_cues"),
         "pulse": c.get("pulse"),
+        "subdivision": {k: c["subdivision"][k] for k in (
+            "n", "family_coverage_10ms", "coarse_excess_10ms", "ternary_supported")} if c.get("subdivision") else None,
         "training": result.get("snare_template"),
         "snare_rows": len(attacks), "snare_matches": len(match) if trial.snare is not None else None,
         "snare_truth": None if trial.snare is None else len(trial.snare),
@@ -309,6 +314,7 @@ def check_results(results):
         "offbeat-backbeat": "beat_phase_ambiguous",
         "swing": "triplet_or_swing",
         "triplet-snare": "triplet_or_swing",
+        "mixed-subdivision": "triplet_or_swing",
         "six": "triplet_or_swing",
         "gyudon": "triplet_or_swing",
         "three": "meter_suspected",
@@ -330,6 +336,17 @@ def check_results(results):
     for name, code in expected.items():
         if name in results:
             assert code in results[name]["warnings"], (name, code)
+    if "mixed-subdivision" in results:
+        record = results["mixed-subdivision"]
+        assert record["subdivision"]["ternary_supported"] and not record["pulse"]["triplet_suspected"], record
+    for name in ("straight", "offbeat-backbeat"):
+        if name in results:
+            record = results[name]
+            excess = record["subdivision"]["coarse_excess_10ms"]
+            assert excess["binary"] > excess["ternary"] and "triplet_or_swing" not in record["warnings"], record
+    for name in ("silent-given", "three-given-meter"):
+        if name in results:
+            assert results[name]["subdivision"] is None, results[name]
     if "offbeat-backbeat" in results:
         record = results["offbeat-backbeat"]
         assert 238 < abs(record["bar_error_ms"]) % 500 < 262, record
@@ -370,6 +387,10 @@ def main():
             (snapshot / "js").symlink_to(REPO / "js", target_is_directory=True)
             analyzer.write_bytes(subprocess.check_output(
                 ["git", "show", f"{args.baseline}:tools/beatgrid/analyze.py"], cwd=REPO))
+            subdiv = subprocess.run(["git", "show", f"{args.baseline}:tools/beatgrid/subdiv.py"],
+                                    cwd=REPO, capture_output=True)
+            if subdiv.returncode == 0:
+                (analyzer.parent / "subdiv.py").write_bytes(subdiv.stdout)
         trials = fixtures(work, args.bgm)
         unknown = set(args.cases) - {t.name for t in trials}
         if unknown:

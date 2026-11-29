@@ -21,7 +21,12 @@ import subprocess
 import numpy as np, soundfile as sf, librosa
 from scipy.ndimage import maximum_filter1d
 from scipy.optimize import nnls
-from scipy.signal import butter, sosfiltfilt, hilbert
+from scipy.signal import butter, find_peaks, sosfiltfilt, hilbert
+
+if __package__:
+    from .subdiv import fit_divisions
+else:
+    from subdiv import fit_divisions
 
 SR = 44100
 SAMPLE_TIME_TOLERANCE = 0.5 / SR + 1e-9
@@ -142,6 +147,27 @@ def pulse_diagnostics(on, low_on, fps, bpm, beat_ph, dur, meter):
                     alternate.append(size)
     return {'offbeat_scores': scores, 'triplet_suspected': bool(swing),
             'accent_contrast_by_eighths': accents, 'alternate_accent_cycles_eighths': alternate}
+
+
+def subdivision_diagnostics(on, fps, bpm, bar0):
+    # Pick peaks before looking at the grid so 3連 onsets can enter the comparison.
+    positive = on[on > 0]
+    if not len(positive):
+        return None
+    min_spacing = min(0.04, (60 / bpm) / 12)
+    peaks, _ = find_peaks(on, distance=max(1, round(min_spacing * fps)),
+                          prominence=max(float(np.percentile(positive, 85)), float(on.max()) * 0.06))
+    if len(peaks) < 8:
+        return None
+    fit = fit_divisions(peaks / fps, bpm, bar0)
+    families = fit['family_coverage_10ms']
+    binary = families['16分まで']
+    ternary = families['12（8分3連）まで']
+    excess = {name: f['covered'] - f['chance'] for name, f in [('binary', binary), ('ternary', ternary)]}
+    fit['coarse_excess_10ms'] = excess
+    fit['ternary_supported'] = (ternary['covered'] >= 0.35 and excess['ternary'] >= 0.20
+                                and excess['ternary'] - excess['binary'] >= 0.10)
+    return fit
 
 
 def tempo_aliases(on, fps, bpm, ph, dur):
@@ -565,8 +591,12 @@ def diagnostics(result):
     if c['beat_phase']['uncertain']:
         warn('beat_phase_ambiguous', '8分の表裏が拮抗、または立ち上がりが別の拍頭を支持。半拍違いの候補を比較。')
     pulse = c['pulse']
-    if pulse['triplet_suspected']:
-        warn('triplet_or_swing', '3連位置の立ち上がりが強い。ハネ・複合拍子を確認。16分固定の候補には載らない打があり得る。')
+    subdivision = c['subdivision']
+    ternary_supported = subdivision is not None and subdivision['ternary_supported']
+    if pulse['triplet_suspected'] or ternary_supported:
+        evidence = ('偶然分を引いたカバー率は3連系が優勢。' if ternary_supported
+                    else '拍内の3連位置に強い立ち上がりがある。')
+        warn('triplet_or_swing', evidence + 'ハネ・複合拍子を確認。16分固定の候補には載らない打があり得る。')
     if pulse['alternate_accent_cycles_eighths']:
         cycles = '、'.join(map(str, pulse['alternate_accent_cycles_eighths']))
         warn('meter_suspected', f'指定小節より強いアクセント周期（8分換算 {cycles} 個）がある。拍子・小節境界を確認。')
@@ -616,6 +646,12 @@ def print_result(result, out, click):
             print(f"  小節頭候補 {c['downbeat_candidates_s']} 秒（決め手の比 {c['downbeat_ratio_best_vs_second']}）")
         phases = [item['phase_s'] for item in c['beat_phase']['candidates']]
         print(f"  半拍違いの拍頭候補 {phases} 秒（1拍周期）")
+        if c['subdivision']:
+            sub = c['subdivision']
+            families = sub['family_coverage_10ms']
+            details = '、'.join(f"{name} {families[name]['covered']:.0%}／{families[name]['chance']:.0%}"
+                                for name in ('16分まで', '12（8分3連）まで'))
+            print(f"  細分の当てはまり（{sub['n']}ピーク、±10 ms、実測／偶然） {details}")
         if c['independent_td'] is not None:
             td = c['independent_td']
             for name, (lo, hi) in TD_BANDS.items():
@@ -686,7 +722,7 @@ def main():
                        'peak_sharpness', 'tempo_aliases', 'downbeat_ratio_best_vs_second',
                        'downbeat_detail', 'downbeat_uncertain', 'downbeat_conflicting_cues',
                        'independent_td', 'independent_td_bpm', 'independent_td_phase_ms',
-                       'beat_phase', 'pulse', 'section_activity', 'downbeat_candidates_s'))
+                       'beat_phase', 'pulse', 'subdivision', 'section_activity', 'downbeat_candidates_s'))
     on, low, fps = perc_onset(segment)
     fitted = None
     if not a.grid and np.max(on) > 1e-8:
@@ -707,6 +743,8 @@ def main():
         selected_dur = len(segment) / SR
         c['beat_phase'] = beat_phase_evidence(on, low, fps, bpm, phase, selected_dur, t0)
         c['pulse'] = pulse_diagnostics(on, low, fps, bpm, phase, selected_dur, meter)
+        if meter == 4:
+            c['subdivision'] = subdivision_diagnostics(on, fps, bpm, bar0 - t0)
         c['section_activity'] = section_activity(on, fps, phase, per, selected_dur, t0)
         if not a.grid:
             c['downbeat_candidates_s'] = [round(bar0 + k * per, 4) for k in range(meter)]
