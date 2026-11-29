@@ -1,6 +1,8 @@
 // 入力した打撃だけに、ごく短い胴の響きとリムの光を足す。
 const mode = new URLSearchParams(location.search).get('feel');
 const strength = mode === 'off' ? 0 : mode === 'full' ? 1 : .55;
+// full の連続EXACTでも通常ゴーストより小さくする（design/ui/FEEL.md の実測）。
+const soundStrength = Math.min(strength, .7);
 const rim = document.querySelector('.rim-response');
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
 let audioContext;
@@ -47,7 +49,7 @@ export function feelTap(hit, song) {
     const gain = audioContext.createGain();
     source.buffer = shell;
     const level = exact ? (sustained ? .23 : .19) : .075;
-    gain.gain.value = level * strength * hit.vel ** 1.35 * (song ? .35 : 1);
+    gain.gain.value = level * soundStrength * hit.vel ** 1.35 * (song ? .35 : 1);
     source.connect(gain).connect(output);
     source.onended = () => { source.disconnect(); gain.disconnect(); };
     source.start();
