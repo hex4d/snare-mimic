@@ -9,6 +9,7 @@
 //                      verdict はその場の目安：'exact' | 'off' | 'extra' | 'grace'（確定の判定は結果で出る）。deltaMs は近い本体とのずれ（+ は遅い）
 //   result(info)       結果が出た。{ score, passed, final, allClear, counts }
 import { STAGES, SONGS, PASS_SCORE } from './phrases.js';
+import { setVenue, setCrowd, scenePhase, strike, crowdBeat } from './scene.js';
 
 const stages = [...STAGES, ...SONGS];
 const game = document.getElementById('game');
@@ -97,6 +98,9 @@ function renderHits() {
       duration: ms, easing: 'ease-out',
     }));
   }
+  if (pending.has('accent')) strike('accent');
+  else if (pending.has('normal')) strike('normal');
+  else if (pending.has('ghost') || pending.has('grace')) strike('ghost');
   pending.clear();
 }
 
@@ -121,7 +125,10 @@ function voice({ accent, grace, ghost }) {
 }
 
 export const fx = {
+  venue: setVenue,
+  crowd: setCrowd,
   phase(name, info) {
+    scenePhase(name);
     game.classList.toggle('song', !!info.song);
     if (name === 'result') {
       resultScreen.classList.toggle('song', !!info.song);
@@ -137,6 +144,7 @@ export const fx = {
     delete resultScreen.dataset.outcome;
   },
   beat({ index, barHead, mode }) {
+    if (mode === 'play') crowdBeat(index, motion.matches);
     if (mode === 'listen') pulse('beat', barHead ? 1 : .46);
     for (let i = 0; i < lamps.length; i++) lamps[i].classList.toggle('lit', i === index % lamps.length);
   },

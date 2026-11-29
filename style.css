@@ -68,7 +68,6 @@ button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
   line-height: .78; letter-spacing: -.038em; margin: clamp(10px, 2dvh, 20px) 0 12px; }
 .logo span { color: var(--accent); }
 .snare-art { min-height: 0; flex: 1; margin: 0 -16px; overflow: hidden; background: var(--recessed); }
-.snare-art img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 44%; }
 .tagline { flex: none; display: flex; align-items: center; gap: 12px; margin: 9px 0;
   font: italic 700 clamp(20px, 4dvh, 30px)/1 var(--display); }
 .tagline::after { content: ""; flex: 1; height: 1px; background: var(--dim); }
@@ -80,7 +79,6 @@ button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
   display: grid; gap: 7px; }
 .song-panel:not([hidden]) ~ .tagline { display: none; }
 .song-panel:not([hidden]) ~ .snare-art { margin-bottom: 8px; background: right 44% / cover url('assets/shining-star-sleeve.webp'); }
-.song-panel:not([hidden]) ~ .snare-art img { visibility: hidden; }
 .song-title { font: 900 clamp(19px, 5.5vw, 24px)/1.2 var(--display); }
 .song-title small { display: block; margin-top: 4px; font: 500 11px/1.45 var(--mono); }
 .song-state { color: var(--bright); font: 700 11px/1.4 var(--mono); }
@@ -281,3 +279,84 @@ canvas.minimap.result { height: 44px; }
 
 /* 曲の案内文は語の途中で折り返さない */
 .song-help { word-break: keep-all; overflow-wrap: anywhere; line-break: strict; }
+
+/* 短い画面では導入絵の高さを調整し、台詞とボタンの場所を確保する。 */
+#intro { background: var(--text); color: var(--bg); }
+.intro-brand { flex: none; font: 900 clamp(40px, 12vw, 54px)/1 var(--display); letter-spacing: -.035em;
+  margin-bottom: 8px; padding-right: 78px; }
+.intro-skip { position: absolute; top: calc(env(safe-area-inset-top) + 8px); right: 16px; min-height: 44px;
+  padding-inline: 7px; font: 700 13px var(--mono); border-bottom: 1px solid currentColor; }
+.intro-art { flex: 1; min-height: 0; margin-inline: -16px; overflow: hidden; background: #2c2923; }
+.intro-art img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 56%; }
+.intro-text { flex: none; padding-block: clamp(8px, 2vh, 18px); font: 700 clamp(14px, 4vw, 18px)/1.6 var(--mono); }
+.intro-text p { margin: 0; }
+#introGo { flex: none; }
+#intro button:focus-visible { outline-color: var(--bg); }
+
+#app[data-venue="beginner"] { --room: url('assets/story/beginner.webp'); }
+#app[data-venue="intermediate"] { --room: url('assets/story/intermediate.webp'); }
+#app[data-venue="advanced"] { --room: url('assets/story/advanced.webp'); }
+#app[data-venue="extreme"] { --room: url('assets/story/extreme.webp'); }
+.band-3 { font: 700 13px/1.4 var(--mono); }
+.band-3:empty { display: none; }
+.snare-art { position: relative; background: var(--recessed) var(--room, none) right center / cover; }
+.snare-art::after, .scene-nao { background: left bottom / 500% 100% no-repeat url('assets/story/nao.webp'); }
+.snare-art::after { content: ""; position: absolute; bottom: 0; left: 5%; height: min(94%, 220px); aspect-ratio: 1; }
+.song-panel:not([hidden]) ~ .snare-art::after { display: none; }
+.venue-name { flex: none; font-style: normal; }
+.venue-entry { font: 700 clamp(13px, 3.6vw, 15px)/1.35 var(--mono); color: var(--muted); }
+.tagline { gap: 7px; }
+
+/* 高さ0のアンカーから帯を重ねると、sizePad が測る領域も打面の中心も動かない。 */
+.stage-scene { height: 0; flex: none; position: relative; margin-inline: -16px; pointer-events: none; }
+.scene-strip { --wing: 96px; display: flex; justify-content: space-between; align-items: start;
+  position: absolute; z-index: 1; top: 7px; inset-inline: 0; height: 103px; padding: 1px 16px 0;
+  overflow: hidden; pointer-events: none; background: linear-gradient(#18171442,#18171450), var(--room, none) center / 100% 100%; }
+.scene-nao, .audience { display: block; width: var(--wing); height: var(--wing); }
+.scene-nao[data-pose="ghost"] { background-position-x: 25%; }
+.scene-nao[data-pose="normal"] { background-position-x: 50%; }
+.scene-nao[data-pose="accent"] { background-position-x: 75%; }
+.scene-nao[data-pose="rebound"] { background-position-x: 100%; }
+.audience { overflow: visible; }
+#game.song .pad-area { isolation: auto; }
+#game.song .pad-area::before { z-index: 0; }
+.pad { z-index: 2; }
+.banner { z-index: 3; }
+
+#result > .scene-strip { --wing: 60px; position: relative; z-index: auto; inset: auto; flex: none;
+  height: 62px; padding-inline: 8px; margin-bottom: 3px; }
+.scene-strip[data-event="final-fail"] [data-row="feet"] { animation: shoes-tap .22s ease-out 2; }
+.scene-strip:is([data-event="clear"], [data-event="final-clear"]) .audience { animation: cheer .32s ease-out; }
+@keyframes cheer { 45% { transform: translateY(-4px); } }
+@keyframes shoes-tap { 50% { transform: translateY(-4px); } }
+.res-story { flex: none; padding: 4px 7px; border-left: 3px solid var(--accent);
+  background: var(--surface); font: 700 13px/1.4 var(--mono); }
+.res-story[data-slip] { display: flex; align-items: center; gap: 8px; }
+.res-story[data-slip]::before { content: ""; flex: none; width: 80px; height: 37px;
+  background: center / contain no-repeat url('assets/story/slip.webp'); }
+.res-next-note { align-self: end; margin-top: 3px; font: 700 12px/1.35 var(--mono); color: var(--text); }
+
+@media (max-height: 740px), (max-width: 355px) {
+  .scene-strip { --wing: 54px; top: 1px; height: 63px; padding-inline: 5px; }
+  #result > .scene-strip { --wing: 40px; height: 42px; }
+}
+@media (max-height: 550px) {
+  .scene-strip { --wing: 64px; height: 65px; padding-inline: 6px; }
+  .logo { font-size: min(24vw, 12dvh); margin-block: 8px; }
+}
+@media (max-height: 610px) {
+  #result { overflow-y: auto; }
+  #result > .scene-strip { --wing: 28px; height: 29px; margin: 0; }
+  #resLane { height: 75px; }
+  #resMinimap { height: 29px; }
+  .list-head { height: 17px; }
+  .totals { height: 26px; }
+  .list { min-height: 44px; }
+  .res-story, .res-next-note { font-size: 12px; }
+  .res-story[data-slip]::before { width: 65px; height: 30px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scene-strip:is([data-event="clear"], [data-event="final-clear"]) .audience { animation: none; }
+  .scene-strip[data-event="final-fail"] [data-row="feet"] { animation-name: shoes-light; animation-timing-function: steps(1, end); }
+  @keyframes shoes-light { 50% { opacity: .4; } }
+}
