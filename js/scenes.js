@@ -1,21 +1,22 @@
 // 場面＝ジャンル（design/scenes/SCENES.md、2026-11-29 承認）。
 // その場で流れている音楽（BGM）に合わせてスネアを叩く。場面＝章。章は順番に開き、開いた章は自由に選べる。
+// BGM は場面の bgm（js/scenebgm.js の SCENE_BGM の名前）で引く。コード作曲と音声ファイルのループを差し替えられる。
 // 1場面＝1つの BGM なので、場面の中のステージは BPM とノリ（イーブン／ハネ）をそろえる。叩く音はスネア1台のまま。
 
 export const SCENES = [
-  { id: 'super', label: 'スーパー', name: 'スーパーの試打コーナー', genre: '店内 BGM 風のシティポップ', bpm: 112, cap: 0.8,
+  { id: 'super', bgm: 'super', label: 'スーパー', name: 'スーパーの試打コーナー', genre: '店内 BGM 風のシティポップ', bpm: 112, cap: 0.8,
     entry: '試食コーナーのとなりに、スネアが一台。' },
-  { id: 'club', label: 'クラブ', name: 'クラブ', genre: 'ハウス（四つ打ち）', bpm: 124, cap: 1,
+  { id: 'club', bgm: 'club', label: 'クラブ', name: 'クラブ', genre: 'ハウス（四つ打ち）', bpm: 124, cap: 1,
     entry: '四つ打ちの上で、2拍目と4拍目を鳴らす。' },
-  { id: 'gyudon', label: '牛丼屋', name: '牛丼屋の路地裏', genre: '換気口から漏れる lo-fi', bpm: 84, cap: 0.7,
+  { id: 'gyudon', bgm: 'gyudon', label: '牛丼屋', name: '牛丼屋の路地裏', genre: '換気口から漏れる lo-fi', bpm: 84, cap: 0.7,
     entry: 'ハネた後ろノリで、ゆっくり。' },
-  { id: 'cafe', label: 'カフェ', name: 'カフェの裏', genre: '裏口から漏れるボッサ・ノヴァ', bpm: 124, cap: 0.75,
+  { id: 'cafe', bgm: 'cafe', label: 'カフェ', name: 'カフェの裏', genre: '裏口から漏れるボッサ・ノヴァ', bpm: 124, cap: 0.75,
     entry: 'クラーベのシンコペーションに乗る。' },
 ];
 
 // 各章は入口（6〜10打）→ 応用 → 締め（その場の見せ場）。BPM は場面の BPM
 const S = (scene, n, name, tags, line, bars, extra = {}) => ({
-  id: `sc-${scene}-${n}`, level: scene, scene: true, bgm: scene, name, tags, line, bars,
+  id: `sc-${scene}-${n}`, level: scene, scene: true, bgm: SCENES.find((x) => x.id === scene).bgm, name, tags, line, bars,
   bpm: SCENES.find((x) => x.id === scene).bpm, ...extra,
 });
 

@@ -258,5 +258,11 @@ console.log('audibility cases ok');
     const first = compile(list[0]).units.length;
     assert.ok(first >= 5 && first <= 10, `${s.id} entry ${first}`);
   }
+  // BGM は場面の bgm で引き、差し替えられる（コード作曲・音声ファイルのループ）
+  const { SCENE_BGM, fileLoop } = await import('../js/scenebgm.js');
+  for (const s of SCENES) { assert.equal(typeof SCENE_BGM[s.bgm]?.play, 'function', s.id); }
+  for (const st of SCENE_STAGES) assert.equal(st.bgm, SCENES.find((s) => s.id === st.level).bgm);
+  const fl = fileLoop({ name: 't', url: 'x.wav', bpm: 120, loopBars: 4 });
+  assert.equal(fl.ready, false); assert.equal(typeof fl.play({}, null, 0), 'function'); // 読み込み前は鳴らさない
 }
 console.log('scene cases ok');

@@ -159,4 +159,34 @@ const cafe = {
   },
 };
 
+// ---- 音声ファイルのループ（生成曲など。design/PIPELINE.md の C）。コード作曲の BGM と同じ呼び方で鳴る。
+// 音源の bar0Sec から loopBars 小節をサンプル単位で切ってくり返す（WAV など長さがそろう形で用意する）。
+// 鳴らす前に load(ctx) で読み込んでおく（play は同期で呼ばれる）。読み込み前・失敗時は鳴らさない。
+export function fileLoop({ name, url, bpm, bar0Sec = 0, loopBars, gain = 0.5 }) {
+  let buffer = null; let loading = null;
+  return {
+    name, url, bpm, kind: 'file',
+    get ready() { return !!buffer; },
+    useBuffer(b) { buffer = b; },
+    load(ctx) {
+      if (buffer) return Promise.resolve(buffer);
+      if (!loading) loading = fetch(url).then((r) => r.arrayBuffer()).then((ab) => ctx.decodeAudioData(ab)).then((b) => { buffer = b; return b; })
+        .catch((e) => { loading = null; throw e; });
+      return loading;
+    },
+    play(ctx, dest, t0, { bpm: b = bpm, bars = loopBars } = {}) {
+      if (!buffer) return () => {};
+      const bar = (4 * 60) / bpm;
+      const s = ctx.createBufferSource(); s.buffer = buffer;
+      s.loop = true; s.loopStart = bar0Sec; s.loopEnd = bar0Sec + loopBars * bar;
+      // 場面のステージの BPM と音源の BPM がちがうときは、再生の速さで合わせる（音程も変わる）
+      s.playbackRate.value = b / bpm;
+      const g = ctx.createGain(); g.gain.value = gain; s.connect(g).connect(dest);
+      s.start(t0, bar0Sec); s.stop(t0 + (bars * bar * bpm) / b - 0.5 / ctx.sampleRate); // 次の小節頭の1サンプルを鳴らさない
+      return () => { try { s.stop(); } catch (e) { /* 済み */ } try { g.disconnect(); } catch (e) { /* 済み */ } };
+    },
+  };
+}
+
+// BGM の実体の一覧。場面は js/scenes.js の bgm（この一覧の名前）で引く。差し替えるときは、ここに足して場面の bgm を書き換える
 export const SCENE_BGM = { super: superPop, club: clubHouse, gyudon: lofi, cafe };

@@ -324,7 +324,10 @@ function startStage(i) {
     bn.classList.add('show');
     setTimeout(() => { bn.classList.remove('show'); if (!r.dead) schedule(r); }, 900);
   } else {
-    schedule(r);
+    // 場面の BGM が音声ファイルなら、読み込みを待ってから始める（コード作曲の BGM は待たない）
+    const src = ph.bgm ? SCENE_BGM[ph.bgm] : null;
+    if (src && src.load && !src.ready) src.load(audio.ctx).catch(() => {}).then(() => { if (run === r && !r.dead) schedule(r); });
+    else schedule(r);
   }
   requestAnimationFrame(frame);
 }
