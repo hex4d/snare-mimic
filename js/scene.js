@@ -1,0 +1,134 @@
+// ナオと客席は同じ舞台を共有する。結果ではその舞台を結果ヘッダーへ移す。
+import { VENUES, VENUE_ORDER } from './story.js';
+
+const anchor = document.getElementById('scene');
+const strip = document.createElement('div');
+strip.className = 'scene-strip';
+strip.setAttribute('aria-hidden', 'true');
+const nao = document.createElement('i');
+nao.className = 'scene-nao';
+const ns = 'http://www.w3.org/2000/svg';
+const audience = document.createElementNS(ns, 'svg');
+audience.classList.add('audience');
+audience.setAttribute('viewBox', '0 0 72 64');
+const cast = document.createElementNS(ns, 'g');
+cast.classList.add('scene-guests');
+audience.append(cast);
+strip.append(nao, audience);
+anchor.append(strip);
+
+let venue;
+let heat = 0;
+let event = 'reset';
+let defs;
+let loading;
+let paint = 0;
+let returnTimer;
+let beatAnimation;
+const poses = ['listen', 'sway', 'cheer', 'both'];
+
+function populate() {
+  const symbol = defs.querySelector('#' + venue);
+  cast.replaceChildren(...Array.from(symbol.children, row => row.cloneNode(true)));
+  drawCrowd();
+}
+
+function loadAudience() {
+  if (defs || loading) return;
+  loading = fetch(new URL('../assets/story/crowd.svg', import.meta.url))
+    .then(response => {
+      if (!response.ok) throw new Error(response.status);
+      return response.text();
+    })
+    .then(text => {
+      const doc = new DOMParser().parseFromString(text, 'image/svg+xml');
+      defs = document.importNode(doc.querySelector('defs'), true);
+      audience.prepend(defs);
+      populate();
+    })
+    .catch(() => { /* 絵を取得できない間も演奏は続く。次の会場表示で再試行する。 */ })
+    .finally(() => { loading = null; });
+}
+
+function drawCrowd() {
+  paint = 0;
+  const fraction = heat / VENUES[venue].cap;
+  const listening = event === 'listen' || event === 'reset';
+  const cleared = event === 'clear' || event === 'final-clear';
+  strip.dataset.event = event;
+  audience.style.opacity = listening ? '.72' : String(.72 + .28 * fraction);
+  for (const row of cast.children) {
+    const layer = row.dataset.row;
+    if (layer === 'feet') {
+      row.style.opacity = event === 'final-fail' ? '1' : '0';
+      continue;
+    }
+    if (venue === 'beginner') {
+      row.style.opacity = !listening && (fraction >= .18 || cleared) ? '1' : '0';
+      continue;
+    }
+    const delay = layer === 'balcony' ? .35 : layer === 'rear' ? .15 : 0;
+    const level = Math.min(3, Math.max(0, Math.floor((fraction - delay) * 4)));
+    let pose = listening ? 'listen' : poses[level];
+    if (cleared) pose = 'both';
+    if (layer === 'balcony' && pose === 'both' && event !== 'final-clear') pose = 'cheer';
+    if (row.dataset.pose === pose) continue;
+    row.dataset.pose = pose;
+    for (const person of row.children) person.setAttribute('href', '#guest-' + pose);
+  }
+}
+
+export function setVenue(info) {
+  if (venue !== info.venue) {
+    venue = info.venue;
+    heat = 0;
+    event = 'reset';
+    if (defs) populate();
+  }
+  loadAudience();
+}
+
+export function setCrowd(info) {
+  heat = info.heat;
+  event = info.event;
+  if (!paint) paint = requestAnimationFrame(drawCrowd);
+}
+
+export function scenePhase(phase) {
+  clearTimeout(returnTimer);
+  beatAnimation?.cancel();
+  nao.dataset.pose = 'idle';
+  if (phase === 'result') {
+    document.querySelector('.res-head').after(strip);
+    const next = VENUE_ORDER[VENUE_ORDER.indexOf(venue) + 1];
+    if (next) {
+      const background = new Image();
+      background.src = new URL('../assets/story/' + next + '.webp', import.meta.url);
+    }
+  } else if (strip.parentNode !== anchor) {
+    anchor.append(strip);
+  }
+  if (phase.startsWith('countin')) loadAudience();
+}
+
+export function strike(pose) {
+  clearTimeout(returnTimer);
+  nao.dataset.pose = pose;
+  if (pose === 'accent') {
+    returnTimer = setTimeout(() => {
+      nao.dataset.pose = 'rebound';
+      returnTimer = setTimeout(() => { nao.dataset.pose = 'idle'; }, 90);
+    }, 70);
+  } else {
+    returnTimer = setTimeout(() => { nao.dataset.pose = 'idle'; }, pose === 'ghost' ? 65 : 105);
+  }
+}
+
+export function crowdBeat(reduced) {
+  if (event === 'reset' || event === 'listen' || heat < VENUES[venue].cap * .25) return;
+  beatAnimation?.cancel();
+  beatAnimation = audience.animate(reduced
+    ? [{ filter: 'brightness(1.22)' }, { filter: 'brightness(1)' }]
+    : [{ transform: 'translateY(-2px)' }, { transform: 'translateY(0)' }],
+  { duration: 140, easing: reduced ? 'steps(1, end)' : 'ease-out' });
+}
