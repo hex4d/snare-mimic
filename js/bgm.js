@@ -49,7 +49,8 @@ export const cafeBossa = {
   name: 'カフェの裏（ボッサ）',
   bars: CHORDS.length,
   // rim：2・4拍のクロススティック、comp：ギターの刻み（2小節周期）、bars：鳴らす小節数（省くと loops 周）
-  play(ctx, dest, t0, { bpm = 120, loops = 1, gain = 0.5, rim: withRim = true, comp = COMP, bars } = {}) {
+  // phone：スマホ向けの場面版。compAccents：そのうち強く弾くギターの位置（2小節周期）
+  play(ctx, dest, t0, { bpm = 120, loops = 1, gain = 0.5, rim: withRim = true, comp = COMP, phone = false, compAccents, bars } = {}) {
     const beat = 60 / bpm, e8 = beat / 2, barSec = beat * 4;
     const out = ctx.createGain();
     out.gain.value = gain;
@@ -68,8 +69,9 @@ export const cafeBossa = {
       const g = ctx.createGain(); g.gain.setValueAtTime(0, t);
       g.gain.linearRampToValueAtTime(v, t + 0.004); g.gain.exponentialRampToValueAtTime(0.0008, t + len);
       const flt = ctx.createBiquadFilter(); flt.type = 'lowpass';
-      flt.frequency.setValueAtTime(Math.min(5200, f * 7), t); flt.frequency.exponentialRampToValueAtTime(Math.max(400, f * 1.5), t + len * 0.6);
-      for (const [type, k] of [['triangle', 1], ['sawtooth', 0.25]]) {
+      flt.frequency.setValueAtTime(phone ? Math.min(5800, f * 10) : Math.min(5200, f * 7), t);
+      flt.frequency.exponentialRampToValueAtTime(Math.max(400, f * 1.5), t + len * 0.6);
+      for (const [type, k] of [['triangle', 1], ['sawtooth', phone ? 0.4 : 0.25]]) {
         const o = keep(ctx.createOscillator()); o.type = type; o.frequency.value = f;
         const og = ctx.createGain(); og.gain.value = k; o.connect(og); og.connect(flt);
         o.start(t); o.stop(t + len + 0.05);
@@ -79,8 +81,11 @@ export const cafeBossa = {
     // ウッドベース風：サインに倍音を少し、指で弾いたアタック
     function bass(t, f, len) {
       const g = ctx.createGain(); g.gain.setValueAtTime(0, t);
-      g.gain.linearRampToValueAtTime(0.55, t + 0.012); g.gain.exponentialRampToValueAtTime(0.18, t + 0.18); g.gain.exponentialRampToValueAtTime(0.001, t + len);
-      for (const [mul, k] of [[1, 1], [2, 0.18]]) {
+      g.gain.linearRampToValueAtTime(phone ? 0.36 : 0.55, t + 0.012);
+      g.gain.exponentialRampToValueAtTime(phone ? 0.15 : 0.18, t + 0.18);
+      g.gain.exponentialRampToValueAtTime(0.001, t + len);
+      const partials = phone ? [[1, 1], [2, 0.25], [3, 0.14], [6, 0.1]] : [[1, 1], [2, 0.18]];
+      for (const [mul, k] of partials) {
         const o = keep(ctx.createOscillator()); o.type = 'sine'; o.frequency.value = f * mul;
         const og = ctx.createGain(); og.gain.value = k; o.connect(og); og.connect(g); o.start(t); o.stop(t + len + 0.05);
       }
@@ -122,23 +127,28 @@ export const cafeBossa = {
       const fifth = (pc) => { const n = low(pc) + 7; return n > 40 ? n - 12 : n; };
       bass(bt, hz(low(c1.root)), beat * 1.45);
       bass(bt + beat * 2, hz(c3.root === c1.root ? fifth(c1.root) : low(c3.root)), beat * 1.45);
-      // ギター：2小節周期の刻み。コードの構成音を G3〜F#4 に並べる
+      // ギター：2小節周期の刻み。コードの構成音を試聴版は G3、場面版は C4 から並べる
       for (const s of comp[b % 2]) {
         const c = chordAt(bar, s / 2);
         const t = bt + s * e8;
-        c.ints.slice(0, 4).forEach((iv, k) => pluck(t + k * 0.007, hz(55 + ((c.root + iv - 7 + 120) % 12)), 0.09, 0.5));
+        const strong = compAccents?.[b % 2].includes(s) ?? true;
+        const v = phone ? (strong ? 0.20 : 0.12) : 0.09;
+        const base = phone ? 60 : 55;
+        c.ints.slice(0, 4).forEach((iv, k) => pluck(t + k * 0.007, hz(base + ((c.root + iv - base + 120) % 12)), v, 0.5));
       }
       // 鍵盤：小節の頭に柔らかく和音（2小節に1回、長め）
       if (b % 2 === 0) {
         const c = chordAt(bar, 0);
-        c.ints.forEach((iv, k) => keys(bt + 0.012 * k, hz(60 + ((c.root + iv) % 12)), 0.05, barSec * 1.8));
+        const strum = phone ? 0.009 : 0.012;
+        const base = phone ? 72 : 60;
+        c.ints.forEach((iv, k) => keys(bt + strum * k, hz(base + ((c.root + iv) % 12)), phone ? 0.070 : 0.05, barSec * 1.8));
       }
       // ブラシ：8分のスウィープとタップ、2・4拍にクロススティック
       for (let s = 0; s < 8; s++) brush(bt + s * e8, s % 2 ? 0.05 : 0.08, e8 * 0.9, 5200);
       brush(bt, 0.06, beat * 1.9, 2600); brush(bt + beat * 2, 0.06, beat * 1.9, 2600);
       if (withRim) { rim(bt + beat * 1, 0.11); rim(bt + beat * 3, 0.09); }
       // メロディ（鍵盤の音色で少し前へ）
-      for (const [mb, p, len, note] of MEL) if (mb === bar) keys(bt + p * e8, hz(note), 0.11, len * e8 * 1.05 + 0.15);
+      for (const [mb, p, len, note] of MEL) if (mb === bar) keys(bt + p * e8, hz(note), phone ? 0.16 : 0.11, len * e8 * 1.05 + 0.15);
     }
     return () => {
       for (const n of nodes) { try { n.stop(); } catch (e) { /* 済み */ } }

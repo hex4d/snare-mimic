@@ -23,15 +23,22 @@ function kit(ctx, dest, gain) {
   const k = {
     out,
     stop() { for (const n of nodes) { try { n.stop(); } catch (e) { /* 済み */ } } try { out.disconnect(); } catch (e) { /* 済み */ } },
-    // キック：サインの音程を落とす
+    // キック：低い胴に短い有音程のクリックを重ねる
     kick(t, v = 0.9, f0 = 120, f1 = 45, len = 0.32) {
       const o = keep(ctx.createOscillator()); o.frequency.setValueAtTime(f0, t); o.frequency.exponentialRampToValueAtTime(f1, t + 0.09);
-      const g = ctx.createGain(); env(g, t, 0.003, v, len); o.connect(g).connect(out); o.start(t); o.stop(t + len + 0.02);
+      const g = ctx.createGain(); env(g, t, 0.003, v * 0.52, len); o.connect(g).connect(out); o.start(t); o.stop(t + len + 0.02);
+      const click = keep(ctx.createOscillator());
+      click.frequency.setValueAtTime(2400, t);
+      click.frequency.exponentialRampToValueAtTime(1150, t + 0.012);
+      const attack = ctx.createGain();
+      env(attack, t, 0.001, v * 0.24, 0.018);
+      click.connect(attack).connect(out);
+      click.start(t); click.stop(t + 0.020);
     },
     // ハット：高域のノイズ。open は長め
     hat(t, v = 0.12, open = false) {
       const s = keep(ctx.createBufferSource()); s.buffer = nb;
-      const hp = ctx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = 7000;
+      const hp = ctx.createBiquadFilter(); hp.type = 'highpass'; hp.frequency.value = open ? 5200 : 6400;
       const g = ctx.createGain(); const len = open ? 0.2 : 0.045; env(g, t, 0.002, v, len);
       s.connect(hp).connect(g).connect(out); s.start(t, Math.random() * 0.5); s.stop(t + len + 0.02);
     },
@@ -41,11 +48,15 @@ function kit(ctx, dest, gain) {
       const bp = ctx.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 6000; bp.Q.value = 1.2;
       const g = ctx.createGain(); env(g, t, 0.01, v, 0.07); s.connect(bp).connect(g).connect(out); s.start(t, Math.random() * 0.5); s.stop(t + 0.09);
     },
-    // ベース：三角波（または鋸歯をローパス）
-    bass(t, f, len, v = 0.45, type = 'triangle', cut = 900) {
-      const o = keep(ctx.createOscillator()); o.type = type; o.frequency.value = f;
+    // ベース：低い基音と、ローパスで丸めた上のオクターブ
+    bass(t, f, len, v = 0.45, type = 'triangle', cut = 1550) {
       const lp = ctx.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = cut;
-      const g = ctx.createGain(); env(g, t, 0.008, v, len); o.connect(lp).connect(g).connect(out); o.start(t); o.stop(t + len + 0.02);
+      const g = ctx.createGain(); env(g, t, 0.008, v, len); lp.connect(g).connect(out);
+      for (const [ratio, waveform, level] of [[1, type, 0.7], [2, 'sawtooth', 0.4]]) {
+        const o = keep(ctx.createOscillator()); o.type = waveform; o.frequency.value = f * ratio;
+        const layer = ctx.createGain(); layer.gain.value = level;
+        o.connect(layer).connect(lp); o.start(t); o.stop(t + len + 0.02);
+      }
     },
     // エレピ（FM）
     keys(t, f, len, v = 0.05, bright = 1.2) {
@@ -90,7 +101,7 @@ const SUPER_MEL = [[0, 2, 2, 77], [0, 4, 4, 76], [1, 0, 2, 74], [1, 2, 6, 72], [
   [4, 2, 2, 77], [4, 4, 4, 74], [5, 0, 2, 72], [5, 2, 6, 76], [6, 2, 2, 74], [6, 4, 2, 72], [6, 6, 2, 70], [7, 0, 8, 72]];
 const superPop = {
   name: 'スーパーの店内 BGM（シティポップ）',
-  play(ctx, dest, t0, { bpm = 112, bars = 8, gain = 0.32 } = {}) {
+  play(ctx, dest, t0, { bpm = 112, bars = 8, gain = 0.62 } = {}) {
     const k = kit(ctx, dest, gain); const beat = 60 / bpm, e8 = beat / 2;
     for (let b = 0; b < bars; b++) {
       const bt = t0 + b * 4 * beat; const [root, ints] = chordAt(SUPER, b);
@@ -100,8 +111,11 @@ const superPop = {
       // ベース：8分のルート、4拍目の裏で次へ
       for (let s = 0; s < 8; s++) k.bass(bt + s * e8, low(root) * (s === 7 ? 1.5 : 1), e8 * 0.9, 0.38);
       // エレピ：1拍目と2拍目の裏に和音
-      voicing(root, ints, 60).forEach((f) => { k.keys(bt, f, beat * 1.4, 0.04); k.keys(bt + 1.5 * beat, f, beat * 1.8, 0.035); });
-      for (const [mb, p, len, n] of SUPER_MEL) if (mb === b % 8) k.bell(bt + p * e8, hz(n), len * e8, 0.05);
+      voicing(root, ints, 67).forEach((f) => {
+        k.keys(bt, f, beat * 1.4, 0.11, 1.55);
+        k.keys(bt + 1.5 * beat, f, beat * 1.8, 0.095, 1.55);
+      });
+      for (const [mb, p, len, n] of SUPER_MEL) if (mb === b % 8) k.bell(bt + p * e8, hz(n), len * e8, 0.14);
     }
     return () => k.stop();
   },
@@ -111,7 +125,7 @@ const superPop = {
 const CLUB = [['A', MIN7], ['A', MIN7], ['F', MAJ7], ['F', MAJ7], ['D', MIN7], ['D', MIN7], ['E', MIN7], ['E', DOM7]];
 const clubHouse = {
   name: 'クラブのハウス',
-  play(ctx, dest, t0, { bpm = 124, bars = 8, gain = 0.32 } = {}) {
+  play(ctx, dest, t0, { bpm = 124, bars = 8, gain = 0.66 } = {}) {
     const k = kit(ctx, dest, gain); const beat = 60 / bpm, s16 = beat / 4;
     for (let b = 0; b < bars; b++) {
       const bt = t0 + b * 4 * beat; const [root, ints] = chordAt(CLUB, b);
@@ -119,11 +133,11 @@ const clubHouse = {
         k.kick(bt + q * beat, 1, 140, 42, 0.28);
         k.hat(bt + q * beat + 2 * s16, 0.09, true);
         k.hat(bt + q * beat + s16, 0.035); k.hat(bt + q * beat + 3 * s16, 0.035);
-        k.bass(bt + q * beat + 2 * s16, low(root) * 2, s16 * 1.6, 0.4, 'sawtooth', 600);
+        k.bass(bt + q * beat + 2 * s16, low(root) * 2, s16 * 1.6, 0.47, 'sawtooth', 1550);
       }
       // スタブ：1拍目の裏の16分と3拍目の裏
-      const fs = voicing(root, ints, 57);
-      [3, 10].forEach((x) => k.stab(bt + x * s16, fs, s16 * 2.5));
+      const fs = voicing(root, ints, 65);
+      [3, 10].forEach((x) => k.stab(bt + x * s16, fs, s16 * 2.5, 0.18, 3500));
     }
     return () => k.stop();
   },
@@ -133,7 +147,7 @@ const clubHouse = {
 const LOFI = [['D', MIN9], ['G', DOM9], ['C', MAJ9], ['A', MIN7]];
 const lofi = {
   name: '路地裏の lo-fi',
-  play(ctx, dest, t0, { bpm = 84, bars = 4, gain = 0.34 } = {}) {
+  play(ctx, dest, t0, { bpm = 84, bars = 4, gain = 0.63 } = {}) {
     const k = kit(ctx, dest, gain); const beat = 60 / bpm, sw = beat * 2 / 3; // ハネた裏（8分3連の3つ目）
     k.crackle(t0, bars * 4 * beat + 0.5);
     for (let b = 0; b < bars; b++) {
@@ -144,7 +158,11 @@ const lofi = {
       // ベース：ゆったり
       k.bass(bt, low(root), beat * 1.8, 0.4, 'sine'); k.bass(bt + 2 * beat + sw, low(root) * 1.5, beat * 1.2, 0.3, 'sine');
       // 鍵盤：くぐもらせた和音を1拍目とハネた2拍目の裏
-      voicing(root, ints, 55).forEach((f, i) => { k.keys(bt + i * 0.012, f, beat * 1.6, 0.035, 0.6); k.keys(bt + beat + sw + i * 0.012, f, beat * 1.4, 0.025, 0.6); });
+      voicing(root, ints, 65).forEach((f, i) => {
+        const strum = i * 0.006;
+        k.keys(bt + strum, f, beat * 1.6, 0.165, 0.9);
+        k.keys(bt + beat + sw + strum, f, beat * 1.4, 0.135, 0.9);
+      });
     }
     return () => k.stop();
   },
@@ -152,10 +170,11 @@ const lofi = {
 
 // ---- カフェの裏：ボッサ（試作1号の流用。2・4拍のクロススティックは外し、ギターの刻みをクラーベに寄せる）
 const clave = [[0, 3, 4, 6], [2, 3, 5, 7]];
+const claveAccents = [[0, 3, 6], [2, 5]];
 const cafe = {
   name: 'カフェの裏のボッサ',
-  play(ctx, dest, t0, { bpm = 124, bars = 16, gain = 0.4 } = {}) {
-    return cafeBossa.play(ctx, dest, t0, { bpm, bars, gain, rim: false, comp: clave });
+  play(ctx, dest, t0, { bpm = 124, bars = 16, gain = 0.56 } = {}) {
+    return cafeBossa.play(ctx, dest, t0, { bpm, bars, gain, rim: false, comp: clave, phone: true, compAccents: claveAccents });
   },
 };
 
