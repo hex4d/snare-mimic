@@ -3,6 +3,7 @@ import { judge, pickResponse } from './judge.js';
 import { Snare } from './audio.js';
 import { drawLane, drawMinimap, windowStart, C } from './lane.js';
 import { fx } from './fx.js';
+import { INTRO, VENUES, LINES, SONG_VENUE, venueOf, resultStory, storyState, nextHeat } from './story.js';
 
 const $ = (id) => document.getElementById(id);
 const audio = new Snare();
@@ -19,6 +20,10 @@ try { progress = { ...progress, ...JSON.parse(localStorage.getItem(KEY) || '{}')
 function save() { try { localStorage.setItem(KEY, JSON.stringify(progress)); } catch (e) { /* 使えない環境 */ } }
 
 let sel = 0;
+{
+  const k = compiled.findIndex((p) => String(p.id) === String(storyState.resume));
+  if (k >= 0) sel = k;
+}
 let run = null;
 let res = null;
 
@@ -82,7 +87,31 @@ function renderTitle() {
   const best = progress.best[ph.id] != null ? ` ｜ BEST ${progress.best[ph.id]}` : '';
   $('band1').innerHTML = `${ph.song ? 'SONG' : head} · ${ph.name} ｜ ${ph.nBars} B ｜ ${ph.bpm} BPM${best}`;
   $('band2').innerHTML = ph.tags.map((t) => `<span class="tag">${t}</span>`).join('');
+  $('band3').textContent = ph.song ? '' : LINES[ph.name] || '';
+  // タグラインの位置に会場名。章の先頭を選んだときだけ「入り」を小さく添える
+  const vid = venueOf(ph);
+  const v = ph.song ? SONG_VENUE : VENUES[vid];
+  const entry = ph.song || n === 1 ? `<small class="venue-entry">${v.entry}</small>` : '';
+  $('tagline').innerHTML = `<b class="venue-name">${v.name}</b>${entry}`;
+  setVenue(ph, sel);
   renderSongPanel(ph);
+}
+
+function setVenue(ph, i) {
+  const venue = venueOf(ph);
+  document.querySelector('.snare-art').dataset.venue = venue;
+  if ($('app').dataset.venue !== venue || setVenue.last !== i) {
+    $('app').dataset.venue = venue;
+    setVenue.last = i;
+    fx.venue?.({ venue, stage: i + 1, song: !!ph.song, final: !!ph.final });
+  }
+}
+
+// ---- 客席の熱量
+function crowd(r, event) {
+  const cap = VENUES[venueOf(r.ph)].cap;
+  r.heat = nextHeat(r.heat || 0, event, cap);
+  fx.crowd?.({ heat: r.heat, event });
 }
 
 // ---- 曲モードの音源（同梱があれば使い、なければ遊ぶ人が読み込む）
@@ -188,6 +217,7 @@ $('startBtn').addEventListener('click', () => startWithSong(sel));
 $('homeBtn').addEventListener('click', goHome);
 $('homeBtn2').addEventListener('click', goHome);
 function goHome() {
+  if (!run && res && res.passed && res.ph.final) sel = N;
   stopRun();
   stopReplay();
   renderTitle();
@@ -212,7 +242,10 @@ function startStage(i) {
   const first = ph.units[0];
   // 叩き始めてよい時刻：先頭に前打音があればその手前、なければ1拍目の許容幅（60〜90ms）
   const minMs = first && first.graces.length ? firstHit - 60 : -Math.max(60, Math.min(90, first ? first.early.good : 60));
-  run = { i, ph, taps: [], consumed: new Array(ph.hits.length).fill(false), phase: '', lastBeat: -1, lit: 0, minMs };
+  run = { i, ph, taps: [], consumed: new Array(ph.hits.length).fill(false), phase: '', lastBeat: -1, lit: 0, minMs, heat: 0, lastMiss: 0 };
+  storyState.setResume(ph.id);
+  setVenue(ph, i);
+  crowd(run, 'reset');
   badge($('gameBadge'), i);
   $('metaBpm').textContent = ph.bpm;
   $('minimap').classList.toggle('hide', ph.nBars < 2);
@@ -389,6 +422,7 @@ function frame() {
   if (phase !== r.phase) {
     r.phase = phase;
     fx.phase(phase, { stage: r.i + 1, final: !!ph.final, song: !!ph.song, bpm: ph.bpm, bars: ph.nBars });
+    if (phase === 'listen') crowd(r, 'listen');
   }
   if ((mode === 'listen' || phase === 'play') && beatIdx >= 0 && beatIdx !== r.lastBeat && beatIdx < ph.nBars * 4) {
     r.lastBeat = beatIdx;
@@ -403,6 +437,10 @@ function frame() {
   }
   const ws = windowStart(ph, curTick);
   const jr = mode === 'play' && nowMs > 0 ? judge(ph, r.taps, nowMs) : null;
+  if (jr && jr.counts.miss > r.lastMiss) {
+    for (let k = r.lastMiss; k < jr.counts.miss; k++) crowd(r, 'miss');
+    r.lastMiss = jr.counts.miss;
+  }
   drawLane($('lane'), {
     ph, mode, winStart: ws, nowMs, taps: mode === 'play' ? r.taps : [], jr,
     cursor: mode === 'idle' ? null : { tick: curTick, color: mode === 'listen' ? C.accent : C.text, trail: mode === 'play' },
@@ -448,6 +486,7 @@ padEl.addEventListener('pointerdown', (e) => {
   if (verdict === 'grace') { /* そのまま */ } else if (sideW && Math.abs(deltaMs) <= sideW.exact) verdict = 'exact';
   else if (sideW && Math.abs(deltaMs) <= sideW.loose) verdict = 'off';
   fx.tap({ vel, accent: acc, ghost: !!(u && !h.grace && u.ghost), grace: !!(h && h.grace), live: true, pad: padEl, verdict, deltaMs });
+  if (verdict !== 'grace') crowd(r, verdict);
 });
 padEl.addEventListener('contextmenu', (e) => e.preventDefault());
 
@@ -466,10 +505,13 @@ function finish(r) {
   const jr = judge(r.ph, r.taps);
   const passed = jr.score >= (r.ph.pass || PASS_SCORE);
   const ph = r.ph;
+  const firstClear = passed && !progress.cleared[ph.id];
   if (passed) progress.cleared[ph.id] = true;
+  // 再開位置：クリアなら次（THE GAUNTLET の次は SONG、曲はそのまま）、未達なら同じステージ
+  storyState.setResume(passed && !ph.song ? compiled[Math.min(r.i + 1, N)].id : ph.id);
   progress.best[ph.id] = Math.max(progress.best[ph.id] || 0, jr.score);
   save();
-  res = { i: r.i, ph, taps: r.taps, jr, passed, bar: 0, selRow: -1, replay: null };
+  res = { i: r.i, ph, taps: r.taps, jr, passed, firstClear, heat: r.heat, bar: 0, selRow: -1, replay: null };
   // 曲は結果画面へ移るときに、ぷつっと切らずに短くフェードして止める
   if (r.songGain) { stopSong(r.songGain, 1.2); r.songGain = null; }
   stopRun();
@@ -496,6 +538,14 @@ function showResult() {
     nextBtn.disabled = !passed || i >= N - 1;
   }
   const hasNext = !nextBtn.disabled;
+  // 物語の一言（初クリア・節目・締め・次の会場）
+  const st = resultStory({ ph, n: inLevel(i).n, passed, firstClear: res.firstClear, nextPh: hasNext ? compiled[ph.final ? N : i + 1] : null });
+  const rs = $('resStory');
+  rs.textContent = st.line;
+  rs.hidden = !st.line;
+  if (st.slip) rs.dataset.slip = '1'; else delete rs.dataset.slip;
+  $('resNextNote').textContent = st.next;
+  $('resNextNote').hidden = !st.next;
   nextBtn.className = 'btn ' + (passed && hasNext ? 'primary' : 'ghost');
   retryBtn.className = 'btn ' + (passed && hasNext ? 'ghost' : 'primary');
   $('resMinimap').style.display = ph.nBars > 1 ? 'block' : 'none';
@@ -514,6 +564,8 @@ function showResult() {
   requestAnimationFrame(tick);
   fx.phase('result', { stage: i + 1, final: !!ph.final, song: !!ph.song, bpm: ph.bpm, bars: ph.nBars });
   fx.result({ score: jr.score, passed, final: !!ph.final, allClear, counts: jr.counts });
+  const r0 = { ph, heat: res.heat };
+  crowd(r0, ph.final ? (passed ? 'final-clear' : 'final-fail') : passed ? 'clear' : 'fail');
 }
 
 function rowsForBar(b) {
@@ -657,6 +709,16 @@ document.addEventListener('visibilitychange', () => {
 });
 
 renderTitle();
+$('intro1').textContent = INTRO[0];
+$('intro2').textContent = INTRO[1];
+async function leaveIntro() {
+  storyState.markIntro();
+  sel = 0;
+  await startWithSong(0);
+}
+$('introGo').addEventListener('click', leaveIntro);
+$('introSkip').addEventListener('click', leaveIntro);
+if (!storyState.introSeen) { show('intro'); fx.phase('intro', {}); }
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (res) drawResult(); });
 
 // 動作確認用の入口（遊ぶうえでは使わない）
