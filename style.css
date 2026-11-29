@@ -166,8 +166,12 @@ canvas.minimap.hide { visibility: hidden; }
   -webkit-mask-image: radial-gradient(closest-side, transparent 94%, black 95% 99%, transparent);
   mask-image: radial-gradient(closest-side, transparent 94%, black 95% 99%, transparent); }
 .rim-response[data-mark="four"] { --spacing: 90deg; }
-.rim-response[data-mark="early"] { background: conic-gradient(from 254deg, var(--off) 0 32deg, transparent 32deg); }
-.rim-response[data-mark="late"] { background: conic-gradient(from 74deg, var(--off) 0 32deg, transparent 32deg); }
+.rim-response:is([data-mark="early"], [data-mark="late"]) { inset: 0; background: none;
+  box-shadow: inset 0 0 0 1px var(--groove), inset 0 0 0 2px #fff4c6,
+    inset 0 0 0 6px var(--off), inset 0 0 0 7px var(--groove);
+  -webkit-mask-image: conic-gradient(from var(--arc-start, 254deg), black 0 32deg, transparent 32deg);
+  mask-image: conic-gradient(from var(--arc-start, 254deg), black 0 32deg, transparent 32deg); }
+.rim-response[data-mark="late"] { --arc-start: 74deg; }
 .impact.verdict { inset: auto auto 66%; border: 1px solid currentColor; border-radius: 2px;
   padding: 3px 7px; color: var(--text); background: #171918; font: 700 12px/1.2 var(--mono); }
 .impact.verdict[data-ghost] { padding: 2px 5px; font-size: 11.5px; }

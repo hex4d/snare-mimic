@@ -1,12 +1,12 @@
 # スネアを叩いたときの音と光
 
-既定は **soft（弱）**。拍に合うと、スネアの下に短く低い響きが重なり、リムが対角に光る。4打続けて合うと、リムの光が4か所に増える。推すのは、細かいゴーストと強いアクセントを聞き分けながら、この変化を追える強さ。
+既定は **full（強）**。拍に合うとスネアに短く低い響きが重なり、リムが対角に光る。4打続けて合うと、光が2か所から4か所に増える。光の不透明度は最大1、追加音の強さは最大0.7。ゴーストの光は各設定の60%になる。
 
 ## 3段階を試す
 
-ローカルではリポジトリのルートで `python3 -m http.server 8000` を起動し、`http://127.0.0.1:8000/?feel=soft` を開く。URLの末尾を `off`、`soft`、`full` に変えて比較できる。まず BEGINNER 01「FIRST HIT」の同じ6打を比べる。次に INTERMEDIATE 02「GHOST FUNK」で小さい音を、SONGで歌と重なるときの音量を確認できる。
+ローカルではリポジトリのルートで `python3 -m http.server 8000` を起動し、`http://127.0.0.1:8000/` を開く。無指定は `?feel=full` と同じ。弱めるには `?feel=soft`、追加の音と光を消すには `?feel=off` を付ける。まず BEGINNER 01「FIRST HIT」の同じ6打を比べる。次に INTERMEDIATE 02「GHOST FUNK」で小さい音を、SONGで歌と重なるときの音量を確認できる。
 
-| なし | 弱（既定） | 強 |
+| なし | 弱 | 強（既定） |
 | --- | --- | --- |
 | [プレイ · off](../../index.html?feel=off) | [プレイ · soft](../../index.html?feel=soft) | [プレイ · full](../../index.html?feel=full) |
 | 従来の打音・光・即時判定 | 追加音のゲインは強の約79%、光の不透明度は強の55% | 同じ形・長さで、追加音と光が最もはっきりする |
@@ -22,13 +22,23 @@
 | --- | --- | --- |
 | EXACT | 155Hzの胴鳴りに短い418Hzの成分を混ぜ、75ms以内で消す。もとの打撃の強さに追従する | 斜め向かいの2か所に生成り色の短い二重線 |
 | EXACTが4打以上連続 | 4打目から追加音のゲインを約2割上げる | 二重線が4か所に増える |
-| OFF | EXACTより小さい、同じ胴の音 | EARLYは左、LATEは右に短い琥珀色の弧 |
+| OFF | EXACTより小さい、同じ胴の音 | 外側の暗いリム溝に、生成り色で縁取った琥珀色の弧。EARLYは左、LATEは右 |
 | EXTRA・叩き逃し | 追加音なし。連続EXACTをリセット | 追加した光を消す |
 | 装飾音・受付外・お手本 | 元の音を使い、連続EXACTは進めない | 従来の打面とスティックの動き |
 
 追加音は指が触れたときに打音と同じ音声出力に接続し、遅延を足さずに開始する。SONGでは追加音だけを通常の35%に絞る。音の比較サンプルで、追加による差分の実効値は従来の音全体に対して弱が約−21dB、強が約−19dBだった。
 
 「動きを減らす」設定ではリムの大きさを固定し、100msで光を消す。演奏中の打面の直径は390×844で316.55px、320×568で254.64px、320×480で186px。[320×480の実画面（弱・動きを減らす）](feel/soft-320x480.webp)
+
+次の写しは無指定で「FIRST HIT」の通常打を早め・遅めに叩いたときの画面。左右を同じ条件で見比べられるよう、打面のアニメーションを通常は40ms、「動きを減らす」では25msで止めて撮影した。
+
+| 画面 | 通常 | 動きを減らす |
+| --- | --- | --- |
+| 390×844 | [EARLY](feel/round11/390x844-default-early.webp)・[LATE](feel/round11/390x844-default-late.webp) | [EARLY](feel/round11/390x844-reduced-early.webp)・[LATE](feel/round11/390x844-reduced-late.webp) |
+| 320×568 | [EARLY](feel/round11/320x568-default-early.webp)・[LATE](feel/round11/320x568-default-late.webp) | [EARLY](feel/round11/320x568-reduced-early.webp)・[LATE](feel/round11/320x568-reduced-late.webp) |
+| 320×480 | [EARLY](feel/round11/320x480-default-early.webp)・[LATE](feel/round11/320x480-default-late.webp) | [EARLY](feel/round11/320x480-reduced-early.webp)・[LATE](feel/round11/320x480-reduced-late.webp) |
+
+弱設定での同じ打撃も比較できる。[320×480・soft・EARLY](feel/round11/320x480-soft-early.webp)・[LATE](feel/round11/320x480-soft-late.webp)
 
 ## ゴーストとの音量差
 

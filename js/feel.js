@@ -1,6 +1,6 @@
 // 入力した打撃だけに、ごく短い胴の響きとリムの光を足す。
 const mode = new URLSearchParams(location.search).get('feel');
-const strength = mode === 'off' ? 0 : mode === 'full' ? 1 : .55;
+const strength = mode === 'off' ? 0 : mode === 'soft' ? .55 : 1;
 // full の連続EXACTでも通常ゴーストより小さくする（design/ui/FEEL.md の実測）。
 const soundStrength = Math.min(strength, .7);
 const rim = document.querySelector('.rim-response');
