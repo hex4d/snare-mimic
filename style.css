@@ -325,10 +325,8 @@ canvas.minimap.result { height: 44px; }
 
 #result > .scene-strip { --wing: 60px; position: relative; z-index: auto; inset: auto; flex: none;
   height: 62px; padding-inline: 8px; margin-bottom: 3px; }
-.scene-strip[data-event="final-fail"] [data-row="feet"] { animation: shoes-tap .22s ease-out 2; }
 .scene-strip:is([data-event="clear"], [data-event="final-clear"]) .audience { animation: cheer .32s ease-out; }
 @keyframes cheer { 45% { transform: translateY(-4px); } }
-@keyframes shoes-tap { 50% { transform: translateY(-4px); } }
 .res-story { flex: none; padding: 4px 7px; border-left: 3px solid var(--accent);
   background: var(--surface); font: 700 13px/1.4 var(--mono); }
 .res-story[data-slip] { display: flex; align-items: center; gap: 8px; }
@@ -357,6 +355,4 @@ canvas.minimap.result { height: 44px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .scene-strip:is([data-event="clear"], [data-event="final-clear"]) .audience { animation: none; }
-  .scene-strip[data-event="final-fail"] [data-row="feet"] { animation-name: shoes-light; animation-timing-function: steps(1, end); }
-  @keyframes shoes-light { 50% { opacity: .4; } }
 }
