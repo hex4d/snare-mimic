@@ -1,14 +1,14 @@
 // ストーリーモード「スネア、ひとつ。」（design/story/STORY.md）
 // 文面・会場・保存・客席の熱量。画面の組み立ては game.js、見た目は fx.js / scene.js。
 
-export const INTRO = ['「ドラム、ひとつお願いします。」', '伝票どおり、スネアがひとつ。'];
+export const INTRO = ['「閉店後の試奏は、直した楽器だけ」', '今日、リツが直したのはスネア一台。'];
 
 // 難易度＝場の格。cap は客席の熱量の上限（場が育つほど沸ける）
 export const VENUES = {
-  beginner: { name: '搬入口', entry: '検品、一発。', mid: '靴だけ、こっちを向いた。', close: '「今夜、うちの地下で叩かない？」', cap: 0.4 },
+  beginner: { name: '修理工房', entry: '閉店。試奏の時間。', mid: '窓の外、ひとり聴いてる。', close: '「今夜、うちの地下で叩かない？」', cap: 0.4 },
   intermediate: { name: '地下の小箱', entry: '五人。全員と目が合う。', mid: 'あ、店長まで揺れてる。', close: '「次の対バン、頭の枠が空いてるよ」', cap: 0.65 },
   advanced: { name: '対バン', entry: '知ってるシャツが、一枚もない。', mid: '腕組みがひとつほどけた。', close: '「本番のフロアでも、それ、やってよ」', cap: 0.85 },
-  extreme: { name: '大ホール', entry: 'いちばん奥は、顔も見えない。', mid: '二階の手まで、拍が合った。', close: '「明日も、スネアひとつお願いします。」', cap: 1 },
+  extreme: { name: '大ホール', entry: 'いちばん奥は、顔も見えない。', mid: '二階の手まで、拍が合った。', close: '「明日の試奏、何時から？」', cap: 1 },
 };
 export const VENUE_ORDER = ['beginner', 'intermediate', 'advanced', 'extreme'];
 
@@ -18,18 +18,18 @@ export function venueOf(ph) { return ph.song ? 'extreme' : ph.level; }
 // 譜面に添える一言（ステージ名で引く）
 export const LINES = {
   'FIRST HIT': 'ドン。……ちゃんと鳴る。',
-  'ROCK FILL': '駆け込んで、最後のドンに受領印。',
-  'MARCH STEP': 'タン、タカ。外の靴も行進中。',
+  'ROCK FILL': 'タカタカ、ドン。ねじ箱が跳ねた。',
+  'MARCH STEP': 'タン、タカ。窓の向こうで首が振れる。',
   'COUNT OFF': 'いち、に。今度は二小節ぶん。',
-  'BACKBEAT CALL': '隙間を空けたら、靴が返事した。',
-  'SIXTEEN RUN': 'タカタカ、ドン。シャッターが開いた。',
+  'BACKBEAT CALL': '隙間を空けたら、窓をトン、トン。',
+  'SIXTEEN RUN': 'タカタカ、ドン。店の戸が鳴った。',
   OFFBEAT: '足が床を離れたとこで、一発。',
   'GHOST FUNK': '小さく刻むと、五人が耳を寄せる。',
   'DISPLACED THREES': '三つずつずれて、頭でまた会う。',
   'SECOND LINE': 'カウンターの端から肩が跳ねる。',
   'STOP AND GO': 'ピタッ。氷の音まで聞こえた。',
   'PUSH BEAT': '拍を先取り。五人が前のめり。',
-  'TRIPLET ROLL': '三つ転がす。知らない靴と着地した。',
+  'TRIPLET ROLL': '三つ転がす。知らない肩が拍を取る。',
   'FLAM FILL': '二本で、ぶ厚い一発。',
   'LESSON 25': 'さらったドラッグ、客前で鳴った。',
   'SWISS ARMY': '頭を重ねて三つ。向こうの列も揺れる。',
@@ -39,7 +39,7 @@ export const LINES = {
   'GHOST RIOT': 'この広さで、小さい音を待ってる。',
   'DRUM CORPS': '隊列ひとつぶん、両手で鳴らせ。',
   'TRIPLET STORM': '三連の頭が、隣の拍へ飛ぶ。',
-  'BLAST CHAMBER': '四小節、朱い腕章が風を切る。',
+  'BLAST CHAMBER': '四小節、丸眼鏡がずり落ちる。',
   'THE GAUNTLET': '八小節。奥の手まで、連れていく。',
 };
 export const FINAL_FAIL = 'もう一回、聴かせて。';
@@ -47,13 +47,13 @@ export const ENCORE = '今度は、歌の後ろで。';
 export const SONG_VENUE = { name: '大ホール', entry: 'アンコール' };
 
 // 結果に添える物語。n は難易度の中の番号（1〜6）、firstClear は今回が初クリアか。
-// 戻り値 { line, slip, next }：line は台詞、slip は伝票を出すか、next は NEXT のそばの一言
+// 戻り値 { line, slip, next }：line は台詞、slip は試奏済の札を出すか、next は NEXT のそばの一言
 export function resultStory({ ph, n, passed, firstClear, nextPh }) {
   const out = { line: '', slip: false, next: '' };
   if (ph.song) return out;
   const v = VENUES[ph.level];
   if (ph.final) {
-    // 伝票と締めは初クリアのときだけ。アンコールへの案内は合格のたびに
+    // 試奏済の札と締めは初クリアのときだけ。アンコールへの案内は合格のたびに
     if (passed) { out.next = ENCORE; if (firstClear) { out.line = v.close; out.slip = true; } } else out.line = FINAL_FAIL;
     return out;
   }
