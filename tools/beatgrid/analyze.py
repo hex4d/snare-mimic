@@ -212,6 +212,8 @@ def main():
     ap.add_argument('--chart', help='突き合わせる曲の id（js/phrases.js の SONGS）')
     ap.add_argument('--version', default='SHORT', help='譜面の版（SONGS の versions の key）')
     ap.add_argument('--click', help='クリックを重ねた確認用 wav の出力先（音源の権利に注意。配布しない）')
+    ap.add_argument('--grid', nargs=2, type=float, metavar=('BPM', 'BAR0'),
+                    help='確定した格子（BPM と 0小節目の頭の秒）を与える。格子の探索と小節頭の推定を飛ばし、スネア・残差・譜面の突き合わせをこの格子で出す（小節頭を人が確かめたあと 2・3 段目に使う）')
     ap.add_argument('--out', default='beatgrid-out')
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
@@ -223,7 +225,7 @@ def main():
     # 格子（全体）と、前半・後半それぞれの当てはめ（再現性）
     s, bpm, ph = fit_grid(on, fps, a.bpm, a.span, a.t0, t1)
     mid = (a.t0 + t1) / 2
-    halves = [fit_grid(on, fps, bpm, 0.05, lo, hi, coarse=0.005) for lo, hi in [(a.t0, mid), (mid, t1)]]
+    halves = [fit_grid(on, fps, bpm, min(1.0, a.span), lo, hi, coarse=0.005) for lo, hi in [(a.t0, mid), (mid, t1)]]
     per = 60 / bpm
     def phase_diff(h, lo, hi):
         # その区間の中央の時刻で、区間だけで当てた格子と全体の格子の 8 分の位置の差（ms）
@@ -241,6 +243,11 @@ def main():
     m, db_conf, db_detail = downbeat(y, bpm, beat_ph, t1)
     bar0 = beat_ph + m * per
     bar0 -= int(bar0 / (4 * per)) * 4 * per  # 0 小節目＝曲の頭に近い所へ
+    fitted = {'bpm': round(bpm, 4), 'bar0_s': round(bar0, 4)}
+    if a.grid:
+        # 確定した格子を使う（探索した値は fitted に残して比べられるようにする）
+        bpm, bar0 = a.grid
+        per = 60 / bpm
     nbars = int((t1 - bar0) / (4 * per))
 
     # 独立の物差し：スネア高域の時間領域の立ち上がり（2・4 拍）を直線回帰
@@ -259,6 +266,7 @@ def main():
     per_td, off_td = np.linalg.lstsq(A_, tt, rcond=None)[0]
 
     grid = {
+        'given': bool(a.grid), 'fitted': fitted,
         'bpm': round(bpm, 4), 'beat_period_s': round(per, 6), 'bar0_s': round(bar0, 4), 'beats_per_bar': a.beats_per_bar,
         'formula': f'小節 k の頭 = {bar0:.4f} + k × {4 * per:.5f} 秒',
         'confidence': {
@@ -270,7 +278,7 @@ def main():
             'downbeat_uncertain': bool(db_conf < 1.3),
         },
     }
-    attacks = snare_attacks(y, bpm, bar0, nbars)
+    attacks = [r for r in snare_attacks(y, bpm, bar0, nbars) if a.t0 <= r['grid_s'] <= t1]
     stats = residual_stats(attacks)
     result = {'audio': os.path.basename(a.audio), 'duration_s': round(dur, 3), 'grid': grid, 'residuals': stats, 'snare_attacks': attacks}
     if a.chart:
@@ -284,10 +292,10 @@ def main():
         click_mix(y, bpm, bar0, a.click)
 
     c = grid['confidence']
-    print(f"BPM {grid['bpm']}  {grid['formula']}")
+    print(f"BPM {grid['bpm']}  {grid['formula']}" + (f"  （与えた格子。探索した値は BPM {fitted['bpm']}・0小節目 {fitted['bar0_s']} 秒）" if a.grid else ''))
     print(f"  信頼度：前半 {c['bpm_halves'][0]} / 後半 {c['bpm_halves'][1]} BPM、各半分の中央での位相の差 {c['phase_halves_diff_ms'][0]}／{c['phase_halves_diff_ms'][1]} ms、"
           f"鋭さ {c['peak_sharpness']}、独立の物差し {c['independent_td_bpm']} BPM・位相 {c['independent_td_phase_ms']:+} ms、小節頭 {c['downbeat_ratio_best_vs_second']}")
-    if c['downbeat_uncertain']:
+    if c['downbeat_uncertain'] and not a.grid:
         print(f"  注意：小節頭の決め手が弱い（比 {c['downbeat_ratio_best_vs_second']}）。歌のフレーズの頭や --click の音で確かめること。1 拍ずつずらした候補は bar0 + n × {per:.5f} 秒")
     if stats:
         print(f"  スネアの残差（強さ 0.7 以上 {stats['n']} 打）：中央値 {stats['median_ms']:+.1f} ms、10〜90% {stats['p10_ms']:+.1f}〜{stats['p90_ms']:+.1f} ms、"
