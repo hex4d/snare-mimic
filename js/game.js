@@ -117,8 +117,9 @@ function renderTitle() {
   // タグラインの位置に会場名（場面はその名前とジャンル）。章の先頭を選んだときだけ「入り」を小さく添える
   const vid = venueOf(ph);
   const sc = ph.scene ? sceneOf(ph) : null;
-  const v = ph.song ? SONG_VENUE : sc ? { name: sc.name, entry: `${sc.genre}。${sc.entry}` } : VENUES[vid];
-  const entry = ph.song || n === 1 ? `<small class="venue-entry">${v.entry}</small>` : '';
+  const v = sc || (ph.song ? SONG_VENUE : VENUES[vid]);
+  const intro = sc ? `<span class="entry-phrase">${sc.genre}。</span><span class="entry-phrase">${sc.entry}</span>` : v.entry;
+  const entry = ph.song || n === 1 ? `<small class="venue-entry">${intro}</small>` : '';
   $('tagline').innerHTML = `<b class="venue-name">${v.name}</b>${entry}`;
   setVenue(ph, sel);
   renderSongPanel(ph);
@@ -134,13 +135,16 @@ function setVenue(ph, i) {
   }
 }
 
-// ---- 場面の結果に添える一言：章の最後をクリアしたら次の章を案内する
-function sceneStory(i, passed) {
+// 章の締めでは次の会場を案内し、最後の会場では客席の一言を返す。
+function sceneStory(i, passed, firstClear) {
   const out = { line: '', slip: false, next: '' };
   const nx = nextOf(i);
   if (passed && nx >= 0 && compiled[nx].level !== compiled[i].level) {
     const s = sceneOf(compiled[nx]);
     out.next = `次の章：${s.name}　${s.genre}`;
+  } else if (passed && nx < 0 && SCENES.every(s => sceneOpen(s.id))) {
+    out.ending = true;
+    out.line = firstClear ? '最後の一打。カップを置いた客が拍手する。' : '客席から、もう一度拍手。';
   }
   return out;
 }
@@ -599,9 +603,6 @@ function showResult() {
   const { ph, jr, passed, i } = res;
   badge($('resBadge'), i);
   const allClear = passed && ph.final;
-  const pill = $('resPill');
-  pill.className = 'pill ' + (allClear ? 'all' : passed ? 'ok' : 'ng');
-  pill.textContent = allClear ? 'ALL CLEAR' : passed ? 'CLEARED' : `NEED ${ph.pass || PASS_SCORE}+`;
   const c = jr.counts;
   $('totals').innerHTML = `<span class="j-exact">✓ EXACT ${c.exact}</span><span class="j-off">△ OFF ${c.off}</span><span class="j-miss">× MISS ${c.miss}</span><span class="j-extra">+ EXTRA ${c.extra}</span>`;
   const nextBtn = $('nextBtn');
@@ -616,7 +617,12 @@ function showResult() {
   }
   const hasNext = !nextBtn.disabled;
   // 物語の一言（初クリア・節目・締め・次の会場）
-  const st = ph.scene ? sceneStory(i, passed) : resultStory({ ph, n: inLevel(i).n, passed, firstClear: res.firstClear, nextPh: hasNext ? compiled[ph.final ? N : i + 1] : null });
+  const st = ph.scene ? sceneStory(i, passed, res.firstClear) : resultStory({ ph, n: inLevel(i).n, passed, firstClear: res.firstClear, nextPh: hasNext ? compiled[ph.final ? N : i + 1] : null });
+  const finale = allClear || (st.ending && res.firstClear);
+  const pill = $('resPill');
+  pill.className = 'pill ' + (finale ? 'all' : passed ? 'ok' : 'ng');
+  pill.classList.toggle('repeat', !!st.ending && !res.firstClear);
+  pill.textContent = st.ending ? '4 / 4 CLEAR' : allClear ? 'ALL CLEAR' : passed ? 'CLEARED' : `NEED ${ph.pass || PASS_SCORE}+`;
   const rs = $('resStory');
   rs.textContent = st.line;
   rs.hidden = !st.line;
@@ -640,7 +646,7 @@ function showResult() {
   };
   requestAnimationFrame(tick);
   fx.phase('result', { stage: i + 1, final: !!ph.final, song: !!ph.song, bpm: ph.bpm, bars: ph.nBars });
-  fx.result({ score: jr.score, passed, final: !!ph.final, allClear, counts: jr.counts });
+  fx.result({ score: jr.score, passed, final: !!ph.final, allClear: finale, counts: jr.counts });
   const r0 = { ph, heat: res.heat };
   crowd(r0, ph.final ? (passed ? 'final-clear' : 'final-fail') : passed ? 'clear' : 'fail');
 }
