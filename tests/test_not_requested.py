@@ -24,3 +24,9 @@ def test_crowd_reaction_has_its_own_sound():
 def test_stage_line_repeats_on_every_clear():
     """2回目以降のクリアでもステージの一言を結果に出す（案では初クリアのときだけ）。"""
     raise AssertionError("not implemented")
+
+
+@pytest.mark.xfail(reason="not requested", strict=True)
+def test_extra_tap_returns_sound_matching_judgement():
+    """判定が EXTRA（loose の外）の打では、返る音も判定にそろえる（いまは 120 ms の窓で近い打の音が返る）。"""
+    raise AssertionError("not implemented")
