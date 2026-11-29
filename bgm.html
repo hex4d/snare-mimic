@@ -29,7 +29,7 @@
 <body>
 <main>
   <h1>場面 BGM の聴き比べ</h1>
-  <p class="lead">試作1号：カフェの裏（ボッサ／ジャズ）。当てはめるステージは ADVANCED 03「LESSON 25」（120 BPM）。同じ題材で、コード作曲（A）と Suno（B）を聴き比べる。</p>
+  <p class="lead">試作1号：カフェの裏（ボッサ／ジャズ）。当てはめるステージは ADVANCED 03「LESSON 25」（120 BPM）。同じ題材で、コード作曲（A）と Suno（B）を聴き比べる。どちらもお手本のスネアを重ねて、拍の合いを耳で確かめられる。</p>
 
   <section>
     <h2>A. コード作曲 <span class="tag">Web Audio のシンセ</span></h2>
@@ -44,13 +44,21 @@
   </section>
 
   <section>
-    <h2>B. Suno <span class="tag">生成待ち</span></h2>
-    <div class="state" id="stateB">生成にはログインが要るため、確認待ちで止めている。生成できたら、ここに音源と実測の結果を載せる。</div>
-    <div id="slotB"></div>
+    <h2>B. Suno <span class="tag">生成した音源</span></h2>
+    <div class="row">
+      <button id="playB">▶ 再生</button>
+      <button class="ghost" id="stopB" disabled>■ 止める</button>
+    </div>
+    <label><input type="checkbox" id="withSnareB" checked> LESSON 25 のお手本のスネアを重ねる（2小節ごとにくり返す）</label>
+    <div class="state" id="stateB"></div>
+    <table id="factsB"></table>
+    <audio controls preload="none" src="design/bgm/b-suno-cafe-bossa.mp3"></audio>
+    <p class="state">Made with Suno（無料プランで生成。非商用でのみ使える）</p>
   </section>
 </main>
 <script type="module">
 import { cafeBossa } from './js/bgm.js';
+import { fileLoop } from './js/scenebgm.js';
 import { Snare } from './js/audio.js';
 import { STAGES, compile } from './js/phrases.js';
 
@@ -74,12 +82,38 @@ fetch('./js/bgm.js').then((r) => r.text()).then((t) => {
   $('factsA').querySelectorAll('td')[2].textContent = `音源ファイルなし。コード js/bgm.js だけ（${kb} KB）`;
 });
 
+// お手本のスネアを 1周おき（叩く・休む）に重ねる。16小節×4周
+function overlay(t0) {
+  const loop = 2 * 4 * 60 / BPM; // LESSON 25 は2小節
+  const n = Math.floor(16 * 4 / 8) * 4;
+  for (let k = 1; k < n; k += 2) {
+    for (const u of stage.units) {
+      u.graces.forEach((g) => audio.hit(t0 + k * loop + g.ms / 1000, 0.34, bus));
+      audio.hit(t0 + k * loop + u.ms / 1000, u.vel, bus, u.accent);
+    }
+  }
+}
+
+// B：Suno の曲から 16小節（32秒）を切り出したループ。小節頭から始まる
+const sunoB = fileLoop({ name: 'suno-cafe-bossa', url: 'design/bgm/b-suno-cafe-bossa.mp3', bpm: 120, bar0Sec: 0, loopBars: 16, gain: 0.87 });
+const factsB = [
+  ['長さ', '16 小節 = 32 秒でループ（3分18秒の曲の 5〜20 小節目を切り出し）'],
+  ['テンポ・拍', '曲全体の実測 BPM 119.9980。10・60・120 秒からの 32 秒ずつでも 119.99〜120.01、位相も動かない'],
+  ['実測（曲全体）', '8分の格子上の立ち上がり 755 個：中央値 +0.0 ms、±15 ms 以内 74%'],
+  ['実測（切り出し）', 'BPM 119.95、位相 −7 ms（32 秒では精度が落ちる）。±15 ms 以内 65%'],
+  ['小節頭', '低音の立ち上がりで決めた。1・3拍は区別できず、2拍ずれている可能性がある（未確認・要耳確認）'],
+  ['ファイル', '32 秒・128 kbps の mp3 で 501 KB'],
+  ['もう1曲', '同じ指示で同時にできた2曲目は BPM 121.04〜121.27 で 120 に合わず、使わなかった'],
+];
+$('factsB').innerHTML = factsB.map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join('');
+
 function stopAll() {
   if (stop) stop();
   stop = null;
   clearInterval(timer);
   if (bus) { try { bus.disconnect(); } catch (e) { /* 済み */ } bus = null; }
   $('playA').disabled = false; $('stopA').disabled = true; $('stateA').textContent = '';
+  $('playB').disabled = false; $('stopB').disabled = true; $('stateB').textContent = '';
 }
 
 $('playA').addEventListener('click', async () => {
@@ -89,16 +123,7 @@ $('playA').addEventListener('click', async () => {
   const t0 = c.currentTime + 0.2;
   bus = audio.newBus();
   stop = cafeBossa.play(c, bus, t0, { bpm: BPM, loops: 4 });
-  if ($('withSnare').checked) {
-    const loop = 2 * 4 * 60 / BPM; // LESSON 25 は2小節
-    const n = Math.floor(cafeBossa.bars * 4 / 8) * 4;
-    for (let k = 1; k < n; k += 2) { // 1周おき（叩く・休む）に重ねる
-      for (const u of stage.units) {
-        u.graces.forEach((g) => audio.hit(t0 + k * loop + g.ms / 1000, 0.34, bus));
-        audio.hit(t0 + k * loop + u.ms / 1000, u.vel, bus, u.accent);
-      }
-    }
-  }
+  if ($('withSnare').checked) overlay(t0);
   $('playA').disabled = true; $('stopA').disabled = false;
   const barSec = 4 * 60 / BPM;
   timer = setInterval(() => {
@@ -107,6 +132,25 @@ $('playA').addEventListener('click', async () => {
   }, 200);
 });
 $('stopA').addEventListener('click', stopAll);
+
+$('playB').addEventListener('click', async () => {
+  await audio.unlock();
+  stopAll();
+  const c = audio.ctx;
+  $('stateB').textContent = '読み込み中…';
+  try { await sunoB.load(c); } catch (e) { $('stateB').textContent = '読み込めなかった'; return; }
+  const t0 = c.currentTime + 0.2;
+  bus = audio.newBus();
+  stop = sunoB.play(c, bus, t0, { bars: 64 });
+  if ($('withSnareB').checked) overlay(t0);
+  $('playB').disabled = true; $('stopB').disabled = false;
+  const barSec = 4 * 60 / BPM;
+  timer = setInterval(() => {
+    const b = Math.floor((c.currentTime - t0) / barSec);
+    $('stateB').textContent = b >= 0 ? `再生中：${(b % 16) + 1} / 16 小節` : '';
+  }, 200);
+});
+$('stopB').addEventListener('click', stopAll);
 document.addEventListener('visibilitychange', () => { if (document.hidden) stopAll(); });
 // 動作確認用（遊ぶうえでは使わない）
 window.__bgm = { cafeBossa, BPM };
