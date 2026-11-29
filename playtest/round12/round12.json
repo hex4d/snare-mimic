@@ -1,0 +1,6113 @@
+{
+  "timestamp": "2026-11-29T16:41:51.783Z",
+  "progression": {
+    "introText": {
+      "p1": "「閉店後の試奏は、直した楽器だけ」",
+      "p2": "今日、リツが直したのはスネア一台。"
+    },
+    "initialPracticeTitle": {
+      "venue": "beginner",
+      "sceneChapter": false,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "LOCKED",
+              "locked": true,
+              "disabled": true,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "LOCKED",
+              "locked": true,
+              "disabled": true,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "LOCKED",
+              "locked": true,
+              "disabled": true,
+              "sel": false,
+              "done": false,
+              "scene": true
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            }
+          ]
+        }
+      ],
+      "pills": [
+        {
+          "num": "01",
+          "bars": "1 B",
+          "sel": true,
+          "cleared": false
+        },
+        {
+          "num": "02",
+          "bars": "1 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "03",
+          "bars": "1 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "04",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "05",
+          "bars": "1 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "06",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        }
+      ],
+      "band1": "BEG 01  /  1 B  /  80 BPMFIRST HIT",
+      "band2": [
+        "ACCENT"
+      ],
+      "band3": "ドン。……ちゃんと鳴る。",
+      "tagline": "修理工房閉店。試奏の時間。",
+      "innerW": 390,
+      "scrollW": 390,
+      "innerH": 664,
+      "scrollH": 664
+    },
+    "initialSuperTitle": {
+      "venue": "super",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "LOCKED",
+              "locked": true,
+              "disabled": true,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "LOCKED",
+              "locked": true,
+              "disabled": true,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "LOCKED",
+              "locked": true,
+              "disabled": true,
+              "sel": false,
+              "done": false,
+              "scene": true
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            }
+          ]
+        }
+      ],
+      "pills": [
+        {
+          "num": "01",
+          "bars": "2 B",
+          "sel": true,
+          "cleared": false
+        },
+        {
+          "num": "02",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "03",
+          "bars": "4 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "04",
+          "bars": "4 B",
+          "sel": false,
+          "cleared": false
+        }
+      ],
+      "band1": "スーパー 01  /  2 B  /  112 BPMAISLE BEAT",
+      "band2": [
+        "ACCENT",
+        "GHOST"
+      ],
+      "band3": "店内 BGM の2拍目と4拍目に、そっと乗る。",
+      "tagline": "スーパーの試打コーナー店内 BGM 風のシティポップ。試食コーナーのとなりに、スネアが一台。",
+      "innerW": 390,
+      "scrollW": 390,
+      "innerH": 664,
+      "scrollH": 664
+    },
+    "progression": [
+      {
+        "event": "pass_sc-super-1",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "counts": {
+            "exact": 6,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.8,
+          "tapsCount": 6,
+          "resPill": "CLEARED",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 6,
+          "feelGains": [
+            0.133,
+            0.133,
+            0.02618,
+            0.161,
+            0.03169,
+            0.161
+          ],
+          "rimCount": 6,
+          "rimMarks": {
+            "two": 3,
+            "four": 3
+          },
+          "rimOpacities": [
+            1,
+            0.6
+          ],
+          "audienceAnimCount": 5,
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 340,
+            "minOscRelToCi1": 0,
+            "maxOscRelToEnd": 1.655,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-super-2",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "counts": {
+            "exact": 12,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.8,
+          "tapsCount": 12,
+          "resPill": "CLEARED",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 12,
+          "feelGains": [
+            0.133,
+            0.02618,
+            0.02618,
+            0.161,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.03169,
+            0.161,
+            0.10333,
+            0.10333
+          ],
+          "rimCount": 12,
+          "rimMarks": {
+            "two": 3,
+            "four": 9
+          },
+          "rimOpacities": [
+            1,
+            0.6
+          ],
+          "audienceAnimCount": 5,
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 352,
+            "minOscRelToCi1": 0,
+            "maxOscRelToEnd": 1.655,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-super-3",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "counts": {
+            "exact": 18,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.8,
+          "tapsCount": 18,
+          "resPill": "CLEARED",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 18,
+          "feelGains": [
+            0.133,
+            0.133,
+            0.02618,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161,
+            0.03169,
+            0.161,
+            0.03169,
+            0.161,
+            0.161,
+            0.10333,
+            0.03169,
+            0.10333,
+            0.03169,
+            0.161,
+            0.161
+          ],
+          "rimCount": 18,
+          "rimMarks": {
+            "two": 3,
+            "four": 15
+          },
+          "rimOpacities": [
+            1,
+            0.6
+          ],
+          "audienceAnimCount": 10,
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 556,
+            "minOscRelToCi1": 0,
+            "maxOscRelToEnd": 1.655,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "mid_title_before_sc-super-4",
+        "groups": [
+          {
+            "label": "場面",
+            "tabs": [
+              {
+                "level": "super",
+                "title": "スーパー",
+                "sub": "3 / 4",
+                "locked": false,
+                "disabled": false,
+                "sel": true,
+                "done": false,
+                "scene": true
+              },
+              {
+                "level": "club",
+                "title": "クラブ",
+                "sub": "LOCKED",
+                "locked": true,
+                "disabled": true,
+                "sel": false,
+                "done": false,
+                "scene": true
+              },
+              {
+                "level": "gyudon",
+                "title": "牛丼屋",
+                "sub": "LOCKED",
+                "locked": true,
+                "disabled": true,
+                "sel": false,
+                "done": false,
+                "scene": true
+              },
+              {
+                "level": "cafe",
+                "title": "カフェ",
+                "sub": "LOCKED",
+                "locked": true,
+                "disabled": true,
+                "sel": false,
+                "done": false,
+                "scene": true
+              }
+            ]
+          },
+          {
+            "label": "練習",
+            "tabs": [
+              {
+                "level": "beginner",
+                "title": "BEG",
+                "sub": "0 / 6",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              },
+              {
+                "level": "intermediate",
+                "title": "INT",
+                "sub": "0 / 6",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              },
+              {
+                "level": "advanced",
+                "title": "ADV",
+                "sub": "0 / 6",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              },
+              {
+                "level": "extreme",
+                "title": "EXT",
+                "sub": "0 / 6",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              },
+              {
+                "level": "song",
+                "title": "SONG",
+                "sub": "0 / 1",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "intentional_fail_super_4",
+        "score": 18,
+        "passed": false,
+        "resNextNote": "",
+        "nextBtnDisabled": true,
+        "clubStillLocked": true
+      },
+      {
+        "event": "pass_sc-super-4",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "counts": {
+            "exact": 22,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.8,
+          "tapsCount": 22,
+          "resPill": "CLEARED",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "次の章：クラブ　ハウス（四つ打ち）",
+          "resNextNoteHidden": false,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 22,
+          "feelGains": [
+            0.133,
+            0.02618,
+            0.02618,
+            0.161,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.03169,
+            0.161,
+            0.10333,
+            0.10333,
+            0.161,
+            0.03169,
+            0.161,
+            0.161,
+            0.161,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.161
+          ],
+          "rimCount": 22,
+          "rimMarks": {
+            "two": 3,
+            "four": 19
+          },
+          "rimOpacities": [
+            1,
+            0.6
+          ],
+          "audienceAnimCount": 11,
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 564,
+            "minOscRelToCi1": 0,
+            "maxOscRelToEnd": 1.655,
+            "coversListenAndPlay": true
+          }
+        },
+        "replayCheck": {
+          "oscCount": 278,
+          "hitsCount": 22,
+          "isPlaying": true
+        }
+      },
+      {
+        "event": "title_after_unlock_club",
+        "titleState": {
+          "venue": "club",
+          "sceneChapter": true,
+          "groups": [
+            {
+              "label": "場面",
+              "tabs": [
+                {
+                  "level": "super",
+                  "title": "スーパー",
+                  "sub": "4 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": true,
+                  "scene": true
+                },
+                {
+                  "level": "club",
+                  "title": "クラブ",
+                  "sub": "0 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": true,
+                  "done": false,
+                  "scene": true
+                },
+                {
+                  "level": "gyudon",
+                  "title": "牛丼屋",
+                  "sub": "LOCKED",
+                  "locked": true,
+                  "disabled": true,
+                  "sel": false,
+                  "done": false,
+                  "scene": true
+                },
+                {
+                  "level": "cafe",
+                  "title": "カフェ",
+                  "sub": "LOCKED",
+                  "locked": true,
+                  "disabled": true,
+                  "sel": false,
+                  "done": false,
+                  "scene": true
+                }
+              ]
+            },
+            {
+              "label": "練習",
+              "tabs": [
+                {
+                  "level": "beginner",
+                  "title": "BEG",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false,
+                  "scene": false
+                },
+                {
+                  "level": "intermediate",
+                  "title": "INT",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false,
+                  "scene": false
+                },
+                {
+                  "level": "advanced",
+                  "title": "ADV",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false,
+                  "scene": false
+                },
+                {
+                  "level": "extreme",
+                  "title": "EXT",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false,
+                  "scene": false
+                },
+                {
+                  "level": "song",
+                  "title": "SONG",
+                  "sub": "0 / 1",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false,
+                  "scene": false
+                }
+              ]
+            }
+          ],
+          "pills": [
+            {
+              "num": "01",
+              "bars": "2 B",
+              "sel": true,
+              "cleared": false
+            },
+            {
+              "num": "02",
+              "bars": "2 B",
+              "sel": false,
+              "cleared": false
+            },
+            {
+              "num": "03",
+              "bars": "2 B",
+              "sel": false,
+              "cleared": false
+            },
+            {
+              "num": "04",
+              "bars": "4 B",
+              "sel": false,
+              "cleared": false
+            }
+          ],
+          "band1": "クラブ 01  /  2 B  /  124 BPMFOUR ON THE FLOOR",
+          "band2": [
+            "ACCENT"
+          ],
+          "band3": "四つ打ちのキックに、2拍目と4拍目のクラップ。",
+          "tagline": "クラブハウス（四つ打ち）。四つ打ちの上で、2拍目と4拍目を鳴らす。",
+          "innerW": 390,
+          "scrollW": 390,
+          "innerH": 664,
+          "scrollH": 664
+        }
+      },
+      {
+        "event": "pass_sc-club-1",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "counts": {
+            "exact": 6,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 1,
+          "tapsCount": 6,
+          "resPill": "CLEARED",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 6,
+          "feelGains": [
+            0.133,
+            0.133,
+            0.133,
+            0.161,
+            0.10333,
+            0.10333
+          ],
+          "rimCount": 6,
+          "rimMarks": {
+            "two": 3,
+            "four": 3
+          },
+          "rimOpacities": [
+            1
+          ],
+          "audienceAnimCount": 7,
+          "crowdPosesResult": [
+            {
+              "row": "rear",
+              "pose": "both"
+            },
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 260,
+            "minOscRelToCi1": 0,
+            "maxOscRelToEnd": 1.474,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-club-2",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "counts": {
+            "exact": 7,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 1,
+          "tapsCount": 7,
+          "resPill": "CLEARED",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 7,
+          "feelGains": [
+            0.133,
+            0.08536,
+            0.133,
+            0.161,
+            0.10333,
+            0.10333,
+            0.161
+          ],
+          "rimCount": 7,
+          "rimMarks": {
+            "two": 3,
+            "four": 4
+          },
+          "rimOpacities": [
+            1
+          ],
+          "audienceAnimCount": 5,
+          "crowdPosesResult": [
+            {
+              "row": "rear",
+              "pose": "both"
+            },
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 262,
+            "minOscRelToCi1": 0,
+            "maxOscRelToEnd": 1.474,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-club-3",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "counts": {
+            "exact": 14,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 1,
+          "tapsCount": 14,
+          "resPill": "CLEARED",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 14,
+          "feelGains": [
+            0.08536,
+            0.133,
+            0.08536,
+            0.10333,
+            0.161,
+            0.10333,
+            0.10333,
+            0.161,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.161
+          ],
+          "rimCount": 14,
+          "rimMarks": {
+            "two": 3,
+            "four": 11
+          },
+          "rimOpacities": [
+            1
+          ],
+          "audienceAnimCount": 6,
+          "crowdPosesResult": [
+            {
+              "row": "rear",
+              "pose": "both"
+            },
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 276,
+            "minOscRelToCi1": 0,
+            "maxOscRelToEnd": 1.474,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "mid_title_before_sc-club-4",
+        "groups": [
+          {
+            "label": "場面",
+            "tabs": [
+              {
+                "level": "super",
+                "title": "スーパー",
+                "sub": "4 / 4",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": true,
+                "scene": true
+              },
+              {
+                "level": "club",
+                "title": "クラブ",
+                "sub": "3 / 4",
+                "locked": false,
+                "disabled": false,
+                "sel": true,
+                "done": false,
+                "scene": true
+              },
+              {
+                "level": "gyudon",
+                "title": "牛丼屋",
+                "sub": "LOCKED",
+                "locked": true,
+                "disabled": true,
+                "sel": false,
+                "done": false,
+                "scene": true
+              },
+              {
+                "level": "cafe",
+                "title": "カフェ",
+                "sub": "LOCKED",
+                "locked": true,
+                "disabled": true,
+                "sel": false,
+                "done": false,
+                "scene": true
+              }
+            ]
+          },
+          {
+            "label": "練習",
+            "tabs": [
+              {
+                "level": "beginner",
+                "title": "BEG",
+                "sub": "0 / 6",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              },
+              {
+                "level": "intermediate",
+                "title": "INT",
+                "sub": "0 / 6",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              },
+              {
+                "level": "advanced",
+                "title": "ADV",
+                "sub": "0 / 6",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              },
+              {
+                "level": "extreme",
+                "title": "EXT",
+                "sub": "0 / 6",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              },
+              {
+                "level": "song",
+                "title": "SONG",
+                "sub": "0 / 1",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "pass_sc-club-4",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "counts": {
+            "exact": 38,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 1,
+          "tapsCount": 38,
+          "resPill": "CLEARED",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "次の章：牛丼屋の路地裏　換気口から漏れる lo-fi",
+          "resNextNoteHidden": false,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 38,
+          "feelGains": [
+            0.08536,
+            0.08536,
+            0.08536,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.161,
+            0.161
+          ],
+          "rimCount": 38,
+          "rimMarks": {
+            "two": 3,
+            "four": 35
+          },
+          "rimOpacities": [
+            1
+          ],
+          "audienceAnimCount": 10,
+          "crowdPosesResult": [
+            {
+              "row": "rear",
+              "pose": "both"
+            },
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 468,
+            "minOscRelToCi1": 0,
+            "maxOscRelToEnd": 1.474,
+            "coversListenAndPlay": true
+          }
+        },
+        "replayCheck": {
+          "oscCount": 252,
+          "hitsCount": 38,
+          "isPlaying": true
+        }
+      },
+      {
+        "event": "title_after_unlock_gyudon",
+        "titleState": {
+          "venue": "gyudon",
+          "sceneChapter": true,
+          "groups": [
+            {
+              "label": "場面",
+              "tabs": [
+                {
+                  "level": "super",
+                  "title": "スーパー",
+                  "sub": "4 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": true,
+                  "scene": true
+                },
+                {
+                  "level": "club",
+                  "title": "クラブ",
+                  "sub": "4 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": true,
+                  "scene": true
+                },
+                {
+                  "level": "gyudon",
+                  "title": "牛丼屋",
+                  "sub": "0 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": true,
+                  "done": false,
+                  "scene": true
+                },
+                {
+                  "level": "cafe",
+                  "title": "カフェ",
+                  "sub": "LOCKED",
+                  "locked": true,
+                  "disabled": true,
+                  "sel": false,
+                  "done": false,
+                  "scene": true
+                }
+              ]
+            },
+            {
+              "label": "練習",
+              "tabs": [
+                {
+                  "level": "beginner",
+                  "title": "BEG",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false,
+                  "scene": false
+                },
+                {
+                  "level": "intermediate",
+                  "title": "INT",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false,
+                  "scene": false
+                },
+                {
+                  "level": "advanced",
+                  "title": "ADV",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false,
+                  "scene": false
+                },
+                {
+                  "level": "extreme",
+                  "title": "EXT",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false,
+                  "scene": false
+                },
+                {
+                  "level": "song",
+                  "title": "SONG",
+                  "sub": "0 / 1",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false,
+                  "scene": false
+                }
+              ]
+            }
+          ],
+          "pills": [
+            {
+              "num": "01",
+              "bars": "2 B",
+              "sel": true,
+              "cleared": false
+            },
+            {
+              "num": "02",
+              "bars": "2 B",
+              "sel": false,
+              "cleared": false
+            },
+            {
+              "num": "03",
+              "bars": "4 B",
+              "sel": false,
+              "cleared": false
+            },
+            {
+              "num": "04",
+              "bars": "4 B",
+              "sel": false,
+              "cleared": false
+            }
+          ],
+          "band1": "牛丼屋 01  /  2 B  /  84 BPMLATE NIGHT",
+          "band2": [
+            "ACCENT",
+            "GHOST",
+            "TRIPLET"
+          ],
+          "band3": "後ろノリ。急がない。",
+          "tagline": "牛丼屋の路地裏換気口から漏れる lo-fi。ハネた後ろノリで、ゆっくり。",
+          "innerW": 390,
+          "scrollW": 390,
+          "innerH": 664,
+          "scrollH": 664
+        }
+      },
+      {
+        "event": "pass_sc-gyudon-1",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "counts": {
+            "exact": 7,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.7,
+          "tapsCount": 7,
+          "resPill": "CLEARED",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 7,
+          "feelGains": [
+            0.133,
+            0.02618,
+            0.133,
+            0.161,
+            0.10333,
+            0.161,
+            0.03169
+          ],
+          "rimCount": 7,
+          "rimMarks": {
+            "two": 3,
+            "four": 4
+          },
+          "rimOpacities": [
+            1,
+            0.6
+          ],
+          "audienceAnimCount": 5,
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 236,
+            "minOscRelToCi1": 0,
+            "maxOscRelToEnd": 1.685,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-gyudon-2",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "counts": {
+            "exact": 9,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.7,
+          "tapsCount": 9,
+          "resPill": "CLEARED",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 9,
+          "feelGains": [
+            0.133,
+            0.02618,
+            0.02618,
+            0.161,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161
+          ],
+          "rimCount": 9,
+          "rimMarks": {
+            "two": 3,
+            "four": 6
+          },
+          "rimOpacities": [
+            1,
+            0.6
+          ],
+          "audienceAnimCount": 5,
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 240,
+            "minOscRelToCi1": 0,
+            "maxOscRelToEnd": 1.685,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-gyudon-3",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "counts": {
+            "exact": 19,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.7,
+          "tapsCount": 20,
+          "resPill": "CLEARED",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 19,
+          "feelGains": [
+            0.133,
+            0.02618,
+            0.133,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161,
+            0.161,
+            0.10333,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161,
+            0.03169,
+            0.161
+          ],
+          "rimCount": 19,
+          "rimMarks": {
+            "two": 3,
+            "four": 16
+          },
+          "rimOpacities": [
+            1,
+            0.6
+          ],
+          "audienceAnimCount": 9,
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 390,
+            "minOscRelToCi1": 0,
+            "maxOscRelToEnd": 1.685,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "mid_title_before_sc-gyudon-4",
+        "groups": [
+          {
+            "label": "場面",
+            "tabs": [
+              {
+                "level": "super",
+                "title": "スーパー",
+                "sub": "4 / 4",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": true,
+                "scene": true
+              },
+              {
+                "level": "club",
+                "title": "クラブ",
+                "sub": "4 / 4",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": true,
+                "scene": true
+              },
+              {
+                "level": "gyudon",
+                "title": "牛丼屋",
+                "sub": "3 / 4",
+                "locked": false,
+                "disabled": false,
+                "sel": true,
+                "done": false,
+                "scene": true
+              },
+              {
+                "level": "cafe",
+                "title": "カフェ",
+                "sub": "LOCKED",
+                "locked": true,
+                "disabled": true,
+                "sel": false,
+                "done": false,
+                "scene": true
+              }
+            ]
+          },
+          {
+            "label": "練習",
+            "tabs": [
+              {
+                "level": "beginner",
+                "title": "BEG",
+                "sub": "0 / 6",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              },
+              {
+                "level": "intermediate",
+                "title": "INT",
+                "sub": "0 / 6",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              },
+              {
+                "level": "advanced",
+                "title": "ADV",
+                "sub": "0 / 6",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              },
+              {
+                "level": "extreme",
+                "title": "EXT",
+                "sub": "0 / 6",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              },
+              {
+                "level": "song",
+                "title": "SONG",
+                "sub": "0 / 1",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "pass_sc-gyudon-4",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "counts": {
+            "exact": 20,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.7,
+          "tapsCount": 21,
+          "resPill": "CLEARED",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "次の章：カフェの裏　裏口から漏れるボッサ・ノヴァ",
+          "resNextNoteHidden": false,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 20,
+          "feelGains": [
+            0.133,
+            0.02618,
+            0.02618,
+            0.161,
+            0.03169,
+            0.161,
+            0.10333,
+            0.161,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161,
+            0.161,
+            0.10333,
+            0.03169,
+            0.10333,
+            0.161,
+            0.161,
+            0.161
+          ],
+          "rimCount": 20,
+          "rimMarks": {
+            "two": 3,
+            "four": 17
+          },
+          "rimOpacities": [
+            1,
+            0.6
+          ],
+          "audienceAnimCount": 11,
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 392,
+            "minOscRelToCi1": 0,
+            "maxOscRelToEnd": 1.685,
+            "coversListenAndPlay": true
+          }
+        },
+        "replayCheck": {
+          "oscCount": 200,
+          "hitsCount": 21,
+          "isPlaying": true
+        }
+      },
+      {
+        "event": "title_after_unlock_cafe",
+        "titleState": {
+          "venue": "cafe",
+          "sceneChapter": true,
+          "groups": [
+            {
+              "label": "場面",
+              "tabs": [
+                {
+                  "level": "super",
+                  "title": "スーパー",
+                  "sub": "4 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": true,
+                  "scene": true
+                },
+                {
+                  "level": "club",
+                  "title": "クラブ",
+                  "sub": "4 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": true,
+                  "scene": true
+                },
+                {
+                  "level": "gyudon",
+                  "title": "牛丼屋",
+                  "sub": "4 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": true,
+                  "scene": true
+                },
+                {
+                  "level": "cafe",
+                  "title": "カフェ",
+                  "sub": "0 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": true,
+                  "done": false,
+                  "scene": true
+                }
+              ]
+            },
+            {
+              "label": "練習",
+              "tabs": [
+                {
+                  "level": "beginner",
+                  "title": "BEG",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false,
+                  "scene": false
+                },
+                {
+                  "level": "intermediate",
+                  "title": "INT",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false,
+                  "scene": false
+                },
+                {
+                  "level": "advanced",
+                  "title": "ADV",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false,
+                  "scene": false
+                },
+                {
+                  "level": "extreme",
+                  "title": "EXT",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false,
+                  "scene": false
+                },
+                {
+                  "level": "song",
+                  "title": "SONG",
+                  "sub": "0 / 1",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false,
+                  "scene": false
+                }
+              ]
+            }
+          ],
+          "pills": [
+            {
+              "num": "01",
+              "bars": "2 B",
+              "sel": true,
+              "cleared": false
+            },
+            {
+              "num": "02",
+              "bars": "2 B",
+              "sel": false,
+              "cleared": false
+            },
+            {
+              "num": "03",
+              "bars": "4 B",
+              "sel": false,
+              "cleared": false
+            },
+            {
+              "num": "04",
+              "bars": "4 B",
+              "sel": false,
+              "cleared": false
+            }
+          ],
+          "band1": "カフェ 01  /  2 B  /  124 BPMCLAVE",
+          "band2": [
+            "STRAIGHT"
+          ],
+          "band3": "クラーベ（3-2）。3つと2つ。",
+          "tagline": "カフェの裏裏口から漏れるボッサ・ノヴァ。クラーベのシンコペーションに乗る。",
+          "innerW": 390,
+          "scrollW": 390,
+          "innerH": 664,
+          "scrollH": 664
+        }
+      },
+      {
+        "event": "pass_sc-cafe-1",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "counts": {
+            "exact": 5,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.75,
+          "tapsCount": 5,
+          "resPill": "CLEARED",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 5,
+          "feelGains": [
+            0.08536,
+            0.08536,
+            0.08536,
+            0.10333,
+            0.10333
+          ],
+          "rimCount": 5,
+          "rimMarks": {
+            "two": 3,
+            "four": 2
+          },
+          "rimOpacities": [
+            1
+          ],
+          "audienceAnimCount": 6,
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 378,
+            "minOscRelToCi1": 0,
+            "maxOscRelToEnd": 1.253,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-cafe-2",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "counts": {
+            "exact": 16,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.75,
+          "tapsCount": 16,
+          "resPill": "CLEARED",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 16,
+          "feelGains": [
+            0.133,
+            0.02618,
+            0.02618,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169
+          ],
+          "rimCount": 16,
+          "rimMarks": {
+            "two": 3,
+            "four": 13
+          },
+          "rimOpacities": [
+            1,
+            0.6
+          ],
+          "audienceAnimCount": 5,
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 400,
+            "minOscRelToCi1": 0,
+            "maxOscRelToEnd": 1.253,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-cafe-3",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "counts": {
+            "exact": 21,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.75,
+          "tapsCount": 21,
+          "resPill": "CLEARED",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 21,
+          "feelGains": [
+            0.133,
+            0.02618,
+            0.02618,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333
+          ],
+          "rimCount": 21,
+          "rimMarks": {
+            "two": 3,
+            "four": 18
+          },
+          "rimOpacities": [
+            1,
+            0.6
+          ],
+          "audienceAnimCount": 13,
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 616,
+            "minOscRelToCi1": 0,
+            "maxOscRelToEnd": 1.253,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "mid_title_before_sc-cafe-4",
+        "groups": [
+          {
+            "label": "場面",
+            "tabs": [
+              {
+                "level": "super",
+                "title": "スーパー",
+                "sub": "4 / 4",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": true,
+                "scene": true
+              },
+              {
+                "level": "club",
+                "title": "クラブ",
+                "sub": "4 / 4",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": true,
+                "scene": true
+              },
+              {
+                "level": "gyudon",
+                "title": "牛丼屋",
+                "sub": "4 / 4",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": true,
+                "scene": true
+              },
+              {
+                "level": "cafe",
+                "title": "カフェ",
+                "sub": "3 / 4",
+                "locked": false,
+                "disabled": false,
+                "sel": true,
+                "done": false,
+                "scene": true
+              }
+            ]
+          },
+          {
+            "label": "練習",
+            "tabs": [
+              {
+                "level": "beginner",
+                "title": "BEG",
+                "sub": "0 / 6",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              },
+              {
+                "level": "intermediate",
+                "title": "INT",
+                "sub": "0 / 6",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              },
+              {
+                "level": "advanced",
+                "title": "ADV",
+                "sub": "0 / 6",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              },
+              {
+                "level": "extreme",
+                "title": "EXT",
+                "sub": "0 / 6",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              },
+              {
+                "level": "song",
+                "title": "SONG",
+                "sub": "0 / 1",
+                "locked": false,
+                "disabled": false,
+                "sel": false,
+                "done": false,
+                "scene": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "event": "pass_sc-cafe-4",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "counts": {
+            "exact": 33,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.75,
+          "tapsCount": 33,
+          "resPill": "CLEARED",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": true,
+          "feelSoundsCount": 33,
+          "feelGains": [
+            0.133,
+            0.02618,
+            0.02618,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.03169,
+            0.161,
+            0.03169,
+            0.10333,
+            0.03169,
+            0.10333,
+            0.03169,
+            0.161
+          ],
+          "rimCount": 33,
+          "rimMarks": {
+            "two": 3,
+            "four": 30
+          },
+          "rimOpacities": [
+            1,
+            0.6
+          ],
+          "audienceAnimCount": 12,
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 640,
+            "minOscRelToCi1": 0,
+            "maxOscRelToEnd": 1.253,
+            "coversListenAndPlay": true
+          }
+        },
+        "replayCheck": {
+          "oscCount": 326,
+          "hitsCount": 33,
+          "isPlaying": true
+        }
+      }
+    ],
+    "pageErrors": []
+  },
+  "matrix": [
+    {
+      "chapter": "super",
+      "id": "sc-super-1",
+      "name": "AISLE BEAT",
+      "bpm": 112,
+      "bars": 2,
+      "units": 6,
+      "profile": "normal",
+      "seed": 12001,
+      "score": 96,
+      "passed": true,
+      "counts": {
+        "exact": 6,
+        "off": 0,
+        "miss": 0,
+        "extra": 1
+      },
+      "heat": 0.76,
+      "feelSoundsCount": 6,
+      "minGain": 0.02618,
+      "maxGain": 0.161,
+      "rimCount": 6,
+      "rimMarks": {
+        "two": 4,
+        "four": 2
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 4,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 340,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.655,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "super",
+      "id": "sc-super-1",
+      "name": "AISLE BEAT",
+      "bpm": 112,
+      "bars": 2,
+      "units": 6,
+      "profile": "skilled",
+      "seed": 12501,
+      "score": 91,
+      "passed": true,
+      "counts": {
+        "exact": 5,
+        "off": 1,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.66,
+      "feelSoundsCount": 6,
+      "minGain": 0.02618,
+      "maxGain": 0.161,
+      "rimCount": 6,
+      "rimMarks": {
+        "late": 1,
+        "two": 3,
+        "four": 2
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 4,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 340,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.655,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "super",
+      "id": "sc-super-2",
+      "name": "CITY POCKET",
+      "bpm": 112,
+      "bars": 2,
+      "units": 12,
+      "profile": "normal",
+      "seed": 12011,
+      "score": 96,
+      "passed": true,
+      "counts": {
+        "exact": 12,
+        "off": 0,
+        "miss": 0,
+        "extra": 1
+      },
+      "heat": 0.76,
+      "feelSoundsCount": 12,
+      "minGain": 0.02618,
+      "maxGain": 0.161,
+      "rimCount": 12,
+      "rimMarks": {
+        "two": 6,
+        "four": 6
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 5,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 352,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.655,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "super",
+      "id": "sc-super-2",
+      "name": "CITY POCKET",
+      "bpm": 112,
+      "bars": 2,
+      "units": 12,
+      "profile": "skilled",
+      "seed": 12511,
+      "score": 95,
+      "passed": true,
+      "counts": {
+        "exact": 11,
+        "off": 1,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.72,
+      "feelSoundsCount": 12,
+      "minGain": 0.02618,
+      "maxGain": 0.161,
+      "rimCount": 12,
+      "rimMarks": {
+        "late": 1,
+        "two": 3,
+        "four": 8
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 4,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 352,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.655,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "super",
+      "id": "sc-super-3",
+      "name": "TIME SALE",
+      "bpm": 112,
+      "bars": 4,
+      "units": 18,
+      "profile": "normal",
+      "seed": 12021,
+      "score": 97,
+      "passed": true,
+      "counts": {
+        "exact": 17,
+        "off": 1,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.74,
+      "feelSoundsCount": 18,
+      "minGain": 0.02618,
+      "maxGain": 0.161,
+      "rimCount": 18,
+      "rimMarks": {
+        "two": 6,
+        "late": 1,
+        "four": 11
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 9,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 556,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.655,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "super",
+      "id": "sc-super-3",
+      "name": "TIME SALE",
+      "bpm": 112,
+      "bars": 4,
+      "units": 18,
+      "profile": "skilled",
+      "seed": 12521,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 18,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.8,
+      "feelSoundsCount": 18,
+      "minGain": 0.02618,
+      "maxGain": 0.161,
+      "rimCount": 18,
+      "rimMarks": {
+        "two": 3,
+        "four": 15
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 10,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 556,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.655,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "super",
+      "id": "sc-super-4",
+      "name": "CHECKOUT",
+      "bpm": 112,
+      "bars": 4,
+      "units": 22,
+      "profile": "normal",
+      "seed": 12031,
+      "score": 89,
+      "passed": true,
+      "counts": {
+        "exact": 18,
+        "off": 4,
+        "miss": 0,
+        "extra": 1
+      },
+      "heat": 0.571,
+      "feelSoundsCount": 22,
+      "minGain": 0.01033,
+      "maxGain": 0.161,
+      "rimCount": 22,
+      "rimMarks": {
+        "two": 13,
+        "late": 4,
+        "four": 5
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 9,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 564,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.655,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "super",
+      "id": "sc-super-4",
+      "name": "CHECKOUT",
+      "bpm": 112,
+      "bars": 4,
+      "units": 22,
+      "profile": "skilled",
+      "seed": 12531,
+      "score": 95,
+      "passed": true,
+      "counts": {
+        "exact": 20,
+        "off": 2,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.702,
+      "feelSoundsCount": 22,
+      "minGain": 0.02618,
+      "maxGain": 0.161,
+      "rimCount": 22,
+      "rimMarks": {
+        "late": 2,
+        "two": 3,
+        "four": 17
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 10,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 564,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.655,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "club",
+      "id": "sc-club-1",
+      "name": "FOUR ON THE FLOOR",
+      "bpm": 124,
+      "bars": 2,
+      "units": 6,
+      "profile": "normal",
+      "seed": 12101,
+      "score": 75,
+      "passed": true,
+      "counts": {
+        "exact": 3,
+        "off": 3,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.475,
+      "feelSoundsCount": 6,
+      "minGain": 0.03369,
+      "maxGain": 0.133,
+      "rimCount": 6,
+      "rimMarks": {
+        "two": 3,
+        "late": 3
+      },
+      "rimOpacities": [
+        1
+      ],
+      "audienceAnimCount": 6,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 260,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.474,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "club",
+      "id": "sc-club-1",
+      "name": "FOUR ON THE FLOOR",
+      "bpm": 124,
+      "bars": 2,
+      "units": 6,
+      "profile": "skilled",
+      "seed": 12601,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 6,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 1,
+      "feelSoundsCount": 6,
+      "minGain": 0.10333,
+      "maxGain": 0.161,
+      "rimCount": 6,
+      "rimMarks": {
+        "two": 3,
+        "four": 3
+      },
+      "rimOpacities": [
+        1
+      ],
+      "audienceAnimCount": 6,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 260,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.474,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "club",
+      "id": "sc-club-2",
+      "name": "PICKUP CLAP",
+      "bpm": 124,
+      "bars": 2,
+      "units": 7,
+      "profile": "normal",
+      "seed": 12111,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 7,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 1,
+      "feelSoundsCount": 7,
+      "minGain": 0.08536,
+      "maxGain": 0.161,
+      "rimCount": 7,
+      "rimMarks": {
+        "two": 3,
+        "four": 4
+      },
+      "rimOpacities": [
+        1
+      ],
+      "audienceAnimCount": 5,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 262,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.474,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "club",
+      "id": "sc-club-2",
+      "name": "PICKUP CLAP",
+      "bpm": 124,
+      "bars": 2,
+      "units": 7,
+      "profile": "skilled",
+      "seed": 12611,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 7,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 1,
+      "feelSoundsCount": 7,
+      "minGain": 0.08536,
+      "maxGain": 0.161,
+      "rimCount": 7,
+      "rimMarks": {
+        "two": 3,
+        "four": 4
+      },
+      "rimOpacities": [
+        1
+      ],
+      "audienceAnimCount": 5,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 262,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.474,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "club",
+      "id": "sc-club-3",
+      "name": "OFFBEAT",
+      "bpm": 124,
+      "bars": 2,
+      "units": 14,
+      "profile": "normal",
+      "seed": 12121,
+      "score": 92,
+      "passed": true,
+      "counts": {
+        "exact": 12,
+        "off": 2,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.821,
+      "feelSoundsCount": 14,
+      "minGain": 0.03369,
+      "maxGain": 0.161,
+      "rimCount": 14,
+      "rimMarks": {
+        "two": 6,
+        "four": 6,
+        "late": 2
+      },
+      "rimOpacities": [
+        1
+      ],
+      "audienceAnimCount": 6,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 276,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.474,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "club",
+      "id": "sc-club-3",
+      "name": "OFFBEAT",
+      "bpm": 124,
+      "bars": 2,
+      "units": 14,
+      "profile": "skilled",
+      "seed": 12621,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 14,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 1,
+      "feelSoundsCount": 14,
+      "minGain": 0.08536,
+      "maxGain": 0.161,
+      "rimCount": 14,
+      "rimMarks": {
+        "two": 3,
+        "four": 11
+      },
+      "rimOpacities": [
+        1
+      ],
+      "audienceAnimCount": 6,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 276,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.474,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "club",
+      "id": "sc-club-4",
+      "name": "BUILD UP",
+      "bpm": 124,
+      "bars": 4,
+      "units": 38,
+      "profile": "normal",
+      "seed": 12131,
+      "score": 91,
+      "passed": true,
+      "counts": {
+        "exact": 33,
+        "off": 5,
+        "miss": 0,
+        "extra": 2
+      },
+      "heat": 0.775,
+      "feelSoundsCount": 38,
+      "minGain": 0.03369,
+      "maxGain": 0.133,
+      "rimCount": 38,
+      "rimMarks": {
+        "two": 16,
+        "late": 4,
+        "four": 17,
+        "early": 1
+      },
+      "rimOpacities": [
+        1
+      ],
+      "audienceAnimCount": 10,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 468,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.474,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "club",
+      "id": "sc-club-4",
+      "name": "BUILD UP",
+      "bpm": 124,
+      "bars": 4,
+      "units": 38,
+      "profile": "skilled",
+      "seed": 12631,
+      "score": 98,
+      "passed": true,
+      "counts": {
+        "exact": 37,
+        "off": 1,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.964,
+      "feelSoundsCount": 38,
+      "minGain": 0.03369,
+      "maxGain": 0.161,
+      "rimCount": 38,
+      "rimMarks": {
+        "two": 6,
+        "four": 31,
+        "late": 1
+      },
+      "rimOpacities": [
+        1
+      ],
+      "audienceAnimCount": 11,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 468,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.474,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "gyudon",
+      "id": "sc-gyudon-1",
+      "name": "LATE NIGHT",
+      "bpm": 84,
+      "bars": 2,
+      "units": 7,
+      "profile": "normal",
+      "seed": 12201,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 7,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.7,
+      "feelSoundsCount": 7,
+      "minGain": 0.02618,
+      "maxGain": 0.161,
+      "rimCount": 7,
+      "rimMarks": {
+        "two": 3,
+        "four": 4
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 5,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 236,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.685,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "gyudon",
+      "id": "sc-gyudon-1",
+      "name": "LATE NIGHT",
+      "bpm": 84,
+      "bars": 2,
+      "units": 7,
+      "profile": "skilled",
+      "seed": 12701,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 7,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.7,
+      "feelSoundsCount": 7,
+      "minGain": 0.02618,
+      "maxGain": 0.161,
+      "rimCount": 7,
+      "rimMarks": {
+        "two": 3,
+        "four": 4
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 5,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 236,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.685,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "gyudon",
+      "id": "sc-gyudon-2",
+      "name": "DUSTY GHOST",
+      "bpm": 84,
+      "bars": 2,
+      "units": 9,
+      "profile": "normal",
+      "seed": 12211,
+      "score": 94,
+      "passed": true,
+      "counts": {
+        "exact": 8,
+        "off": 1,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.612,
+      "feelSoundsCount": 9,
+      "minGain": 0.02618,
+      "maxGain": 0.161,
+      "rimCount": 9,
+      "rimMarks": {
+        "two": 6,
+        "four": 2,
+        "late": 1
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 5,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 240,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.685,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "gyudon",
+      "id": "sc-gyudon-2",
+      "name": "DUSTY GHOST",
+      "bpm": 84,
+      "bars": 2,
+      "units": 9,
+      "profile": "skilled",
+      "seed": 12711,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 9,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.7,
+      "feelSoundsCount": 9,
+      "minGain": 0.02618,
+      "maxGain": 0.161,
+      "rimCount": 9,
+      "rimMarks": {
+        "two": 3,
+        "four": 6
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 5,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 240,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.685,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "gyudon",
+      "id": "sc-gyudon-3",
+      "name": "VENT FAN",
+      "bpm": 84,
+      "bars": 4,
+      "units": 19,
+      "profile": "normal",
+      "seed": 12221,
+      "score": 82,
+      "passed": true,
+      "counts": {
+        "exact": 13,
+        "off": 6,
+        "miss": 0,
+        "extra": 1
+      },
+      "heat": 0.368,
+      "feelSoundsCount": 19,
+      "minGain": 0.01033,
+      "maxGain": 0.161,
+      "rimCount": 19,
+      "rimMarks": {
+        "late": 6,
+        "two": 11,
+        "four": 2
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 3,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 390,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.685,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "gyudon",
+      "id": "sc-gyudon-3",
+      "name": "VENT FAN",
+      "bpm": 84,
+      "bars": 4,
+      "units": 19,
+      "profile": "skilled",
+      "seed": 12721,
+      "score": 97,
+      "passed": true,
+      "counts": {
+        "exact": 18,
+        "off": 1,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.65,
+      "feelSoundsCount": 19,
+      "minGain": 0.01033,
+      "maxGain": 0.161,
+      "rimCount": 19,
+      "rimMarks": {
+        "two": 6,
+        "late": 1,
+        "four": 12
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 9,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 390,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.685,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "gyudon",
+      "id": "sc-gyudon-4",
+      "name": "LAST ORDER",
+      "bpm": 84,
+      "bars": 4,
+      "units": 20,
+      "profile": "normal",
+      "seed": 12231,
+      "score": 85,
+      "passed": true,
+      "counts": {
+        "exact": 14,
+        "off": 6,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.416,
+      "feelSoundsCount": 20,
+      "minGain": 0.01033,
+      "maxGain": 0.161,
+      "rimCount": 20,
+      "rimMarks": {
+        "two": 9,
+        "late": 6,
+        "four": 5
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 1,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 392,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.685,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "gyudon",
+      "id": "sc-gyudon-4",
+      "name": "LAST ORDER",
+      "bpm": 84,
+      "bars": 4,
+      "units": 20,
+      "profile": "skilled",
+      "seed": 12731,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 20,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.7,
+      "feelSoundsCount": 20,
+      "minGain": 0.02618,
+      "maxGain": 0.161,
+      "rimCount": 20,
+      "rimMarks": {
+        "two": 3,
+        "four": 17
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 11,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 392,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.685,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "cafe",
+      "id": "sc-cafe-1",
+      "name": "CLAVE",
+      "bpm": 124,
+      "bars": 2,
+      "units": 5,
+      "profile": "normal",
+      "seed": 12301,
+      "score": 80,
+      "passed": true,
+      "counts": {
+        "exact": 3,
+        "off": 2,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.443,
+      "feelSoundsCount": 5,
+      "minGain": 0.03369,
+      "maxGain": 0.08536,
+      "rimCount": 5,
+      "rimMarks": {
+        "late": 2,
+        "two": 3
+      },
+      "rimOpacities": [
+        1
+      ],
+      "audienceAnimCount": 4,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 378,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.253,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "cafe",
+      "id": "sc-cafe-1",
+      "name": "CLAVE",
+      "bpm": 124,
+      "bars": 2,
+      "units": 5,
+      "profile": "skilled",
+      "seed": 12801,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 5,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.75,
+      "feelSoundsCount": 5,
+      "minGain": 0.08536,
+      "maxGain": 0.10333,
+      "rimCount": 5,
+      "rimMarks": {
+        "two": 3,
+        "four": 2
+      },
+      "rimOpacities": [
+        1
+      ],
+      "audienceAnimCount": 6,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 378,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.253,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "cafe",
+      "id": "sc-cafe-2",
+      "name": "BOSSA GHOST",
+      "bpm": 124,
+      "bars": 2,
+      "units": 16,
+      "profile": "normal",
+      "seed": 12311,
+      "score": 90,
+      "passed": true,
+      "counts": {
+        "exact": 13,
+        "off": 3,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.567,
+      "feelSoundsCount": 16,
+      "minGain": 0.01033,
+      "maxGain": 0.161,
+      "rimCount": 16,
+      "rimMarks": {
+        "late": 2,
+        "two": 8,
+        "four": 5,
+        "early": 1
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 5,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 400,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.253,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "cafe",
+      "id": "sc-cafe-2",
+      "name": "BOSSA GHOST",
+      "bpm": 124,
+      "bars": 2,
+      "units": 16,
+      "profile": "skilled",
+      "seed": 12811,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 16,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.75,
+      "feelSoundsCount": 16,
+      "minGain": 0.02618,
+      "maxGain": 0.161,
+      "rimCount": 16,
+      "rimMarks": {
+        "two": 3,
+        "four": 13
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 6,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 400,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.253,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "cafe",
+      "id": "sc-cafe-3",
+      "name": "BACK DOOR",
+      "bpm": 124,
+      "bars": 4,
+      "units": 21,
+      "profile": "normal",
+      "seed": 12321,
+      "score": 81,
+      "passed": true,
+      "counts": {
+        "exact": 14,
+        "off": 7,
+        "miss": 0,
+        "extra": 1
+      },
+      "heat": 0.38,
+      "feelSoundsCount": 21,
+      "minGain": 0.01033,
+      "maxGain": 0.161,
+      "rimCount": 21,
+      "rimMarks": {
+        "late": 7,
+        "two": 11,
+        "four": 3
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 8,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 616,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.253,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "cafe",
+      "id": "sc-cafe-3",
+      "name": "BACK DOOR",
+      "bpm": 124,
+      "bars": 4,
+      "units": 21,
+      "profile": "skilled",
+      "seed": 12821,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 21,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.75,
+      "feelSoundsCount": 21,
+      "minGain": 0.02618,
+      "maxGain": 0.161,
+      "rimCount": 21,
+      "rimMarks": {
+        "two": 3,
+        "four": 18
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 13,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 616,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.253,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "cafe",
+      "id": "sc-cafe-4",
+      "name": "LAST CUP",
+      "bpm": 124,
+      "bars": 4,
+      "units": 33,
+      "profile": "normal",
+      "seed": 12331,
+      "score": 92,
+      "passed": true,
+      "counts": {
+        "exact": 28,
+        "off": 5,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.597,
+      "feelSoundsCount": 33,
+      "minGain": 0.01033,
+      "maxGain": 0.161,
+      "rimCount": 33,
+      "rimMarks": {
+        "two": 12,
+        "four": 16,
+        "late": 5
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 11,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 640,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.253,
+        "coversListenAndPlay": true
+      }
+    },
+    {
+      "chapter": "cafe",
+      "id": "sc-cafe-4",
+      "name": "LAST CUP",
+      "bpm": 124,
+      "bars": 4,
+      "units": 33,
+      "profile": "skilled",
+      "seed": 12831,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 33,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.75,
+      "feelSoundsCount": 33,
+      "minGain": 0.02618,
+      "maxGain": 0.161,
+      "rimCount": 33,
+      "rimMarks": {
+        "two": 3,
+        "four": 30
+      },
+      "rimOpacities": [
+        1,
+        0.6
+      ],
+      "audienceAnimCount": 12,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 640,
+        "minOscRelToCi1": 0,
+        "maxOscRelToEnd": 1.253,
+        "coversListenAndPlay": true
+      }
+    }
+  ],
+  "layoutChecks": [
+    {
+      "tag": "390x844_title_super",
+      "venue": "super",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            }
+          ]
+        }
+      ],
+      "pills": [
+        {
+          "num": "01",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "02",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "03",
+          "bars": "4 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "04",
+          "bars": "4 B",
+          "sel": true,
+          "cleared": true
+        }
+      ],
+      "band1": "スーパー 04  /  4 B  /  112 BPMCHECKOUT",
+      "band2": [
+        "ACCENT",
+        "GHOST"
+      ],
+      "band3": "レジ前で、キメて終わる。",
+      "tagline": "スーパーの試打コーナー",
+      "innerW": 390,
+      "scrollW": 390,
+      "innerH": 844,
+      "scrollH": 844
+    },
+    {
+      "tag": "390x844_play_super",
+      "innerW": 390,
+      "innerH": 844,
+      "scrollW": 390,
+      "scrollH": 844,
+      "pad": {
+        "x": 36.72,
+        "y": 400.72,
+        "w": 316.55,
+        "h": 316.55,
+        "bottom": 717.27
+      },
+      "lane": {
+        "x": 16,
+        "y": 120,
+        "w": 358,
+        "h": 104,
+        "bottom": 224
+      },
+      "minimap": {
+        "x": 16,
+        "y": 248,
+        "w": 358,
+        "h": 40,
+        "bottom": 288
+      },
+      "sceneStrip": {
+        "x": 0,
+        "y": 295,
+        "w": 390,
+        "h": 103,
+        "bottom": 398
+      },
+      "performer": {
+        "x": 16,
+        "y": 296,
+        "w": 96,
+        "h": 96,
+        "bottom": 392
+      },
+      "audience": {
+        "x": 278,
+        "y": 294.38,
+        "w": 96,
+        "h": 96,
+        "bottom": 390.38
+      },
+      "crowdPoses": [
+        {
+          "row": "front",
+          "pose": "cheer"
+        }
+      ],
+      "rimMark": "four",
+      "rimOpacity": "0.944084"
+    },
+    {
+      "tag": "390x844_title_club",
+      "venue": "club",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            }
+          ]
+        }
+      ],
+      "pills": [
+        {
+          "num": "01",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "02",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "03",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "04",
+          "bars": "4 B",
+          "sel": true,
+          "cleared": true
+        }
+      ],
+      "band1": "クラブ 04  /  4 B  /  124 BPMBUILD UP",
+      "band2": [
+        "ACCENT",
+        "TRIPLET",
+        "32ND"
+      ],
+      "band3": "ドロップの前のビルドアップ。だんだん細かく、最後に着地。",
+      "tagline": "クラブ",
+      "innerW": 390,
+      "scrollW": 390,
+      "innerH": 844,
+      "scrollH": 844
+    },
+    {
+      "tag": "390x844_play_club",
+      "innerW": 390,
+      "innerH": 844,
+      "scrollW": 390,
+      "scrollH": 844,
+      "pad": {
+        "x": 36.72,
+        "y": 400.72,
+        "w": 316.55,
+        "h": 316.55,
+        "bottom": 717.27
+      },
+      "lane": {
+        "x": 16,
+        "y": 120,
+        "w": 358,
+        "h": 104,
+        "bottom": 224
+      },
+      "minimap": {
+        "x": 16,
+        "y": 248,
+        "w": 358,
+        "h": 40,
+        "bottom": 288
+      },
+      "sceneStrip": {
+        "x": 0,
+        "y": 295,
+        "w": 390,
+        "h": 103,
+        "bottom": 398
+      },
+      "performer": {
+        "x": 16,
+        "y": 296,
+        "w": 96,
+        "h": 96,
+        "bottom": 392
+      },
+      "audience": {
+        "x": 278,
+        "y": 296,
+        "w": 96,
+        "h": 96,
+        "bottom": 392
+      },
+      "crowdPoses": [
+        {
+          "row": "rear",
+          "pose": "cheer"
+        },
+        {
+          "row": "front",
+          "pose": "both"
+        }
+      ],
+      "rimMark": "four",
+      "rimOpacity": "0.944697"
+    },
+    {
+      "tag": "390x844_title_gyudon",
+      "venue": "gyudon",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            }
+          ]
+        }
+      ],
+      "pills": [
+        {
+          "num": "01",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "02",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "03",
+          "bars": "4 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "04",
+          "bars": "4 B",
+          "sel": true,
+          "cleared": true
+        }
+      ],
+      "band1": "牛丼屋 04  /  4 B  /  84 BPMLAST ORDER",
+      "band2": [
+        "ACCENT",
+        "GHOST",
+        "TRIPLET",
+        "FLAM"
+      ],
+      "band3": "ラストオーダー。3連で転がして締める。",
+      "tagline": "牛丼屋の路地裏",
+      "innerW": 390,
+      "scrollW": 390,
+      "innerH": 844,
+      "scrollH": 844
+    },
+    {
+      "tag": "390x844_play_gyudon",
+      "innerW": 390,
+      "innerH": 844,
+      "scrollW": 390,
+      "scrollH": 844,
+      "pad": {
+        "x": 36.72,
+        "y": 400.72,
+        "w": 316.55,
+        "h": 316.55,
+        "bottom": 717.27
+      },
+      "lane": {
+        "x": 16,
+        "y": 120,
+        "w": 358,
+        "h": 104,
+        "bottom": 224
+      },
+      "minimap": {
+        "x": 16,
+        "y": 248,
+        "w": 358,
+        "h": 40,
+        "bottom": 288
+      },
+      "sceneStrip": {
+        "x": 0,
+        "y": 295,
+        "w": 390,
+        "h": 103,
+        "bottom": 398
+      },
+      "performer": {
+        "x": 16,
+        "y": 296,
+        "w": 96,
+        "h": 96,
+        "bottom": 392
+      },
+      "audience": {
+        "x": 278,
+        "y": 294.72,
+        "w": 96,
+        "h": 96,
+        "bottom": 390.72
+      },
+      "crowdPoses": [
+        {
+          "row": "front",
+          "pose": "cheer"
+        }
+      ],
+      "rimMark": "four",
+      "rimOpacity": "0.747599"
+    },
+    {
+      "tag": "390x844_title_cafe",
+      "venue": "cafe",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false,
+              "scene": true
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            }
+          ]
+        }
+      ],
+      "pills": [
+        {
+          "num": "01",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "02",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "03",
+          "bars": "4 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "04",
+          "bars": "4 B",
+          "sel": true,
+          "cleared": false
+        }
+      ],
+      "band1": "カフェ 04  /  4 B  /  124 BPMLAST CUP",
+      "band2": [
+        "ACCENT",
+        "GHOST"
+      ],
+      "band3": "閉店前の一杯。クラーベから16分で締める。",
+      "tagline": "カフェの裏",
+      "innerW": 390,
+      "scrollW": 390,
+      "innerH": 844,
+      "scrollH": 844
+    },
+    {
+      "tag": "390x844_play_cafe",
+      "innerW": 390,
+      "innerH": 844,
+      "scrollW": 390,
+      "scrollH": 844,
+      "pad": {
+        "x": 36.72,
+        "y": 400.72,
+        "w": 316.55,
+        "h": 316.55,
+        "bottom": 717.27
+      },
+      "lane": {
+        "x": 16,
+        "y": 120,
+        "w": 358,
+        "h": 104,
+        "bottom": 224
+      },
+      "minimap": {
+        "x": 16,
+        "y": 248,
+        "w": 358,
+        "h": 40,
+        "bottom": 288
+      },
+      "sceneStrip": {
+        "x": 0,
+        "y": 295,
+        "w": 390,
+        "h": 103,
+        "bottom": 398
+      },
+      "performer": {
+        "x": 16,
+        "y": 296,
+        "w": 96,
+        "h": 96,
+        "bottom": 392
+      },
+      "audience": {
+        "x": 278,
+        "y": 296,
+        "w": 96,
+        "h": 96,
+        "bottom": 392
+      },
+      "crowdPoses": [
+        {
+          "row": "front",
+          "pose": "cheer"
+        }
+      ],
+      "rimMark": "four",
+      "rimOpacity": "0.6"
+    },
+    {
+      "tag": "320x568_title_super",
+      "venue": "super",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            }
+          ]
+        }
+      ],
+      "pills": [
+        {
+          "num": "01",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "02",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "03",
+          "bars": "4 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "04",
+          "bars": "4 B",
+          "sel": true,
+          "cleared": true
+        }
+      ],
+      "band1": "スーパー 04  /  4 B  /  112 BPMCHECKOUT",
+      "band2": [
+        "ACCENT",
+        "GHOST"
+      ],
+      "band3": "レジ前で、キメて終わる。",
+      "tagline": "スーパーの試打コーナー",
+      "innerW": 320,
+      "scrollW": 320,
+      "innerH": 568,
+      "scrollH": 568
+    },
+    {
+      "tag": "320x568_play_super",
+      "innerW": 320,
+      "innerH": 568,
+      "scrollW": 320,
+      "scrollH": 568,
+      "pad": {
+        "x": 32.67,
+        "y": 287.67,
+        "w": 254.64,
+        "h": 254.64,
+        "bottom": 542.31
+      },
+      "lane": {
+        "x": 16,
+        "y": 108,
+        "w": 288,
+        "h": 104,
+        "bottom": 212
+      },
+      "minimap": {
+        "x": 16,
+        "y": 236,
+        "w": 288,
+        "h": 40,
+        "bottom": 276
+      },
+      "sceneStrip": {
+        "x": 0,
+        "y": 277,
+        "w": 320,
+        "h": 63,
+        "bottom": 340
+      },
+      "performer": {
+        "x": 5,
+        "y": 278,
+        "w": 54,
+        "h": 54,
+        "bottom": 332
+      },
+      "audience": {
+        "x": 261,
+        "y": 276.38,
+        "w": 54,
+        "h": 54,
+        "bottom": 330.38
+      },
+      "crowdPoses": [
+        {
+          "row": "front",
+          "pose": "cheer"
+        }
+      ],
+      "rimMark": "four",
+      "rimOpacity": "1"
+    },
+    {
+      "tag": "320x568_title_club",
+      "venue": "club",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            }
+          ]
+        }
+      ],
+      "pills": [
+        {
+          "num": "01",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "02",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "03",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "04",
+          "bars": "4 B",
+          "sel": true,
+          "cleared": true
+        }
+      ],
+      "band1": "クラブ 04  /  4 B  /  124 BPMBUILD UP",
+      "band2": [
+        "ACCENT",
+        "TRIPLET",
+        "32ND"
+      ],
+      "band3": "ドロップの前のビルドアップ。だんだん細かく、最後に着地。",
+      "tagline": "クラブ",
+      "innerW": 320,
+      "scrollW": 320,
+      "innerH": 568,
+      "scrollH": 568
+    },
+    {
+      "tag": "320x568_play_club",
+      "innerW": 320,
+      "innerH": 568,
+      "scrollW": 320,
+      "scrollH": 568,
+      "pad": {
+        "x": 32.67,
+        "y": 287.67,
+        "w": 254.64,
+        "h": 254.64,
+        "bottom": 542.31
+      },
+      "lane": {
+        "x": 16,
+        "y": 108,
+        "w": 288,
+        "h": 104,
+        "bottom": 212
+      },
+      "minimap": {
+        "x": 16,
+        "y": 236,
+        "w": 288,
+        "h": 40,
+        "bottom": 276
+      },
+      "sceneStrip": {
+        "x": 0,
+        "y": 277,
+        "w": 320,
+        "h": 63,
+        "bottom": 340
+      },
+      "performer": {
+        "x": 5,
+        "y": 278,
+        "w": 54,
+        "h": 54,
+        "bottom": 332
+      },
+      "audience": {
+        "x": 261,
+        "y": 278,
+        "w": 54,
+        "h": 54,
+        "bottom": 332
+      },
+      "crowdPoses": [
+        {
+          "row": "rear",
+          "pose": "cheer"
+        },
+        {
+          "row": "front",
+          "pose": "both"
+        }
+      ],
+      "rimMark": "four",
+      "rimOpacity": "1"
+    },
+    {
+      "tag": "320x568_title_gyudon",
+      "venue": "gyudon",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            }
+          ]
+        }
+      ],
+      "pills": [
+        {
+          "num": "01",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "02",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "03",
+          "bars": "4 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "04",
+          "bars": "4 B",
+          "sel": true,
+          "cleared": true
+        }
+      ],
+      "band1": "牛丼屋 04  /  4 B  /  84 BPMLAST ORDER",
+      "band2": [
+        "ACCENT",
+        "GHOST",
+        "TRIPLET",
+        "FLAM"
+      ],
+      "band3": "ラストオーダー。3連で転がして締める。",
+      "tagline": "牛丼屋の路地裏",
+      "innerW": 320,
+      "scrollW": 320,
+      "innerH": 568,
+      "scrollH": 568
+    },
+    {
+      "tag": "320x568_play_gyudon",
+      "innerW": 320,
+      "innerH": 568,
+      "scrollW": 320,
+      "scrollH": 568,
+      "pad": {
+        "x": 32.67,
+        "y": 287.67,
+        "w": 254.64,
+        "h": 254.64,
+        "bottom": 542.31
+      },
+      "lane": {
+        "x": 16,
+        "y": 108,
+        "w": 288,
+        "h": 104,
+        "bottom": 212
+      },
+      "minimap": {
+        "x": 16,
+        "y": 236,
+        "w": 288,
+        "h": 40,
+        "bottom": 276
+      },
+      "sceneStrip": {
+        "x": 0,
+        "y": 277,
+        "w": 320,
+        "h": 63,
+        "bottom": 340
+      },
+      "performer": {
+        "x": 5,
+        "y": 278,
+        "w": 54,
+        "h": 54,
+        "bottom": 332
+      },
+      "audience": {
+        "x": 261,
+        "y": 277.04,
+        "w": 54,
+        "h": 54,
+        "bottom": 331.04
+      },
+      "crowdPoses": [
+        {
+          "row": "front",
+          "pose": "cheer"
+        }
+      ],
+      "rimMark": "four",
+      "rimOpacity": "0.945053"
+    },
+    {
+      "tag": "320x568_title_cafe",
+      "venue": "cafe",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false,
+              "scene": true
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            }
+          ]
+        }
+      ],
+      "pills": [
+        {
+          "num": "01",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "02",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "03",
+          "bars": "4 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "04",
+          "bars": "4 B",
+          "sel": true,
+          "cleared": false
+        }
+      ],
+      "band1": "カフェ 04  /  4 B  /  124 BPMLAST CUP",
+      "band2": [
+        "ACCENT",
+        "GHOST"
+      ],
+      "band3": "閉店前の一杯。クラーベから16分で締める。",
+      "tagline": "カフェの裏",
+      "innerW": 320,
+      "scrollW": 320,
+      "innerH": 568,
+      "scrollH": 568
+    },
+    {
+      "tag": "320x568_play_cafe",
+      "innerW": 320,
+      "innerH": 568,
+      "scrollW": 320,
+      "scrollH": 568,
+      "pad": {
+        "x": 32.67,
+        "y": 287.67,
+        "w": 254.64,
+        "h": 254.64,
+        "bottom": 542.31
+      },
+      "lane": {
+        "x": 16,
+        "y": 108,
+        "w": 288,
+        "h": 104,
+        "bottom": 212
+      },
+      "minimap": {
+        "x": 16,
+        "y": 236,
+        "w": 288,
+        "h": 40,
+        "bottom": 276
+      },
+      "sceneStrip": {
+        "x": 0,
+        "y": 277,
+        "w": 320,
+        "h": 63,
+        "bottom": 340
+      },
+      "performer": {
+        "x": 5,
+        "y": 278,
+        "w": 54,
+        "h": 54,
+        "bottom": 332
+      },
+      "audience": {
+        "x": 261,
+        "y": 278,
+        "w": 54,
+        "h": 54,
+        "bottom": 332
+      },
+      "crowdPoses": [
+        {
+          "row": "front",
+          "pose": "cheer"
+        }
+      ],
+      "rimMark": "four",
+      "rimOpacity": "0.566369"
+    },
+    {
+      "tag": "320x480_title_super",
+      "venue": "super",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            }
+          ]
+        }
+      ],
+      "pills": [
+        {
+          "num": "01",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "02",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "03",
+          "bars": "4 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "04",
+          "bars": "4 B",
+          "sel": true,
+          "cleared": true
+        }
+      ],
+      "band1": "スーパー 04  /  4 B  /  112 BPMCHECKOUT",
+      "band2": [
+        "ACCENT",
+        "GHOST"
+      ],
+      "band3": "レジ前で、キメて終わる。",
+      "tagline": "スーパーの試打コーナー",
+      "innerW": 320,
+      "scrollW": 320,
+      "innerH": 480,
+      "scrollH": 480
+    },
+    {
+      "tag": "320x480_play_super",
+      "innerW": 320,
+      "innerH": 480,
+      "scrollW": 320,
+      "scrollH": 480,
+      "pad": {
+        "x": 67,
+        "y": 274,
+        "w": 186,
+        "h": 186,
+        "bottom": 460
+      },
+      "lane": {
+        "x": 16,
+        "y": 100,
+        "w": 288,
+        "h": 104,
+        "bottom": 204
+      },
+      "minimap": {
+        "x": 16,
+        "y": 228,
+        "w": 288,
+        "h": 40,
+        "bottom": 268
+      },
+      "sceneStrip": {
+        "x": 0,
+        "y": 269,
+        "w": 320,
+        "h": 65,
+        "bottom": 334
+      },
+      "performer": {
+        "x": 6,
+        "y": 270,
+        "w": 64,
+        "h": 64,
+        "bottom": 334
+      },
+      "audience": {
+        "x": 250,
+        "y": 268.72,
+        "w": 64,
+        "h": 64,
+        "bottom": 332.72
+      },
+      "crowdPoses": [
+        {
+          "row": "front",
+          "pose": "cheer"
+        }
+      ],
+      "rimMark": "four",
+      "rimOpacity": "1"
+    },
+    {
+      "tag": "320x480_title_club",
+      "venue": "club",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            }
+          ]
+        }
+      ],
+      "pills": [
+        {
+          "num": "01",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "02",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "03",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "04",
+          "bars": "4 B",
+          "sel": true,
+          "cleared": true
+        }
+      ],
+      "band1": "クラブ 04  /  4 B  /  124 BPMBUILD UP",
+      "band2": [
+        "ACCENT",
+        "TRIPLET",
+        "32ND"
+      ],
+      "band3": "ドロップの前のビルドアップ。だんだん細かく、最後に着地。",
+      "tagline": "クラブ",
+      "innerW": 320,
+      "scrollW": 320,
+      "innerH": 480,
+      "scrollH": 480
+    },
+    {
+      "tag": "320x480_play_club",
+      "innerW": 320,
+      "innerH": 480,
+      "scrollW": 320,
+      "scrollH": 480,
+      "pad": {
+        "x": 67,
+        "y": 274,
+        "w": 186,
+        "h": 186,
+        "bottom": 460
+      },
+      "lane": {
+        "x": 16,
+        "y": 100,
+        "w": 288,
+        "h": 104,
+        "bottom": 204
+      },
+      "minimap": {
+        "x": 16,
+        "y": 228,
+        "w": 288,
+        "h": 40,
+        "bottom": 268
+      },
+      "sceneStrip": {
+        "x": 0,
+        "y": 269,
+        "w": 320,
+        "h": 65,
+        "bottom": 334
+      },
+      "performer": {
+        "x": 6,
+        "y": 270,
+        "w": 64,
+        "h": 64,
+        "bottom": 334
+      },
+      "audience": {
+        "x": 250,
+        "y": 270,
+        "w": 64,
+        "h": 64,
+        "bottom": 334
+      },
+      "crowdPoses": [
+        {
+          "row": "rear",
+          "pose": "cheer"
+        },
+        {
+          "row": "front",
+          "pose": "both"
+        }
+      ],
+      "rimMark": "four",
+      "rimOpacity": "0.944157"
+    },
+    {
+      "tag": "320x480_title_gyudon",
+      "venue": "gyudon",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            }
+          ]
+        }
+      ],
+      "pills": [
+        {
+          "num": "01",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "02",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "03",
+          "bars": "4 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "04",
+          "bars": "4 B",
+          "sel": true,
+          "cleared": true
+        }
+      ],
+      "band1": "牛丼屋 04  /  4 B  /  84 BPMLAST ORDER",
+      "band2": [
+        "ACCENT",
+        "GHOST",
+        "TRIPLET",
+        "FLAM"
+      ],
+      "band3": "ラストオーダー。3連で転がして締める。",
+      "tagline": "牛丼屋の路地裏",
+      "innerW": 320,
+      "scrollW": 320,
+      "innerH": 480,
+      "scrollH": 480
+    },
+    {
+      "tag": "320x480_play_gyudon",
+      "innerW": 320,
+      "innerH": 480,
+      "scrollW": 320,
+      "scrollH": 480,
+      "pad": {
+        "x": 67,
+        "y": 274,
+        "w": 186,
+        "h": 186,
+        "bottom": 460
+      },
+      "lane": {
+        "x": 16,
+        "y": 100,
+        "w": 288,
+        "h": 104,
+        "bottom": 204
+      },
+      "minimap": {
+        "x": 16,
+        "y": 228,
+        "w": 288,
+        "h": 40,
+        "bottom": 268
+      },
+      "sceneStrip": {
+        "x": 0,
+        "y": 269,
+        "w": 320,
+        "h": 65,
+        "bottom": 334
+      },
+      "performer": {
+        "x": 6,
+        "y": 270,
+        "w": 64,
+        "h": 64,
+        "bottom": 334
+      },
+      "audience": {
+        "x": 250,
+        "y": 268.72,
+        "w": 64,
+        "h": 64,
+        "bottom": 332.72
+      },
+      "crowdPoses": [
+        {
+          "row": "front",
+          "pose": "cheer"
+        }
+      ],
+      "rimMark": "four",
+      "rimOpacity": "0.944599"
+    },
+    {
+      "tag": "320x480_title_cafe",
+      "venue": "cafe",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": true
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false,
+              "scene": true
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false,
+              "scene": false
+            }
+          ]
+        }
+      ],
+      "pills": [
+        {
+          "num": "01",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "02",
+          "bars": "2 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "03",
+          "bars": "4 B",
+          "sel": false,
+          "cleared": false
+        },
+        {
+          "num": "04",
+          "bars": "4 B",
+          "sel": true,
+          "cleared": false
+        }
+      ],
+      "band1": "カフェ 04  /  4 B  /  124 BPMLAST CUP",
+      "band2": [
+        "ACCENT",
+        "GHOST"
+      ],
+      "band3": "閉店前の一杯。クラーベから16分で締める。",
+      "tagline": "カフェの裏",
+      "innerW": 320,
+      "scrollW": 320,
+      "innerH": 480,
+      "scrollH": 480
+    },
+    {
+      "tag": "320x480_play_cafe",
+      "innerW": 320,
+      "innerH": 480,
+      "scrollW": 320,
+      "scrollH": 480,
+      "pad": {
+        "x": 67,
+        "y": 274,
+        "w": 186,
+        "h": 186,
+        "bottom": 460
+      },
+      "lane": {
+        "x": 16,
+        "y": 100,
+        "w": 288,
+        "h": 104,
+        "bottom": 204
+      },
+      "minimap": {
+        "x": 16,
+        "y": 228,
+        "w": 288,
+        "h": 40,
+        "bottom": 268
+      },
+      "sceneStrip": {
+        "x": 0,
+        "y": 269,
+        "w": 320,
+        "h": 65,
+        "bottom": 334
+      },
+      "performer": {
+        "x": 6,
+        "y": 270,
+        "w": 64,
+        "h": 64,
+        "bottom": 334
+      },
+      "audience": {
+        "x": 250,
+        "y": 270,
+        "w": 64,
+        "h": 64,
+        "bottom": 334
+      },
+      "crowdPoses": [
+        {
+          "row": "front",
+          "pose": "cheer"
+        }
+      ],
+      "rimMark": "four",
+      "rimOpacity": "0.566848"
+    }
+  ],
+  "fxPins": {
+    "exactFour": [
+      {
+        "el": "rim",
+        "mark": "four",
+        "op": "0.518218",
+        "inset": "15.625px"
+      },
+      {
+        "el": "impact ghost",
+        "op": "0.738752"
+      },
+      {
+        "el": "impact verdict",
+        "op": "0.78"
+      }
+    ],
+    "earlyGroove": [
+      {
+        "el": "rim",
+        "mark": "early",
+        "op": "0.863697",
+        "inset": "0px"
+      },
+      {
+        "el": "impact accent",
+        "op": "1"
+      },
+      {
+        "el": "impact verdict",
+        "op": "1"
+      }
+    ],
+    "lateGroove": [
+      {
+        "el": "rim",
+        "mark": "late",
+        "op": "0.863697",
+        "inset": "0px"
+      },
+      {
+        "el": "impact accent",
+        "op": "1"
+      },
+      {
+        "el": "impact verdict",
+        "op": "1"
+      }
+    ]
+  },
+  "rmCheck": {
+    "score": 100,
+    "audienceKeys": [
+      {
+        "filter": "brightness(1.22)"
+      },
+      {
+        "filter": "brightness(1)"
+      }
+    ],
+    "layout": {
+      "innerW": 320,
+      "innerH": 480,
+      "scrollW": 320,
+      "scrollH": 480,
+      "pad": {
+        "x": 67,
+        "y": 274,
+        "w": 186,
+        "h": 186,
+        "bottom": 460
+      },
+      "lane": {
+        "x": 16,
+        "y": 100,
+        "w": 288,
+        "h": 104,
+        "bottom": 204
+      },
+      "minimap": {
+        "x": 16,
+        "y": 228,
+        "w": 288,
+        "h": 40,
+        "bottom": 268
+      },
+      "sceneStrip": {
+        "x": 0,
+        "y": 269,
+        "w": 320,
+        "h": 65,
+        "bottom": 334
+      },
+      "performer": {
+        "x": 6,
+        "y": 270,
+        "w": 64,
+        "h": 64,
+        "bottom": 334
+      },
+      "audience": {
+        "x": 250,
+        "y": 270,
+        "w": 64,
+        "h": 64,
+        "bottom": 334
+      },
+      "crowdPoses": [
+        {
+          "row": "front",
+          "pose": "cheer"
+        }
+      ],
+      "rimMark": "four",
+      "rimOpacity": "0.739334"
+    }
+  },
+  "existingResults": [
+    {
+      "name": "FIRST HIT",
+      "level": "beginner",
+      "song": false,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 6,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "hasBgmObj": false,
+      "songPlays": 0
+    },
+    {
+      "name": "GHOST FUNK",
+      "level": "intermediate",
+      "song": false,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 21,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "hasBgmObj": false,
+      "songPlays": 0
+    },
+    {
+      "name": "TRIPLET ROLL",
+      "level": "advanced",
+      "song": false,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 14,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "hasBgmObj": false,
+      "songPlays": 0
+    },
+    {
+      "name": "THE GAUNTLET",
+      "level": "extreme",
+      "song": false,
+      "score": 99,
+      "passed": true,
+      "counts": {
+        "exact": 111,
+        "off": 1,
+        "miss": 0,
+        "extra": 0
+      },
+      "hasBgmObj": false,
+      "songPlays": 0
+    },
+    {
+      "name": "SHINING STAR",
+      "level": "song",
+      "song": true,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 64,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "hasBgmObj": false,
+      "songPlays": 1
+    }
+  ],
+  "pageErrors": []
+}
