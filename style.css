@@ -148,6 +148,14 @@ canvas.minimap.hide { visibility: hidden; }
   clip-path: polygon(10% 0, 80% 0, 50% 48%); filter: drop-shadow(0 1px 2px #552519); }
 .impact.beat { inset: -5px; border: 2px solid #f3c79d; box-shadow: 0 0 13px 3px #f6a36f80; }
 .impact.idle { inset: 11px; border: 1px dashed var(--muted); }
+/* EXACT は対角のリム、OFF は早遅の側だけ。中央の文字と譜面には重ねない。 */
+.rim-response { position: absolute; inset: 5%; pointer-events: none; opacity: 0; border-radius: 50%;
+  background: repeating-conic-gradient(from -48deg, #fff4c6 0 8deg, transparent 8deg 11deg, #fff4c6 11deg 15deg, transparent 15deg var(--spacing, 180deg));
+  -webkit-mask-image: radial-gradient(closest-side, transparent 94%, black 95% 99%, transparent);
+  mask-image: radial-gradient(closest-side, transparent 94%, black 95% 99%, transparent); }
+.rim-response[data-mark="four"] { --spacing: 90deg; }
+.rim-response[data-mark="early"] { background: conic-gradient(from 254deg, var(--off) 0 32deg, transparent 32deg); }
+.rim-response[data-mark="late"] { background: conic-gradient(from 74deg, var(--off) 0 32deg, transparent 32deg); }
 .impact.verdict { inset: auto auto 66%; border: 1px solid currentColor; border-radius: 2px;
   padding: 3px 7px; color: var(--text); background: #171918; font: 700 12px/1.2 var(--mono); }
 .verdict[data-judge="exact"] { color: var(--exact); }
