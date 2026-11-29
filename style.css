@@ -30,8 +30,9 @@ button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
 .btn:active:not(:disabled) { transform: translateY(1px); filter: brightness(1.08); }
 
 /* タイトル */
-.level-tabs { flex: none; display: grid; grid-template-columns: minmax(44px,1fr) minmax(72px,1.35fr) minmax(56px,1.08fr) minmax(48px,1fr) minmax(44px,.8fr);
-  gap: 3px; margin-bottom: 8px; }
+.level-tabs { flex: none; display: grid; gap: 4px; margin-bottom: 6px; }
+.level-group { display: grid; grid-auto-flow: column; grid-template-columns: 18px; grid-auto-columns: minmax(0,1fr); gap: 3px; }
+.group-label { align-self: center; justify-self: start; writing-mode: vertical-rl; font: 700 11px/1 var(--mono); letter-spacing: .08em; color: var(--muted); }
 .level-tab { position: relative; min-height: 48px; border: 1px solid var(--beat); border-radius: 2px; background: var(--surface);
   display: grid; place-content: center; gap: 2px; }
 .level-tab::after { content: ""; position: absolute; inset: auto 3px 3px; height: 2px;
@@ -43,6 +44,17 @@ button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
 .level-tab.sel small { color: var(--bg); }
 .level-tab.done:not(.sel) small { color: var(--exact); }
 .level-tab[data-level="song"]:not(.sel) { border-style: double; border-width: 3px; }
+.level-tab.scene { --chapter-ink: #9dcbb2; border-top: 3px solid var(--chapter-ink); }
+.level-tab[data-level="club"] { --chapter-ink: #c5a5ff; }
+.level-tab[data-level="gyudon"] { --chapter-ink: #f0a26f; }
+.level-tab[data-level="cafe"] { --chapter-ink: #d9ce83; }
+.level-tab.scene.sel { background: var(--chapter-ink); border-color: var(--chapter-ink); box-shadow: none; }
+.level-tab.scene.locked { background: var(--recessed); border-top-color: var(--beat); color: var(--muted); cursor: default; }
+.level-tab.scene.locked::after { display: none; }
+.level-tab.scene.locked small { font-size: 9px; }
+.level-tab.scene.locked small::before { content: ""; display: inline-block; width: 7px; height: 8px; margin-right: 3px;
+  background: linear-gradient(currentColor,currentColor) bottom / 7px 5px no-repeat; border: 1px solid; border-radius: 4px 4px 1px 1px; }
+.level-group .level-tab { min-height: 44px; }
 .stage-pills { flex: none; display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; }
 .pill-btn.final b { border-color: var(--accent); }
 .pill-btn { height: 44px; display: flex; flex-direction: column; align-items: center; gap: 2px; }
@@ -300,6 +312,10 @@ canvas.minimap.result { height: 44px; }
 #introGo { flex: none; }
 #intro button:focus-visible { outline-color: var(--bg); }
 
+#app[data-venue="super"] { --room: url('assets/scenes/super.webp'); }
+#app[data-venue="club"] { --room: url('assets/scenes/club.webp'); }
+#app[data-venue="gyudon"] { --focus: 39%; --room: url('assets/scenes/gyudon.webp'); }
+#app[data-venue="cafe"] { --focus: 67%; --room: url('assets/scenes/cafe.webp'); }
 #app[data-venue="beginner"] { --room: url('assets/story/beginner.webp'); }
 #app[data-venue="intermediate"] { --room: url('assets/story/intermediate.webp'); }
 #app[data-venue="advanced"] { --room: url('assets/story/advanced.webp'); }
@@ -364,4 +380,32 @@ canvas.minimap.result { height: 44px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .scene-strip:is([data-event="clear"], [data-event="final-clear"]) .audience { animation: none; }
+}
+
+/* 章の選択では一枚絵に広さを渡し、場面名と長い入りを別の行で読めるようにする。 */
+.scene-chapter .logo { display: flex; gap: .12em; font-size: clamp(24px, 5vh, 42px); margin: 8px 0; }
+.scene-chapter .logo br, .scene-chapter .snare-art::after, .scene-chapter .tagline::after { display: none; }
+.scene-chapter .snare-art { background-position: center var(--focus, 50%); }
+.scene-chapter .tagline { display: grid; gap: 3px; font-size: clamp(19px, 5.8vw, 26px); }
+.scene-chapter .venue-entry { line-height: 1.3; }
+.scene-chapter .scene-strip { background: linear-gradient(90deg, #17191969, transparent 32% 62%, #191818a6), var(--room) center var(--focus, 50%) / cover; }
+.scene-chapter .scene-performer { filter: drop-shadow(1px 1px 0 #211b17); }
+.scene-chapter .stage-pills { grid-template-columns: repeat(4, minmax(0,1fr)); }
+@media (max-height: 610px) {
+  /* SONG のピルは1個。曲の帯と横に並べ、二段のタブの下にもジャケットを残す。 */
+  #title.active:has(.level-tab[data-level="song"].sel) { display: grid;
+    grid-template-columns: 44px minmax(0,1fr); grid-template-rows: auto auto auto minmax(24px,1fr) auto; column-gap: 6px; }
+  #title:where(:has(.level-tab[data-level="song"].sel)) > * { grid-column: 1 / -1; }
+  #title .stage-pills[data-level="song"] { grid-area: 2 / 1; align-self: center; grid-template-columns: 1fr; }
+  #title .stage-pills[data-level="song"] + .band { grid-area: 2 / 2; margin: 0; }
+  .stage-pills[data-level="song"] ~ .song-panel { margin-block: 3px; }
+  .stage-pills[data-level="song"] ~ #startBtn { height: 48px; }
+  .stage-pills:not([data-level="song"]) ~ .logo { font-size: min(19vw, 10dvh); }
+  .scene-chapter .stage-pills ~ .logo { font-size: 24px; }
+}
+/* 売り場の帯には試食台を寄せて切り出す。スネアは左袖の一台。 */
+#app[data-venue="super"] .scene-strip { background-size: auto, 230% auto; background-position: center, left 52%; }
+@media (max-height: 550px) {
+  .scene-chapter .stage-pills ~ .logo { position: relative; z-index: 1; align-self: flex-start;
+    margin: 3px 0 -22px; padding: 3px 5px; font-size: 20px; line-height: .8; background: var(--bg); }
 }
