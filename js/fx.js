@@ -8,7 +8,7 @@
 //   tap(info)          プレイヤーが叩いた。{ vel, accent, ghost, grace, live, pad, verdict, deltaMs }（live=false は叩けない時間）
 //                      verdict はその場の目安：'exact' | 'off' | 'extra' | 'grace'（確定の判定は結果で出る）。deltaMs は近い本体とのずれ（+ は遅い）
 //   result(info)       結果が出た。{ score, passed, final, allClear, counts }
-import { STAGES, SONGS, PASS_SCORE } from './phrases.js';
+import { LEVELS, STAGES, SONGS, PASS_SCORE } from './phrases.js';
 import { connectFeelAudio, feelTap, resetFeel } from './feel.js';
 import { setVenue, setCrowd, scenePhase, strike, crowdBeat } from './scene.js';
 
@@ -43,7 +43,27 @@ new MutationObserver(() => {
 // タブとピルは選択のたびに一緒に描き直される。
 const pills = document.getElementById('pills');
 new MutationObserver(() => {
-  for (const tab of document.querySelectorAll('.level-tab')) {
+  const tabs = document.getElementById('levels');
+  for (const [selector, label] of [['.scene', '場面'], [':not(.scene)', '練習']]) {
+    const buttons = tabs.querySelectorAll(':scope > .level-tab' + selector);
+    if (!buttons.length) continue;
+    const group = document.createElement('div');
+    group.className = 'level-group';
+    group.setAttribute('role', 'group');
+    group.setAttribute('aria-label', label);
+    const heading = document.createElement('span');
+    heading.className = 'group-label';
+    heading.setAttribute('aria-hidden', 'true');
+    heading.textContent = label;
+    group.append(heading, ...buttons);
+    tabs.append(group);
+  }
+  for (const tab of tabs.querySelectorAll('.level-tab')) {
+    const level = LEVELS.find(item => item.id === tab.dataset.level);
+    if (level) {
+      tab.querySelector('b').textContent = level.short;
+      tab.setAttribute('aria-label', level.label + ' ' + tab.querySelector('small').textContent);
+    }
     const [done, total] = tab.querySelector('small').textContent.split('/').map(Number);
     const progress = total > 0 && Number.isFinite(done) ? 100 * done / total : 0;
     tab.style.setProperty('--progress', progress + '%');
@@ -94,7 +114,8 @@ function renderHits() {
   for (const [name, strength] of pending) {
     const { ms, start, end } = strokes[name];
     const reduced = motion.matches;
-    const opacity = strength * (reduced ? .9 : 1);
+    const ghostVerdict = name === 'verdict' && lastVerdict.ghost;
+    const opacity = strength * (ghostVerdict ? .78 : 1) * (reduced ? .9 : 1);
     const keys = [{ opacity }, { opacity, offset: name === 'verdict' ? .65 : .24 }, { opacity: 0 }];
     if (!reduced && start !== end) {
       keys[0].transform = 'scale(' + start + ')';
@@ -105,11 +126,12 @@ function renderHits() {
       const { verdict, deltaMs } = lastVerdict;
       if (!marks[verdict]) continue;
       layers.verdict.dataset.judge = verdict;
+      layers.verdict.toggleAttribute('data-ghost', ghostVerdict);
       const timing = verdict === 'off' && Number.isFinite(deltaMs) ? (deltaMs < 0 ? ' EARLY' : ' LATE') : '';
       layers.verdict.textContent = marks[verdict] + timing;
     }
     active.set(name, layers[name].animate(keys, {
-      duration: ms, easing: 'ease-out',
+      duration: ghostVerdict ? 240 : ms, easing: 'ease-out',
     }));
   }
   strikePending();

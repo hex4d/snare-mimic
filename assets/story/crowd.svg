@@ -23,6 +23,45 @@
       <path d="m-2-8 5-2 4 3 1 7H-6l1-5z"/>
     </g>
 
+    <symbol id="super" viewBox="0 0 72 64">
+      <g data-row="front" color="#fff2cb" stroke="#293329" stroke-width=".65" stroke-linejoin="round">
+        <use href="#guest-listen" x="18" y="37"/><use href="#guest-listen" transform="translate(51 34) scale(.9)"/>
+        <path fill="#43927b" d="M20 40h21l-3 10H23z"/>
+        <path fill="none" stroke="#fff0ca" stroke-width="1.8" d="m24 40 5-8 6 8m-9 4h10m-9 3h7"/>
+        <path fill="#d9ad56" d="M48 36h10l3 11H47z"/>
+      </g>
+    </symbol>
+    <symbol id="club" viewBox="0 0 72 64">
+      <g data-row="rear" color="#bf99ef">
+        <use href="#guest-listen" transform="translate(12 34) scale(.72)"/>
+        <use href="#guest-listen" transform="translate(37 32) scale(.8)"/>
+        <use href="#guest-listen" transform="translate(59 34) scale(.72)"/>
+      </g>
+      <g data-row="front" color="#ffe0f7" stroke="#281a33" stroke-width=".6">
+        <use href="#guest-listen" transform="translate(23 51) scale(1.05)"/>
+        <use href="#guest-listen" transform="translate(51 50) scale(1.02)"/>
+      </g>
+    </symbol>
+    <symbol id="gyudon" viewBox="0 0 72 64">
+      <g data-row="front" color="#f5d3a2" stroke="#252127" stroke-width=".7" stroke-linejoin="round">
+        <use href="#guest-listen" transform="translate(21 35) scale(1.08)"/>
+        <path fill="#b17852" d="m14 31-3 13h19l-4-12-4 3z"/>
+        <path fill="none" stroke="#f5d3a2" stroke-width="1.9" d="m14 43-2 11m13-11 4 11"/>
+        <use href="#guest-listen" transform="translate(49 39) scale(.85)"/>
+        <path fill="#ae9c88" d="m43 37-1 8 13 1-3-9z"/>
+        <path fill="#c97a48" d="M52 39h10v8H52z"/>
+      </g>
+    </symbol>
+    <symbol id="cafe" viewBox="0 0 72 64">
+      <g data-row="front" color="#fff0ce" stroke="#3a3024" stroke-width=".65" stroke-linejoin="round">
+        <use href="#guest-listen" transform="translate(12 38) scale(.92)"/>
+        <use href="#guest-listen" transform="translate(56 38) scale(.96)"/>
+        <path fill="none" stroke="#d6c69d" stroke-width="2" d="m3 33 3 10h11l1 9m-11-9-2 9m61-19-2 10H53l-2 9m12-9 2 9"/>
+        <path fill="#b08152" d="M18 37q16-3 33 0v3H18zM33 39h3v12h-3z"/>
+        <path fill="#fff5cd" d="M24 30h8l-1 6h-6zm9 1h3v3l-5 1v-2h3v-1h-1z"/>
+      </g>
+    </symbol>
+
     <symbol id="beginner" viewBox="0 0 72 64">
       <g data-row="front" color="#ddcfab" transform="translate(40 36)">
         <path fill="currentColor" stroke="#39342e" stroke-width="1.2" d="M-8 4q0-7 5-9-3-3-2-8l1-3 3-2 5 1 2 3-1 4 2 2-2 1-1 3 4 1 3 3v4z"/>

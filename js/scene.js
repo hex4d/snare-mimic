@@ -1,5 +1,8 @@
 // 奏者と客席は同じ舞台を共有する。結果ではその舞台を結果ヘッダーへ移す。
 import { VENUE_ORDER } from './story.js';
+import { SCENES } from './scenes.js';
+
+const chapters = SCENES.map(scene => scene.id);
 
 const anchor = document.getElementById('scene');
 const strip = document.createElement('div');
@@ -31,7 +34,6 @@ const poses = ['listen', 'sway', 'cheer', 'both'];
 
 function populate() {
   const symbol = defs.querySelector('#' + venue);
-  // 客席の絵がまだない会場（場面＝ジャンルの章）は空にしておく
   cast.replaceChildren(...(symbol ? Array.from(symbol.children, row => row.cloneNode(true)) : []));
   drawCrowd();
 }
@@ -74,7 +76,7 @@ function drawCrowd() {
     if (layer === 'balcony' && pose === 'both' && event !== 'final-clear') pose = 'cheer';
     if (row.dataset.pose === pose) continue;
     row.dataset.pose = pose;
-    for (const person of row.children) person.setAttribute('href', '#guest-' + pose);
+    for (const person of row.querySelectorAll('use[href^="#guest-"]')) person.setAttribute('href', '#guest-' + pose);
   }
 }
 
@@ -82,6 +84,7 @@ export function setVenue(info) {
   song = !!info.song;
   if (venue !== info.venue) {
     venue = info.venue;
+    document.getElementById('app').classList.toggle('scene-chapter', chapters.includes(venue));
     heat = 0;
     event = 'reset';
     if (defs) populate();
@@ -102,10 +105,12 @@ export function scenePhase(phase) {
   performer.dataset.pose = 'idle';
   if (phase === 'result') {
     document.querySelector('.res-head').after(strip);
-    const next = VENUE_ORDER[VENUE_ORDER.indexOf(venue) + 1];
+    const isChapter = chapters.includes(venue);
+    const order = isChapter ? chapters : VENUE_ORDER;
+    const next = order[order.indexOf(venue) + 1];
     if (next) {
       const background = new Image();
-      background.src = new URL('../assets/story/' + next + '.webp', import.meta.url);
+      background.src = new URL('../assets/' + (isChapter ? 'scenes/' : 'story/') + next + '.webp', import.meta.url);
     }
   } else if (strip.parentNode !== anchor) {
     anchor.append(strip);
