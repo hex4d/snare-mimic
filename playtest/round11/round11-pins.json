@@ -1,0 +1,289 @@
+{
+  "firstHitFullBand": {
+    "offTotalDb": -25.31,
+    "softDiffRelDb": -20.36,
+    "fullDiffRelDb": -18.27,
+    "offPeakDb": 2.39,
+    "softPeakDb": 2.67,
+    "fullPeakDb": 2.75
+  },
+  "firstHitPhoneBand": {
+    "offTotalDb": -29.05,
+    "softDiffRelDb": -36.93,
+    "fullDiffRelDb": -34.83
+  },
+  "shotLog": {
+    "off_hit2_two": [
+      {
+        "el": "impact normal",
+        "op": "0.916"
+      },
+      {
+        "el": "impact verdict",
+        "op": "1"
+      }
+    ],
+    "off_hit5_four": [
+      {
+        "el": "impact normal",
+        "op": "0.916"
+      },
+      {
+        "el": "impact verdict",
+        "op": "1"
+      }
+    ],
+    "soft_hit2_two": [
+      {
+        "el": "rim",
+        "mark": "two",
+        "op": "0.475033"
+      },
+      {
+        "el": "impact normal",
+        "op": "0.916"
+      },
+      {
+        "el": "impact verdict",
+        "op": "1"
+      }
+    ],
+    "soft_hit5_four": [
+      {
+        "el": "rim",
+        "mark": "four",
+        "op": "0.475033"
+      },
+      {
+        "el": "impact normal",
+        "op": "0.916"
+      },
+      {
+        "el": "impact verdict",
+        "op": "1"
+      }
+    ],
+    "soft_off_early": [
+      {
+        "el": "rim",
+        "mark": "early",
+        "op": "0.475033"
+      },
+      {
+        "el": "impact normal",
+        "op": "0.916"
+      },
+      {
+        "el": "impact verdict",
+        "op": "1"
+      }
+    ],
+    "soft_off_late": [
+      {
+        "el": "rim",
+        "mark": "late",
+        "op": "0.475033"
+      },
+      {
+        "el": "impact normal",
+        "op": "0.916"
+      },
+      {
+        "el": "impact verdict",
+        "op": "1"
+      }
+    ],
+    "soft_extra": [
+      {
+        "el": "impact normal",
+        "op": "0.886"
+      },
+      {
+        "el": "impact verdict",
+        "op": "1"
+      }
+    ],
+    "soft_gf_ghost": [
+      {
+        "el": "rim",
+        "mark": "two",
+        "op": "0.28502"
+      },
+      {
+        "el": "impact ghost",
+        "op": "0.738752"
+      },
+      {
+        "el": "impact verdict",
+        "op": "1"
+      }
+    ],
+    "soft_gf_accent": [
+      {
+        "el": "rim",
+        "mark": "two",
+        "op": "0.475033"
+      }
+    ],
+    "full_hit2_two": [
+      {
+        "el": "rim",
+        "mark": "two",
+        "op": "0.863697"
+      },
+      {
+        "el": "impact normal",
+        "op": "0.916"
+      },
+      {
+        "el": "impact verdict",
+        "op": "1"
+      }
+    ],
+    "full_hit5_four": [
+      {
+        "el": "rim",
+        "mark": "four",
+        "op": "0.863697"
+      },
+      {
+        "el": "impact normal",
+        "op": "0.916"
+      },
+      {
+        "el": "impact verdict",
+        "op": "1"
+      }
+    ],
+    "full_off_early": [
+      {
+        "el": "rim",
+        "mark": "early",
+        "op": "0.863697"
+      },
+      {
+        "el": "impact normal",
+        "op": "0.916"
+      },
+      {
+        "el": "impact verdict",
+        "op": "1"
+      }
+    ],
+    "full_off_late": [
+      {
+        "el": "rim",
+        "mark": "late",
+        "op": "0.863697"
+      },
+      {
+        "el": "impact normal",
+        "op": "0.916"
+      },
+      {
+        "el": "impact verdict",
+        "op": "1"
+      }
+    ],
+    "full_extra": [
+      {
+        "el": "impact normal",
+        "op": "0.886"
+      },
+      {
+        "el": "impact verdict",
+        "op": "1"
+      }
+    ],
+    "full_gf_ghost": [
+      {
+        "el": "rim",
+        "mark": "two",
+        "op": "0.518218"
+      },
+      {
+        "el": "impact ghost",
+        "op": "0.738752"
+      },
+      {
+        "el": "impact verdict",
+        "op": "1"
+      }
+    ],
+    "full_gf_accent": [
+      {
+        "el": "rim",
+        "mark": "two",
+        "op": "0.863697"
+      },
+      {
+        "el": "impact accent",
+        "op": "1"
+      },
+      {
+        "el": "impact verdict",
+        "op": "1"
+      }
+    ],
+    "rm_soft_four": [
+      {
+        "el": "rim",
+        "mark": "four",
+        "op": "0.342024"
+      },
+      {
+        "el": "impact normal",
+        "op": "0.8244"
+      },
+      {
+        "el": "impact verdict",
+        "op": "0.9"
+      }
+    ],
+    "rm_soft_early": [
+      {
+        "el": "rim",
+        "mark": "early",
+        "op": "0.342024"
+      },
+      {
+        "el": "impact normal",
+        "op": "0.8244"
+      },
+      {
+        "el": "impact verdict",
+        "op": "0.9"
+      }
+    ],
+    "rm_full_four": [
+      {
+        "el": "rim",
+        "mark": "four",
+        "op": "0.621862"
+      },
+      {
+        "el": "impact normal",
+        "op": "0.8244"
+      },
+      {
+        "el": "impact verdict",
+        "op": "0.9"
+      }
+    ],
+    "rm_full_early": [
+      {
+        "el": "rim",
+        "mark": "early",
+        "op": "0.621862"
+      },
+      {
+        "el": "impact normal",
+        "op": "0.8244"
+      },
+      {
+        "el": "impact verdict",
+        "op": "0.9"
+      }
+    ]
+  }
+}
