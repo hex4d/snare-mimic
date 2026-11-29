@@ -1,5 +1,5 @@
 // ナオと客席は同じ舞台を共有する。結果ではその舞台を結果ヘッダーへ移す。
-import { VENUES, VENUE_ORDER } from './story.js';
+import { VENUE_ORDER } from './story.js';
 
 const anchor = document.getElementById('scene');
 const strip = document.createElement('div');
@@ -54,11 +54,10 @@ function loadAudience() {
 
 function drawCrowd() {
   paint = 0;
-  const fraction = heat / VENUES[venue].cap;
   const listening = event === 'listen' || event === 'reset';
   const cleared = event === 'clear' || event === 'final-clear';
   strip.dataset.event = event;
-  audience.style.opacity = listening ? '.72' : String(.72 + .28 * fraction);
+  audience.style.opacity = listening ? '.72' : String(.72 + .28 * heat);
   for (const row of cast.children) {
     const layer = row.dataset.row;
     if (layer === 'feet') {
@@ -66,13 +65,13 @@ function drawCrowd() {
       continue;
     }
     if (venue === 'beginner') {
-      row.style.opacity = !listening && (fraction >= .18 || cleared) ? '1' : '0';
+      row.style.opacity = !listening && (heat >= .18 || cleared) ? '1' : '0';
       continue;
     }
     const delay = layer === 'balcony' ? .35 : layer === 'rear' ? .15 : 0;
-    const level = Math.min(3, Math.max(0, Math.floor((fraction - delay) * 4)));
+    const level = Math.min(3, Math.max(0, Math.floor((heat - delay) * 4)));
     let pose = listening ? 'listen' : poses[level];
-    if (fill && layer === 'front') pose = 'cheer';
+    if (fill && layer === 'front' && pose !== 'both') pose = 'cheer';
     if (cleared) pose = 'both';
     if (layer === 'balcony' && pose === 'both' && event !== 'final-clear') pose = 'cheer';
     if (row.dataset.pose === pose) continue;
@@ -138,7 +137,7 @@ export function crowdBeat(index, reduced) {
       if (!paint) paint = requestAnimationFrame(drawCrowd);
     }
     if (index % 2 === 0) return;
-  } else if (event === 'reset' || event === 'listen' || heat < VENUES[venue].cap * .25) {
+  } else if (event === 'reset' || event === 'listen' || heat < .25) {
     return;
   }
   beatAnimation?.cancel();
