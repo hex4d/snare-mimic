@@ -137,7 +137,7 @@ export function judge(ph, taps, upToMs = Infinity) {
 // 先に使われた音でも、今の打撃のほうが近ければもう一度返す
 // （GET READY の終わりのフライングが1拍目のアクセントを先に使ってしまう、を防ぐ）。
 // ゴーストを返すときの距離の重み（design/AUDIBILITY.md）
-export const GHOST_PICK = 1.6;
+export const GHOST_PICK = 1.35; // 16分（158 BPM で 95 ms）の境目が 54.6 ms ＝早い側の許容幅 55 ms の内側（実プレイ10周目）
 export function pickResponse(hits, consumed, ms, window = 120) {
   const free = (i, d) => !consumed[i] || d < consumed[i];
   let best = -1;

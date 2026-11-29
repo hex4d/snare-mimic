@@ -240,6 +240,7 @@ console.log('round4 cases ok');
   const gi = p.hits.findIndex((h) => h.ghost);
   const a = p.hits[gi + 1];
   assert.equal(pr(p.hits, new Array(p.hits.length).fill(false), a.ms - 50).accent, true);
+  assert.equal(pr(p.hits, new Array(p.hits.length).fill(false), a.ms - 56).ghost, true); // 許容幅の外ではゴーストを返す（判定表示とそろう）
   // ゴーストをねらって叩けばゴーストが返る
   assert.equal(pr(p.hits, new Array(p.hits.length).fill(false), p.hits[gi].ms + 10).ghost, true);
 }
