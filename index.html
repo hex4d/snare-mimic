@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="ja">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
@@ -9,7 +9,15 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div id="app">
+<div id="app" data-venue="beginner">
+
+  <!-- 導入（初回だけ） -->
+  <section id="intro" class="screen">
+    <div class="intro-art"><img src="design/story/intro-delivery.webp" alt="がらんとした搬入口に、スネアがひとつ届いている" decoding="async"></div>
+    <div class="intro-text"><p id="intro1"></p><p id="intro2"></p></div>
+    <button class="btn primary" id="introGo">叩きに行く</button>
+    <button class="intro-skip" id="introSkip">スキップ</button>
+  </section>
 
   <!-- タイトル -->
   <section id="title" class="screen active">
@@ -17,10 +25,11 @@
     <div class="band" id="band">
       <div class="band-1" id="band1"></div>
       <div class="band-2" id="band2"></div>
+      <div class="band-3" id="band3"></div>
     </div>
     <h1 class="logo">SNARE<br><span>MIMIC</span></h1>
     <div class="snare-art"><img src="assets/snare-print.webp" alt="" width="852" height="718" fetchpriority="high"></div>
-    <p class="tagline"><span>Listen. Tap it back.</span></p>
+    <p class="tagline" id="tagline"><span>Listen. Tap it back.</span></p>
     <button class="btn primary" id="startBtn">START</button>
   </section>
 
@@ -38,6 +47,7 @@
     <canvas class="lane" id="lane"></canvas>
     <div class="meta"><span id="metaBar">BAR 1 / 1</span><span><i class="dot" id="beatDot"></i>BPM <b id="metaBpm">120</b></span></div>
     <canvas class="minimap" id="minimap"></canvas>
+    <div class="stage-scene" id="scene" aria-hidden="true"></div>
     <div class="pad-area">
       <button class="pad" id="pad" aria-label="pad">
         <i class="membrane" aria-hidden="true"></i>
@@ -76,6 +86,8 @@
     <div class="list-head"><span>POS</span><span>TYPE</span><span>JUDGE</span><span>DELTA</span></div>
     <div class="list" id="list"></div>
     <div class="totals" id="totals"></div>
+    <div class="res-story" id="resStory" aria-live="polite"></div>
+    <div class="res-next-note" id="resNextNote"></div>
     <div class="actions">
       <button class="btn ghost" id="retryBtn">RETRY</button>
       <button class="btn primary" id="nextBtn">NEXT</button>
