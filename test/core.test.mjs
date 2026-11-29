@@ -226,3 +226,21 @@ console.log('round3 cases ok');
   assert.equal(byName('TRIPLET STORM').bpm, 136);
 }
 console.log('round4 cases ok');
+
+// ---- ゴーストの聞こえ方（design/AUDIBILITY.md）
+{
+  const { SONGS: S2, compile: c2 } = await import('../js/phrases.js');
+  const { pickResponse: pr } = await import('../js/judge.js');
+  const p = c2(S2[0]);
+  // 曲モードのゴーストは 0.42（ほかのステージは 0.3 のまま）
+  assert.ok(p.units.filter((u) => u.ghost).every((u) => u.vel === 0.42));
+  const gf = c2(STAGES.find((s) => s.name === 'GHOST FUNK'));
+  assert.ok(gf.units.filter((u) => u.ghost).every((u) => u.vel === 0.3));
+  // 4拍目のアクセントを 50ms 早く叩いても、ゴーストの小さい音ではなくアクセントが返る
+  const gi = p.hits.findIndex((h) => h.ghost);
+  const a = p.hits[gi + 1];
+  assert.equal(pr(p.hits, new Array(p.hits.length).fill(false), a.ms - 50).accent, true);
+  // ゴーストをねらって叩けばゴーストが返る
+  assert.equal(pr(p.hits, new Array(p.hits.length).fill(false), p.hits[gi].ms + 10).ghost, true);
+}
+console.log('audibility cases ok');

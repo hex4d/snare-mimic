@@ -1,4 +1,6 @@
 // Web Audio でスネアを合成する。サンプルは使わない。
+export const AMP_FLOOR = 0.26;
+export const CRACK_FLOOR = 0.26;
 // 強さ（vel）で音量だけでなく、明るさ・余韻・アタックの鋭さも変える。
 export class Snare {
   constructor() {
@@ -72,7 +74,8 @@ export class Snare {
     const c = this.ctx;
     t = Math.max(t, c.currentTime);
     const v = Math.max(0.05, Math.min(1.15, vel));
-    const amp = Math.pow(v, 1.35);
+    // 小さい音にも下限を設ける（ゴーストがスマホのスピーカーで消えないように。design/AUDIBILITY.md）
+    const amp = AMP_FLOOR + (1 - AMP_FLOOR) * Math.pow(v, 1.35);
 
     // スナッピー（響き線）：ノイズ
     const n = c.createBufferSource();
@@ -116,7 +119,7 @@ export class Snare {
     bp.Q.value = 0.9;
     const kg = c.createGain();
     kg.gain.setValueAtTime(0.0001, t);
-    kg.gain.linearRampToValueAtTime(0.9 * v * v * (accent ? 1.25 : 1), t + 0.0008);
+    kg.gain.linearRampToValueAtTime(0.9 * (CRACK_FLOOR + (1 - CRACK_FLOOR) * v * v) * (accent ? 1.25 : 1), t + 0.0008);
     kg.gain.exponentialRampToValueAtTime(0.0001, t + 0.022);
     k.connect(bp).connect(kg).connect(dest);
     k.start(t, Math.random() * 0.5, 0.04);

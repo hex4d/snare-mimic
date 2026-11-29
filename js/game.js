@@ -280,11 +280,12 @@ function playSong(ph, at, fromSec, toSec) {
   const src = c.createBufferSource();
   src.buffer = a.buffer;
   const g = c.createGain();
-  g.gain.value = 0.85;
+  const vol = ph.gain || 0.85;
+  g.gain.value = vol;
   src.connect(g).connect(c.destination);
   src.start(at, Math.max(0, fromSec));
   const fadeAt = at + (toSec - fromSec);
-  g.gain.setValueAtTime(0.85, fadeAt);
+  g.gain.setValueAtTime(vol, fadeAt);
   g.gain.linearRampToValueAtTime(0.0001, fadeAt + 1.5);
   src.stop(fadeAt + 1.6);
   return { g, src };
