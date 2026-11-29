@@ -110,7 +110,7 @@ function setVenue(ph, i) {
 // ---- 客席の熱量
 function crowd(r, event) {
   const cap = VENUES[venueOf(r.ph)].cap;
-  r.heat = nextHeat(r.heat || 0, event, cap);
+  r.heat = nextHeat(r.heat || 0, event, cap, r.ph.units.length);
   fx.crowd?.({ heat: r.heat, event });
 }
 
@@ -718,7 +718,12 @@ async function leaveIntro() {
 }
 $('introGo').addEventListener('click', leaveIntro);
 $('introSkip').addEventListener('click', leaveIntro);
-if (!storyState.introSeen) { show('intro'); fx.phase('intro', {}); }
+if (!storyState.introSeen) {
+  const img = document.querySelector('.intro-art img');
+  img.src = img.dataset.src;
+  show('intro');
+  fx.phase('intro', {});
+} else show('title');
 if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { if (res) drawResult(); });
 
 // 動作確認用の入口（遊ぶうえでは使わない）

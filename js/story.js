@@ -53,7 +53,8 @@ export function resultStory({ ph, n, passed, firstClear, nextPh }) {
   if (ph.song) return out;
   const v = VENUES[ph.level];
   if (ph.final) {
-    if (passed) { out.line = v.close; out.slip = true; out.next = ENCORE; } else out.line = FINAL_FAIL;
+    // 伝票と締めは初クリアのときだけ。アンコールへの案内は合格のたびに
+    if (passed) { out.next = ENCORE; if (firstClear) { out.line = v.close; out.slip = true; } } else out.line = FINAL_FAIL;
     return out;
   }
   if (!passed) return out;
@@ -77,13 +78,15 @@ export const storyState = {
   setResume(id) { mem.resume = id; persist(); },
 };
 
-// ---- 客席の熱量（0〜cap）。合うと育ち、ずれ・余分・叩き逃しで少し冷める
-export const HEAT = { start: 0.1, exact: 0.05, off: -0.02, extra: -0.04, miss: -0.06 };
-export function nextHeat(heat, event, cap = 1) {
+// ---- 客席の熱量（0〜cap）。合うと育ち、ずれ・余分・叩き逃しで少し冷める。
+// 増減は会場の上限に比例。EXACT の伸びは音の数 units で割り、全部合わせたころに上限の手前まで育つ
+// （短いフレーズでも演奏中に沸き、長いフレーズでも序盤で頭打ちにならない）
+export const HEAT = { start: 0.1, fill: 0.9, off: -0.02, extra: -0.04, miss: -0.06 };
+export function nextHeat(heat, event, cap = 1, units = 18) {
   if (event === 'reset') return HEAT.start * cap;
   if (event === 'clear' || event === 'final-clear') return cap;
   if (event === 'fail' || event === 'final-fail') return heat * 0.5;
-  const d = HEAT[event];
+  const d = event === 'exact' ? HEAT.fill / Math.max(1, units) : HEAT[event];
   if (d == null) return heat;
-  return Math.max(0, Math.min(cap, heat + d * (d > 0 ? cap : 1)));
+  return Math.max(0, Math.min(cap, heat + d * cap));
 }
