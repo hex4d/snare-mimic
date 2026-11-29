@@ -1,0 +1,7428 @@
+{
+  "timestamp": "2026-11-29T17:10:34.290Z",
+  "progression": {
+    "initialSuperTitle": {
+      "venue": "super",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "LOCKED",
+              "locked": true,
+              "disabled": true,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "LOCKED",
+              "locked": true,
+              "disabled": true,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "LOCKED",
+              "locked": true,
+              "disabled": true,
+              "sel": false,
+              "done": false
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            }
+          ]
+        }
+      ],
+      "band1": "スーパー 01  /  2 B  /  112 BPMAISLE BEAT",
+      "band2": [
+        "BACKBEAT",
+        "GHOST"
+      ],
+      "band3": "店内 BGM の2拍目と4拍目に、そっと乗る。",
+      "taglineText": "スーパーの試打コーナー店内 BGM 風のシティポップ。試食コーナーのとなりに、スネアが一台。",
+      "entryPhrases": [
+        {
+          "text": "店内 BGM 風のシティポップ。",
+          "lineCount": 1,
+          "rect": {
+            "x": 16,
+            "y": 548.5,
+            "w": 194,
+            "h": 18.3,
+            "right": 210,
+            "bottom": 566.8
+          }
+        },
+        {
+          "text": "試食コーナーのとなりに、スネアが一台。",
+          "lineCount": 1,
+          "rect": {
+            "x": 16,
+            "y": 566.8,
+            "w": 266,
+            "h": 18.3,
+            "right": 282,
+            "bottom": 585
+          }
+        }
+      ],
+      "logoRect": {
+        "x": 16,
+        "y": 254.1,
+        "w": 358,
+        "h": 25.9,
+        "right": 374,
+        "bottom": 280
+      },
+      "pillsRect": {
+        "x": 16,
+        "y": 106,
+        "w": 358,
+        "h": 44,
+        "right": 374,
+        "bottom": 150
+      },
+      "artRect": {
+        "x": 0,
+        "y": 288,
+        "w": 390,
+        "h": 225.9,
+        "right": 390,
+        "bottom": 513.9
+      },
+      "taglineRect": {
+        "x": 16,
+        "y": 522.9,
+        "w": 358,
+        "h": 62.1,
+        "right": 374,
+        "bottom": 585
+      },
+      "logoOverlapsArt": false,
+      "logoOverlapsPills": false,
+      "innerW": 390,
+      "scrollW": 390,
+      "innerH": 664,
+      "scrollH": 664
+    },
+    "sceneTagsObserved": {
+      "sc-super-1": {
+        "band1": "スーパー 01  /  2 B  /  112 BPMAISLE BEAT",
+        "band2": [
+          "BACKBEAT",
+          "GHOST"
+        ],
+        "band3": "店内 BGM の2拍目と4拍目に、そっと乗る。"
+      },
+      "sc-super-2": {
+        "band1": "スーパー 02  /  2 B  /  112 BPMCITY POCKET",
+        "band2": [
+          "GHOST",
+          "16TH"
+        ],
+        "band3": "1拍目は抜いて、バックビートの前後だけ小さく。"
+      },
+      "sc-super-3": {
+        "band1": "スーパー 03  /  4 B  /  112 BPMTIME SALE",
+        "band2": [
+          "GHOST",
+          "FILL"
+        ],
+        "band3": "タイムセールの放送のあいだも、乱れずに。"
+      },
+      "sc-super-4": {
+        "band1": "スーパー 04  /  4 B  /  112 BPMCHECKOUT",
+        "band2": [
+          "GHOST",
+          "FILL",
+          "ACCENT"
+        ],
+        "band3": "レジ前で、キメて終わる。"
+      },
+      "sc-club-1": {
+        "band1": "クラブ 01  /  2 B  /  124 BPMFOUR ON THE FLOOR",
+        "band2": [
+          "BACKBEAT"
+        ],
+        "band3": "四つ打ちのキックに、2拍目と4拍目のクラップ。"
+      },
+      "sc-club-2": {
+        "band1": "クラブ 02  /  2 B  /  124 BPMPICKUP CLAP",
+        "band2": [
+          "16TH"
+        ],
+        "band3": "クラップの前に、16分の拾いを足す。"
+      },
+      "sc-club-3": {
+        "band1": "クラブ 03  /  2 B  /  124 BPMOFFBEAT",
+        "band2": [
+          "OFFBEAT",
+          "ACCENT"
+        ],
+        "band3": "ハットと一緒に裏を刻み、2・4拍で強く。"
+      },
+      "sc-club-4": {
+        "band1": "クラブ 04  /  4 B  /  124 BPMBUILD UP",
+        "band2": [
+          "ROLL",
+          "TRIPLET",
+          "32ND"
+        ],
+        "band3": "ドロップの前のビルドアップ。だんだん細かく、最後に着地。"
+      },
+      "sc-gyudon-1": {
+        "band1": "牛丼屋 01  /  2 B  /  84 BPMLATE NIGHT",
+        "band2": [
+          "BACKBEAT",
+          "SWING"
+        ],
+        "band3": "後ろノリ。急がない。"
+      },
+      "sc-gyudon-2": {
+        "band1": "牛丼屋 02  /  2 B  /  84 BPMDUSTY GHOST",
+        "band2": [
+          "GHOST",
+          "SWING"
+        ],
+        "band3": "ハネたゴーストで、4拍目へためる。"
+      },
+      "sc-gyudon-3": {
+        "band1": "牛丼屋 03  /  4 B  /  84 BPMVENT FAN",
+        "band2": [
+          "GHOST",
+          "FLAM",
+          "SWING"
+        ],
+        "band3": "換気扇の音に、フラムをひとつ。"
+      },
+      "sc-gyudon-4": {
+        "band1": "牛丼屋 04  /  4 B  /  84 BPMLAST ORDER",
+        "band2": [
+          "GHOST",
+          "SWING",
+          "FILL"
+        ],
+        "band3": "ラストオーダー。3連で転がして締める。"
+      },
+      "sc-cafe-1": {
+        "band1": "カフェ 01  /  2 B  /  124 BPMCLAVE",
+        "band2": [
+          "CLAVE"
+        ],
+        "band3": "クラーベ（3-2）。3つと2つ。"
+      },
+      "sc-cafe-2": {
+        "band1": "カフェ 02  /  2 B  /  124 BPMBOSSA GHOST",
+        "band2": [
+          "CLAVE",
+          "GHOST"
+        ],
+        "band3": "クラーベを強く、ほかの8分は小さく。"
+      },
+      "sc-cafe-3": {
+        "band1": "カフェ 03  /  4 B  /  124 BPMBACK DOOR",
+        "band2": [
+          "CLAVE",
+          "GHOST"
+        ],
+        "band3": "クラーベを2周。後半はゴーストを増やして、16分でつなぐ。"
+      },
+      "sc-cafe-4": {
+        "band1": "カフェ 04  /  4 B  /  124 BPMLAST CUP",
+        "band2": [
+          "CLAVE",
+          "GHOST",
+          "FILL"
+        ],
+        "band3": "閉店前の一杯。クラーベから16分で締める。"
+      }
+    },
+    "progression": [
+      {
+        "event": "pass_sc-super-1",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "firstClear": true,
+          "counts": {
+            "exact": 6,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.8,
+          "outcome": "clear",
+          "resPillText": "CLEARED",
+          "resPillClass": "pill ok",
+          "resPillAnim": "stamp",
+          "resPillBorder": "3px double",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 6,
+          "feelGains": [
+            0.133,
+            0.133,
+            0.02618,
+            0.161,
+            0.03169,
+            0.161
+          ],
+          "rimCount": 6,
+          "rimMarks": {
+            "two": 3,
+            "four": 3
+          },
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "unitReturnHits": [
+            {
+              "pos": "1.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            }
+          ],
+          "playHitsCount": 6,
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 340,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-super-2",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "firstClear": true,
+          "counts": {
+            "exact": 12,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.8,
+          "outcome": "clear",
+          "resPillText": "CLEARED",
+          "resPillClass": "pill ok",
+          "resPillAnim": "stamp",
+          "resPillBorder": "3px double",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 12,
+          "feelGains": [
+            0.133,
+            0.02618,
+            0.02618,
+            0.161,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.03169,
+            0.161,
+            0.10333,
+            0.10333
+          ],
+          "rimCount": 12,
+          "rimMarks": {
+            "two": 3,
+            "four": 9
+          },
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "unitReturnHits": [
+            {
+              "pos": "1.2·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.2·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.3",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·1",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            }
+          ],
+          "playHitsCount": 12,
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 352,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-super-3",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "firstClear": true,
+          "counts": {
+            "exact": 18,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.8,
+          "outcome": "clear",
+          "resPillText": "CLEARED",
+          "resPillClass": "pill ok",
+          "resPillAnim": "stamp",
+          "resPillBorder": "3px double",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 18,
+          "feelGains": [
+            0.133,
+            0.133,
+            0.02618,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161,
+            0.03169,
+            0.161,
+            0.03169,
+            0.161,
+            0.161,
+            0.10333,
+            0.03169,
+            0.10333,
+            0.03169,
+            0.161,
+            0.161
+          ],
+          "rimCount": 18,
+          "rimMarks": {
+            "two": 3,
+            "four": 15
+          },
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "unitReturnHits": [
+            {
+              "pos": "1.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.3",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.4",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·4",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.4·2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            }
+          ],
+          "playHitsCount": 18,
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 556,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-super-4",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "firstClear": true,
+          "counts": {
+            "exact": 22,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.8,
+          "outcome": "clear",
+          "resPillText": "CLEARED",
+          "resPillClass": "pill ok",
+          "resPillAnim": "stamp",
+          "resPillBorder": "3px double",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "次の章：クラブ　ハウス（四つ打ち）",
+          "resNextNoteHidden": false,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 22,
+          "feelGains": [
+            0.133,
+            0.02618,
+            0.02618,
+            0.161,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.03169,
+            0.161,
+            0.10333,
+            0.10333,
+            0.161,
+            0.03169,
+            0.161,
+            0.161,
+            0.161,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.161
+          ],
+          "rimCount": 22,
+          "rimMarks": {
+            "two": 3,
+            "four": 19
+          },
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "unitReturnHits": [
+            {
+              "pos": "1.2·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.2·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.3",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·1",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.3",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.4",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·4",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.4",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            }
+          ],
+          "playHitsCount": 22,
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 564,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "title_after_unlock_club",
+        "titleState": {
+          "venue": "club",
+          "sceneChapter": true,
+          "groups": [
+            {
+              "label": "場面",
+              "tabs": [
+                {
+                  "level": "super",
+                  "title": "スーパー",
+                  "sub": "4 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": true
+                },
+                {
+                  "level": "club",
+                  "title": "クラブ",
+                  "sub": "0 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": true,
+                  "done": false
+                },
+                {
+                  "level": "gyudon",
+                  "title": "牛丼屋",
+                  "sub": "LOCKED",
+                  "locked": true,
+                  "disabled": true,
+                  "sel": false,
+                  "done": false
+                },
+                {
+                  "level": "cafe",
+                  "title": "カフェ",
+                  "sub": "LOCKED",
+                  "locked": true,
+                  "disabled": true,
+                  "sel": false,
+                  "done": false
+                }
+              ]
+            },
+            {
+              "label": "練習",
+              "tabs": [
+                {
+                  "level": "beginner",
+                  "title": "BEG",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                },
+                {
+                  "level": "intermediate",
+                  "title": "INT",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                },
+                {
+                  "level": "advanced",
+                  "title": "ADV",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                },
+                {
+                  "level": "extreme",
+                  "title": "EXT",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                },
+                {
+                  "level": "song",
+                  "title": "SONG",
+                  "sub": "0 / 1",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                }
+              ]
+            }
+          ],
+          "band1": "クラブ 01  /  2 B  /  124 BPMFOUR ON THE FLOOR",
+          "band2": [
+            "BACKBEAT"
+          ],
+          "band3": "四つ打ちのキックに、2拍目と4拍目のクラップ。",
+          "taglineText": "クラブハウス（四つ打ち）。四つ打ちの上で、2拍目と4拍目を鳴らす。",
+          "entryPhrases": [
+            {
+              "text": "ハウス（四つ打ち）。",
+              "lineCount": 1,
+              "rect": {
+                "x": 16,
+                "y": 548.5,
+                "w": 140,
+                "h": 18.3,
+                "right": 156,
+                "bottom": 566.8
+              }
+            },
+            {
+              "text": "四つ打ちの上で、2拍目と4拍目を鳴らす。",
+              "lineCount": 1,
+              "rect": {
+                "x": 16,
+                "y": 566.8,
+                "w": 268,
+                "h": 18.3,
+                "right": 284,
+                "bottom": 585
+              }
+            }
+          ],
+          "logoRect": {
+            "x": 16,
+            "y": 254.1,
+            "w": 358,
+            "h": 25.9,
+            "right": 374,
+            "bottom": 280
+          },
+          "pillsRect": {
+            "x": 16,
+            "y": 106,
+            "w": 358,
+            "h": 44,
+            "right": 374,
+            "bottom": 150
+          },
+          "artRect": {
+            "x": 0,
+            "y": 288,
+            "w": 390,
+            "h": 225.9,
+            "right": 390,
+            "bottom": 513.9
+          },
+          "taglineRect": {
+            "x": 16,
+            "y": 522.9,
+            "w": 358,
+            "h": 62.1,
+            "right": 374,
+            "bottom": 585
+          },
+          "logoOverlapsArt": false,
+          "logoOverlapsPills": false,
+          "innerW": 390,
+          "scrollW": 390,
+          "innerH": 664,
+          "scrollH": 664
+        }
+      },
+      {
+        "event": "pass_sc-club-1",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "firstClear": true,
+          "counts": {
+            "exact": 6,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 1,
+          "outcome": "clear",
+          "resPillText": "CLEARED",
+          "resPillClass": "pill ok",
+          "resPillAnim": "stamp",
+          "resPillBorder": "3px double",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 6,
+          "feelGains": [
+            0.133,
+            0.133,
+            0.133,
+            0.161,
+            0.10333,
+            0.10333
+          ],
+          "rimCount": 6,
+          "rimMarks": {
+            "two": 3,
+            "four": 3
+          },
+          "crowdPosesResult": [
+            {
+              "row": "rear",
+              "pose": "both"
+            },
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "unitReturnHits": [
+            {
+              "pos": "1.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            }
+          ],
+          "playHitsCount": 6,
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 260,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-club-2",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "firstClear": true,
+          "counts": {
+            "exact": 11,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 1,
+          "outcome": "clear",
+          "resPillText": "CLEARED",
+          "resPillClass": "pill ok",
+          "resPillAnim": "stamp",
+          "resPillBorder": "3px double",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 11,
+          "feelGains": [
+            0.08536,
+            0.133,
+            0.08536,
+            0.10333,
+            0.161,
+            0.10333,
+            0.161,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.161
+          ],
+          "rimCount": 11,
+          "rimMarks": {
+            "two": 3,
+            "four": 8
+          },
+          "crowdPosesResult": [
+            {
+              "row": "rear",
+              "pose": "both"
+            },
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "unitReturnHits": [
+            {
+              "pos": "1.1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.3·1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.3·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            }
+          ],
+          "playHitsCount": 11,
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 270,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-club-3",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "firstClear": true,
+          "counts": {
+            "exact": 14,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 1,
+          "outcome": "clear",
+          "resPillText": "CLEARED",
+          "resPillClass": "pill ok",
+          "resPillAnim": "stamp",
+          "resPillBorder": "3px double",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 14,
+          "feelGains": [
+            0.08536,
+            0.133,
+            0.08536,
+            0.10333,
+            0.161,
+            0.10333,
+            0.10333,
+            0.161,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.161
+          ],
+          "rimCount": 14,
+          "rimMarks": {
+            "two": 3,
+            "four": 11
+          },
+          "crowdPosesResult": [
+            {
+              "row": "rear",
+              "pose": "both"
+            },
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "unitReturnHits": [
+            {
+              "pos": "1.1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.2·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.2·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·4",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            }
+          ],
+          "playHitsCount": 14,
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 276,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-club-4",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "firstClear": true,
+          "counts": {
+            "exact": 38,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 1,
+          "outcome": "clear",
+          "resPillText": "CLEARED",
+          "resPillClass": "pill ok",
+          "resPillAnim": "stamp",
+          "resPillBorder": "3px double",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "次の章：牛丼屋の路地裏　換気口から漏れる lo-fi",
+          "resNextNoteHidden": false,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 38,
+          "feelGains": [
+            0.08536,
+            0.08536,
+            0.08536,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.10333,
+            0.161,
+            0.161
+          ],
+          "rimCount": 38,
+          "rimMarks": {
+            "two": 3,
+            "four": 35
+          },
+          "crowdPosesResult": [
+            {
+              "row": "rear",
+              "pose": "both"
+            },
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "unitReturnHits": [
+            {
+              "pos": "1.1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.1·1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.1·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2·1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.1·1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.1·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.1·3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.2·1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.2·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.2·3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.3·1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.3·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.3·3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.4·1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.4·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.4·3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.1·1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.1·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.1·3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.1·4",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.2·1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.2·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.2·3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.2·4",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·4",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·5",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.4",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            }
+          ],
+          "playHitsCount": 38,
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 468,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "title_after_unlock_gyudon",
+        "titleState": {
+          "venue": "gyudon",
+          "sceneChapter": true,
+          "groups": [
+            {
+              "label": "場面",
+              "tabs": [
+                {
+                  "level": "super",
+                  "title": "スーパー",
+                  "sub": "4 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": true
+                },
+                {
+                  "level": "club",
+                  "title": "クラブ",
+                  "sub": "4 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": true
+                },
+                {
+                  "level": "gyudon",
+                  "title": "牛丼屋",
+                  "sub": "0 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": true,
+                  "done": false
+                },
+                {
+                  "level": "cafe",
+                  "title": "カフェ",
+                  "sub": "LOCKED",
+                  "locked": true,
+                  "disabled": true,
+                  "sel": false,
+                  "done": false
+                }
+              ]
+            },
+            {
+              "label": "練習",
+              "tabs": [
+                {
+                  "level": "beginner",
+                  "title": "BEG",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                },
+                {
+                  "level": "intermediate",
+                  "title": "INT",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                },
+                {
+                  "level": "advanced",
+                  "title": "ADV",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                },
+                {
+                  "level": "extreme",
+                  "title": "EXT",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                },
+                {
+                  "level": "song",
+                  "title": "SONG",
+                  "sub": "0 / 1",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                }
+              ]
+            }
+          ],
+          "band1": "牛丼屋 01  /  2 B  /  84 BPMLATE NIGHT",
+          "band2": [
+            "BACKBEAT",
+            "SWING"
+          ],
+          "band3": "後ろノリ。急がない。",
+          "taglineText": "牛丼屋の路地裏換気口から漏れる lo-fi。ハネた後ろノリで、ゆっくり。",
+          "entryPhrases": [
+            {
+              "text": "換気口から漏れる lo-fi。",
+              "lineCount": 1,
+              "rect": {
+                "x": 16,
+                "y": 548.5,
+                "w": 174,
+                "h": 18.3,
+                "right": 190,
+                "bottom": 566.8
+              }
+            },
+            {
+              "text": "ハネた後ろノリで、ゆっくり。",
+              "lineCount": 1,
+              "rect": {
+                "x": 16,
+                "y": 566.8,
+                "w": 196,
+                "h": 18.3,
+                "right": 212,
+                "bottom": 585
+              }
+            }
+          ],
+          "logoRect": {
+            "x": 16,
+            "y": 254.1,
+            "w": 358,
+            "h": 25.9,
+            "right": 374,
+            "bottom": 280
+          },
+          "pillsRect": {
+            "x": 16,
+            "y": 106,
+            "w": 358,
+            "h": 44,
+            "right": 374,
+            "bottom": 150
+          },
+          "artRect": {
+            "x": 0,
+            "y": 288,
+            "w": 390,
+            "h": 225.9,
+            "right": 390,
+            "bottom": 513.9
+          },
+          "taglineRect": {
+            "x": 16,
+            "y": 522.9,
+            "w": 358,
+            "h": 62.1,
+            "right": 374,
+            "bottom": 585
+          },
+          "logoOverlapsArt": false,
+          "logoOverlapsPills": false,
+          "innerW": 390,
+          "scrollW": 390,
+          "innerH": 664,
+          "scrollH": 664
+        }
+      },
+      {
+        "event": "pass_sc-gyudon-1",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "firstClear": true,
+          "counts": {
+            "exact": 7,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.7,
+          "outcome": "clear",
+          "resPillText": "CLEARED",
+          "resPillClass": "pill ok",
+          "resPillAnim": "stamp",
+          "resPillBorder": "3px double",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 7,
+          "feelGains": [
+            0.133,
+            0.02618,
+            0.133,
+            0.161,
+            0.10333,
+            0.161,
+            0.03169
+          ],
+          "rimCount": 7,
+          "rimMarks": {
+            "two": 3,
+            "four": 4
+          },
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "unitReturnHits": [
+            {
+              "pos": "1.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.3",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            }
+          ],
+          "playHitsCount": 7,
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 236,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-gyudon-2",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "firstClear": true,
+          "counts": {
+            "exact": 9,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.7,
+          "outcome": "clear",
+          "resPillText": "CLEARED",
+          "resPillClass": "pill ok",
+          "resPillAnim": "stamp",
+          "resPillBorder": "3px double",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 9,
+          "feelGains": [
+            0.133,
+            0.02618,
+            0.02618,
+            0.161,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161
+          ],
+          "rimCount": 9,
+          "rimMarks": {
+            "two": 3,
+            "four": 6
+          },
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "unitReturnHits": [
+            {
+              "pos": "1.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.3·1",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.3·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.1",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·1",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            }
+          ],
+          "playHitsCount": 9,
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 240,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-gyudon-3",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "firstClear": true,
+          "counts": {
+            "exact": 19,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.7,
+          "outcome": "clear",
+          "resPillText": "CLEARED",
+          "resPillClass": "pill ok",
+          "resPillAnim": "stamp",
+          "resPillBorder": "3px double",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 19,
+          "feelGains": [
+            0.133,
+            0.02618,
+            0.133,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161,
+            0.161,
+            0.10333,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161,
+            0.03169,
+            0.161
+          ],
+          "rimCount": 19,
+          "rimMarks": {
+            "two": 3,
+            "four": 16
+          },
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "unitReturnHits": [
+            {
+              "pos": "1.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.3",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.1",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·1",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.4·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.1",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·1",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.4·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.4·3",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            }
+          ],
+          "playHitsCount": 20,
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 390,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-gyudon-4",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "firstClear": true,
+          "counts": {
+            "exact": 20,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.7,
+          "outcome": "clear",
+          "resPillText": "CLEARED",
+          "resPillClass": "pill ok",
+          "resPillAnim": "stamp",
+          "resPillBorder": "3px double",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "次の章：カフェの裏　裏口から漏れるボッサ・ノヴァ",
+          "resNextNoteHidden": false,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 20,
+          "feelGains": [
+            0.133,
+            0.02618,
+            0.02618,
+            0.161,
+            0.03169,
+            0.161,
+            0.10333,
+            0.161,
+            0.03169,
+            0.161,
+            0.03169,
+            0.03169,
+            0.161,
+            0.161,
+            0.10333,
+            0.03169,
+            0.10333,
+            0.161,
+            0.161,
+            0.161
+          ],
+          "rimCount": 20,
+          "rimMarks": {
+            "two": 3,
+            "four": 17
+          },
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "unitReturnHits": [
+            {
+              "pos": "1.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.3·1",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.3·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.1",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.3·1",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.3·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.4",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·2",
+              "wantKind": "g",
+              "wantVel": 0.3,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.4·2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.4·3",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            }
+          ],
+          "playHitsCount": 21,
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 392,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "title_after_unlock_cafe",
+        "titleState": {
+          "venue": "cafe",
+          "sceneChapter": true,
+          "groups": [
+            {
+              "label": "場面",
+              "tabs": [
+                {
+                  "level": "super",
+                  "title": "スーパー",
+                  "sub": "4 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": true
+                },
+                {
+                  "level": "club",
+                  "title": "クラブ",
+                  "sub": "4 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": true
+                },
+                {
+                  "level": "gyudon",
+                  "title": "牛丼屋",
+                  "sub": "4 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": true
+                },
+                {
+                  "level": "cafe",
+                  "title": "カフェ",
+                  "sub": "0 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": true,
+                  "done": false
+                }
+              ]
+            },
+            {
+              "label": "練習",
+              "tabs": [
+                {
+                  "level": "beginner",
+                  "title": "BEG",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                },
+                {
+                  "level": "intermediate",
+                  "title": "INT",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                },
+                {
+                  "level": "advanced",
+                  "title": "ADV",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                },
+                {
+                  "level": "extreme",
+                  "title": "EXT",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                },
+                {
+                  "level": "song",
+                  "title": "SONG",
+                  "sub": "0 / 1",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                }
+              ]
+            }
+          ],
+          "band1": "カフェ 01  /  2 B  /  124 BPMCLAVE",
+          "band2": [
+            "CLAVE"
+          ],
+          "band3": "クラーベ（3-2）。3つと2つ。",
+          "taglineText": "カフェの裏裏口から漏れるボッサ・ノヴァ。クラーベのシンコペーションに乗る。",
+          "entryPhrases": [
+            {
+              "text": "裏口から漏れるボッサ・ノヴァ。",
+              "lineCount": 1,
+              "rect": {
+                "x": 16,
+                "y": 548.5,
+                "w": 210,
+                "h": 18.3,
+                "right": 226,
+                "bottom": 566.8
+              }
+            },
+            {
+              "text": "クラーベのシンコペーションに乗る。",
+              "lineCount": 1,
+              "rect": {
+                "x": 16,
+                "y": 566.8,
+                "w": 238,
+                "h": 18.3,
+                "right": 254,
+                "bottom": 585
+              }
+            }
+          ],
+          "logoRect": {
+            "x": 16,
+            "y": 254.1,
+            "w": 358,
+            "h": 25.9,
+            "right": 374,
+            "bottom": 280
+          },
+          "pillsRect": {
+            "x": 16,
+            "y": 106,
+            "w": 358,
+            "h": 44,
+            "right": 374,
+            "bottom": 150
+          },
+          "artRect": {
+            "x": 0,
+            "y": 288,
+            "w": 390,
+            "h": 225.9,
+            "right": 390,
+            "bottom": 513.9
+          },
+          "taglineRect": {
+            "x": 16,
+            "y": 522.9,
+            "w": 358,
+            "h": 62.1,
+            "right": 374,
+            "bottom": 585
+          },
+          "logoOverlapsArt": false,
+          "logoOverlapsPills": false,
+          "innerW": 390,
+          "scrollW": 390,
+          "innerH": 664,
+          "scrollH": 664
+        }
+      },
+      {
+        "event": "pass_sc-cafe-1",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "firstClear": true,
+          "counts": {
+            "exact": 5,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.75,
+          "outcome": "clear",
+          "resPillText": "CLEARED",
+          "resPillClass": "pill ok",
+          "resPillAnim": "stamp",
+          "resPillBorder": "3px double",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 5,
+          "feelGains": [
+            0.08536,
+            0.08536,
+            0.08536,
+            0.10333,
+            0.10333
+          ],
+          "rimCount": 5,
+          "rimMarks": {
+            "two": 3,
+            "four": 2
+          },
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "unitReturnHits": [
+            {
+              "pos": "1.1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            }
+          ],
+          "playHitsCount": 5,
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 378,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-cafe-2",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "firstClear": true,
+          "counts": {
+            "exact": 16,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.75,
+          "outcome": "clear",
+          "resPillText": "CLEARED",
+          "resPillClass": "pill ok",
+          "resPillAnim": "stamp",
+          "resPillBorder": "3px double",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 16,
+          "feelGains": [
+            0.133,
+            0.04938,
+            0.04938,
+            0.161,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977
+          ],
+          "rimCount": 16,
+          "rimMarks": {
+            "two": 3,
+            "four": 13
+          },
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "unitReturnHits": [
+            {
+              "pos": "1.1·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.1·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.2·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.2·2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.3·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.3·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.1·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.1·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            }
+          ],
+          "playHitsCount": 16,
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 400,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-cafe-3",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "firstClear": true,
+          "counts": {
+            "exact": 27,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.75,
+          "outcome": "clear",
+          "resPillText": "CLEARED",
+          "resPillClass": "pill ok",
+          "resPillAnim": "stamp",
+          "resPillBorder": "3px double",
+          "resStory": "",
+          "resStoryHidden": true,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": false,
+          "feelSoundsCount": 27,
+          "feelGains": [
+            0.133,
+            0.04938,
+            0.133,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977
+          ],
+          "rimCount": 27,
+          "rimMarks": {
+            "two": 3,
+            "four": 24
+          },
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "unitReturnHits": [
+            {
+              "pos": "1.1·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.1·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.3",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.1·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.1·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.2·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.2·2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.3·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.3·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.4·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.1·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.1·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.4·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.4·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            }
+          ],
+          "playHitsCount": 27,
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 628,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "pass_sc-cafe-4",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "firstClear": true,
+          "counts": {
+            "exact": 33,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.75,
+          "outcome": "final",
+          "resPillText": "4 / 4 CLEAR",
+          "resPillClass": "pill all",
+          "resPillAnim": "stamp",
+          "resPillBorder": "3px double",
+          "resStory": "最後の一打。カップを置いた客が拍手する。",
+          "resStoryHidden": false,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": true,
+          "feelSoundsCount": 33,
+          "feelGains": [
+            0.133,
+            0.04938,
+            0.04938,
+            0.161,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.10333,
+            0.05977,
+            0.10333,
+            0.05977,
+            0.161
+          ],
+          "rimCount": 33,
+          "rimMarks": {
+            "two": 3,
+            "four": 30
+          },
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "unitReturnHits": [
+            {
+              "pos": "1.1·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.1·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.2·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.2·2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.3·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.3·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.1·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.1·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.1·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.1·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.2·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.2·2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.3·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.3·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.4·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.1·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.1·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.2·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.2·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·4",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.4",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            }
+          ],
+          "playHitsCount": 33,
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 640,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "repeat_pass_sc-cafe-4_retry",
+        "result": {
+          "score": 100,
+          "passed": true,
+          "firstClear": false,
+          "counts": {
+            "exact": 33,
+            "off": 0,
+            "miss": 0,
+            "extra": 0
+          },
+          "heat": 0.75,
+          "outcome": "clear",
+          "resPillText": "4 / 4 CLEAR",
+          "resPillClass": "pill ok repeat",
+          "resPillAnim": "none",
+          "resPillBorder": "1px solid",
+          "resStory": "客席から、もう一度拍手。",
+          "resStoryHidden": false,
+          "resNextNote": "",
+          "resNextNoteHidden": true,
+          "nextBtnText": "NEXT",
+          "nextBtnDisabled": true,
+          "feelSoundsCount": 33,
+          "feelGains": [
+            0.133,
+            0.04938,
+            0.04938,
+            0.161,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.05977,
+            0.05977,
+            0.161,
+            0.05977,
+            0.10333,
+            0.05977,
+            0.10333,
+            0.05977,
+            0.161
+          ],
+          "rimCount": 33,
+          "rimMarks": {
+            "two": 3,
+            "four": 30
+          },
+          "crowdPosesResult": [
+            {
+              "row": "front",
+              "pose": "both"
+            }
+          ],
+          "unitReturnHits": [
+            {
+              "pos": "1.1·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.1·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.2·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.2·2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.3·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.3·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "1.4·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.1·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.1·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.2·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.3·2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "2.4·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.1·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.1·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.2·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.2·2",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.3·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.3·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.4·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "3.4·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.1·1",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.1·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.2·1",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.2·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·1",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·2",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·3",
+              "wantKind": "n",
+              "wantVel": 0.72,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.3·4",
+              "wantKind": "g",
+              "wantVel": 0.48,
+              "gotVel": null,
+              "gotAccent": null
+            },
+            {
+              "pos": "4.4",
+              "wantKind": "A",
+              "wantVel": 1,
+              "gotVel": null,
+              "gotAccent": null
+            }
+          ],
+          "playHitsCount": 33,
+          "bgmSchedule": {
+            "hasBgmObj": true,
+            "oscCount": 640,
+            "coversListenAndPlay": true
+          }
+        }
+      },
+      {
+        "event": "title_after_all_4_clear",
+        "titleState": {
+          "venue": "cafe",
+          "sceneChapter": true,
+          "groups": [
+            {
+              "label": "場面",
+              "tabs": [
+                {
+                  "level": "super",
+                  "title": "スーパー",
+                  "sub": "4 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": true
+                },
+                {
+                  "level": "club",
+                  "title": "クラブ",
+                  "sub": "4 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": true
+                },
+                {
+                  "level": "gyudon",
+                  "title": "牛丼屋",
+                  "sub": "4 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": true
+                },
+                {
+                  "level": "cafe",
+                  "title": "カフェ",
+                  "sub": "4 / 4",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": true,
+                  "done": true
+                }
+              ]
+            },
+            {
+              "label": "練習",
+              "tabs": [
+                {
+                  "level": "beginner",
+                  "title": "BEG",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                },
+                {
+                  "level": "intermediate",
+                  "title": "INT",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                },
+                {
+                  "level": "advanced",
+                  "title": "ADV",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                },
+                {
+                  "level": "extreme",
+                  "title": "EXT",
+                  "sub": "0 / 6",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                },
+                {
+                  "level": "song",
+                  "title": "SONG",
+                  "sub": "0 / 1",
+                  "locked": false,
+                  "disabled": false,
+                  "sel": false,
+                  "done": false
+                }
+              ]
+            }
+          ],
+          "band1": "カフェ 01  /  2 B  /  124 BPMCLAVEBEST 100",
+          "band2": [
+            "CLAVE"
+          ],
+          "band3": "クラーベ（3-2）。3つと2つ。",
+          "taglineText": "カフェの裏裏口から漏れるボッサ・ノヴァ。クラーベのシンコペーションに乗る。",
+          "entryPhrases": [
+            {
+              "text": "裏口から漏れるボッサ・ノヴァ。",
+              "lineCount": 1,
+              "rect": {
+                "x": 16,
+                "y": 548.5,
+                "w": 210,
+                "h": 18.3,
+                "right": 226,
+                "bottom": 566.8
+              }
+            },
+            {
+              "text": "クラーベのシンコペーションに乗る。",
+              "lineCount": 1,
+              "rect": {
+                "x": 16,
+                "y": 566.8,
+                "w": 238,
+                "h": 18.3,
+                "right": 254,
+                "bottom": 585
+              }
+            }
+          ],
+          "logoRect": {
+            "x": 16,
+            "y": 254.1,
+            "w": 358,
+            "h": 25.9,
+            "right": 374,
+            "bottom": 280
+          },
+          "pillsRect": {
+            "x": 16,
+            "y": 106,
+            "w": 358,
+            "h": 44,
+            "right": 374,
+            "bottom": 150
+          },
+          "artRect": {
+            "x": 0,
+            "y": 288,
+            "w": 390,
+            "h": 225.9,
+            "right": 390,
+            "bottom": 513.9
+          },
+          "taglineRect": {
+            "x": 16,
+            "y": 522.9,
+            "w": 358,
+            "h": 62.1,
+            "right": 374,
+            "bottom": 585
+          },
+          "logoOverlapsArt": false,
+          "logoOverlapsPills": false,
+          "innerW": 390,
+          "scrollW": 390,
+          "innerH": 664,
+          "scrollH": 664
+        }
+      }
+    ],
+    "pageErrors": []
+  },
+  "humanPlays": [
+    {
+      "id": "sc-super-4",
+      "name": "CHECKOUT",
+      "level": "super",
+      "bpm": 112,
+      "bars": 4,
+      "units": 22,
+      "profile": "normal",
+      "seed": 13003,
+      "score": 89,
+      "passed": true,
+      "counts": {
+        "exact": 18,
+        "off": 4,
+        "miss": 0,
+        "extra": 1
+      },
+      "heat": 0.571,
+      "feelSoundsCount": 22,
+      "minGain": 0.01033,
+      "maxGain": 0.161,
+      "rimCount": 22,
+      "rimMarks": {
+        "two": 11,
+        "four": 7,
+        "late": 4
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 564,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    },
+    {
+      "id": "sc-super-4",
+      "name": "CHECKOUT",
+      "level": "super",
+      "bpm": 112,
+      "bars": 4,
+      "units": 22,
+      "profile": "skilled",
+      "seed": 13503,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 22,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.8,
+      "feelSoundsCount": 22,
+      "minGain": 0.02618,
+      "maxGain": 0.161,
+      "rimCount": 22,
+      "rimMarks": {
+        "two": 3,
+        "four": 19
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 564,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    },
+    {
+      "id": "sc-club-1",
+      "name": "FOUR ON THE FLOOR",
+      "level": "club",
+      "bpm": 124,
+      "bars": 2,
+      "units": 6,
+      "profile": "normal",
+      "seed": 13020,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 6,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 1,
+      "feelSoundsCount": 6,
+      "minGain": 0.10333,
+      "maxGain": 0.161,
+      "rimCount": 6,
+      "rimMarks": {
+        "two": 3,
+        "four": 3
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 260,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    },
+    {
+      "id": "sc-club-1",
+      "name": "FOUR ON THE FLOOR",
+      "level": "club",
+      "bpm": 124,
+      "bars": 2,
+      "units": 6,
+      "profile": "skilled",
+      "seed": 13520,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 6,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 1,
+      "feelSoundsCount": 6,
+      "minGain": 0.10333,
+      "maxGain": 0.161,
+      "rimCount": 6,
+      "rimMarks": {
+        "two": 3,
+        "four": 3
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 260,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    },
+    {
+      "id": "sc-club-2",
+      "name": "PICKUP CLAP",
+      "level": "club",
+      "bpm": 124,
+      "bars": 2,
+      "units": 11,
+      "profile": "normal",
+      "seed": 13037,
+      "score": 90,
+      "passed": true,
+      "counts": {
+        "exact": 9,
+        "off": 2,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.786,
+      "feelSoundsCount": 11,
+      "minGain": 0.0525,
+      "maxGain": 0.161,
+      "rimCount": 11,
+      "rimMarks": {
+        "two": 7,
+        "late": 1,
+        "four": 2,
+        "early": 1
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 270,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    },
+    {
+      "id": "sc-club-2",
+      "name": "PICKUP CLAP",
+      "level": "club",
+      "bpm": 124,
+      "bars": 2,
+      "units": 11,
+      "profile": "skilled",
+      "seed": 13537,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 11,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 1,
+      "feelSoundsCount": 11,
+      "minGain": 0.08536,
+      "maxGain": 0.161,
+      "rimCount": 11,
+      "rimMarks": {
+        "two": 3,
+        "four": 8
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 270,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    },
+    {
+      "id": "sc-club-3",
+      "name": "OFFBEAT",
+      "level": "club",
+      "bpm": 124,
+      "bars": 2,
+      "units": 14,
+      "profile": "normal",
+      "seed": 13054,
+      "score": 94,
+      "passed": true,
+      "counts": {
+        "exact": 14,
+        "off": 0,
+        "miss": 0,
+        "extra": 2
+      },
+      "heat": 0.925,
+      "feelSoundsCount": 15,
+      "minGain": 0.0525,
+      "maxGain": 0.161,
+      "rimCount": 15,
+      "rimMarks": {
+        "two": 7,
+        "early": 1,
+        "four": 7
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 276,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    },
+    {
+      "id": "sc-club-3",
+      "name": "OFFBEAT",
+      "level": "club",
+      "bpm": 124,
+      "bars": 2,
+      "units": 14,
+      "profile": "skilled",
+      "seed": 13554,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 14,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 1,
+      "feelSoundsCount": 14,
+      "minGain": 0.08536,
+      "maxGain": 0.161,
+      "rimCount": 14,
+      "rimMarks": {
+        "two": 3,
+        "four": 11
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 276,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    },
+    {
+      "id": "sc-club-4",
+      "name": "BUILD UP",
+      "level": "club",
+      "bpm": 124,
+      "bars": 4,
+      "units": 38,
+      "profile": "normal",
+      "seed": 13071,
+      "score": 80,
+      "passed": true,
+      "counts": {
+        "exact": 26,
+        "off": 10,
+        "miss": 2,
+        "extra": 1
+      },
+      "heat": 0.514,
+      "feelSoundsCount": 37,
+      "minGain": 0.03369,
+      "maxGain": 0.133,
+      "rimCount": 37,
+      "rimMarks": {
+        "late": 10,
+        "two": 19,
+        "four": 7,
+        "early": 1
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 468,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    },
+    {
+      "id": "sc-club-4",
+      "name": "BUILD UP",
+      "level": "club",
+      "bpm": 124,
+      "bars": 4,
+      "units": 38,
+      "profile": "skilled",
+      "seed": 13571,
+      "score": 96,
+      "passed": true,
+      "counts": {
+        "exact": 36,
+        "off": 1,
+        "miss": 1,
+        "extra": 0
+      },
+      "heat": 0.905,
+      "feelSoundsCount": 37,
+      "minGain": 0.03369,
+      "maxGain": 0.133,
+      "rimCount": 37,
+      "rimMarks": {
+        "two": 5,
+        "four": 31,
+        "late": 1
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 468,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    },
+    {
+      "id": "sc-gyudon-4",
+      "name": "LAST ORDER",
+      "level": "gyudon",
+      "bpm": 84,
+      "bars": 4,
+      "units": 20,
+      "profile": "normal",
+      "seed": 13088,
+      "score": 82,
+      "passed": true,
+      "counts": {
+        "exact": 13,
+        "off": 7,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.416,
+      "feelSoundsCount": 20,
+      "minGain": 0.01033,
+      "maxGain": 0.161,
+      "rimCount": 20,
+      "rimMarks": {
+        "two": 10,
+        "late": 6,
+        "four": 4
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 392,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    },
+    {
+      "id": "sc-gyudon-4",
+      "name": "LAST ORDER",
+      "level": "gyudon",
+      "bpm": 84,
+      "bars": 4,
+      "units": 20,
+      "profile": "skilled",
+      "seed": 13588,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 20,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.7,
+      "feelSoundsCount": 20,
+      "minGain": 0.02618,
+      "maxGain": 0.161,
+      "rimCount": 20,
+      "rimMarks": {
+        "two": 3,
+        "four": 17
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 392,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    },
+    {
+      "id": "sc-cafe-1",
+      "name": "CLAVE",
+      "level": "cafe",
+      "bpm": 124,
+      "bars": 2,
+      "units": 5,
+      "profile": "normal",
+      "seed": 13105,
+      "score": 90,
+      "passed": true,
+      "counts": {
+        "exact": 4,
+        "off": 1,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.596,
+      "feelSoundsCount": 5,
+      "minGain": 0.03369,
+      "maxGain": 0.10333,
+      "rimCount": 5,
+      "rimMarks": {
+        "late": 1,
+        "two": 3,
+        "four": 1
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 378,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    },
+    {
+      "id": "sc-cafe-1",
+      "name": "CLAVE",
+      "level": "cafe",
+      "bpm": 124,
+      "bars": 2,
+      "units": 5,
+      "profile": "skilled",
+      "seed": 13605,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 5,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.75,
+      "feelSoundsCount": 5,
+      "minGain": 0.08536,
+      "maxGain": 0.10333,
+      "rimCount": 5,
+      "rimMarks": {
+        "two": 3,
+        "four": 2
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 378,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    },
+    {
+      "id": "sc-cafe-2",
+      "name": "BOSSA GHOST",
+      "level": "cafe",
+      "bpm": 124,
+      "bars": 2,
+      "units": 16,
+      "profile": "normal",
+      "seed": 13122,
+      "score": 93,
+      "passed": true,
+      "counts": {
+        "exact": 14,
+        "off": 2,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.628,
+      "feelSoundsCount": 16,
+      "minGain": 0.04938,
+      "maxGain": 0.161,
+      "rimCount": 16,
+      "rimMarks": {
+        "two": 8,
+        "four": 6,
+        "late": 2
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 400,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    },
+    {
+      "id": "sc-cafe-2",
+      "name": "BOSSA GHOST",
+      "level": "cafe",
+      "bpm": 124,
+      "bars": 2,
+      "units": 16,
+      "profile": "skilled",
+      "seed": 13622,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 16,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.75,
+      "feelSoundsCount": 16,
+      "minGain": 0.04938,
+      "maxGain": 0.161,
+      "rimCount": 16,
+      "rimMarks": {
+        "two": 3,
+        "four": 13
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 400,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    },
+    {
+      "id": "sc-cafe-3",
+      "name": "BACK DOOR",
+      "level": "cafe",
+      "bpm": 124,
+      "bars": 4,
+      "units": 27,
+      "profile": "normal",
+      "seed": 13139,
+      "score": 85,
+      "passed": true,
+      "counts": {
+        "exact": 19,
+        "off": 8,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.45,
+      "feelSoundsCount": 27,
+      "minGain": 0.01949,
+      "maxGain": 0.161,
+      "rimCount": 27,
+      "rimMarks": {
+        "late": 8,
+        "two": 12,
+        "four": 7
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 628,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    },
+    {
+      "id": "sc-cafe-3",
+      "name": "BACK DOOR",
+      "level": "cafe",
+      "bpm": 124,
+      "bars": 4,
+      "units": 27,
+      "profile": "skilled",
+      "seed": 13639,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 27,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.75,
+      "feelSoundsCount": 27,
+      "minGain": 0.04938,
+      "maxGain": 0.161,
+      "rimCount": 27,
+      "rimMarks": {
+        "two": 3,
+        "four": 24
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 628,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    },
+    {
+      "id": "sc-cafe-4",
+      "name": "LAST CUP",
+      "level": "cafe",
+      "bpm": 124,
+      "bars": 4,
+      "units": 33,
+      "profile": "normal",
+      "seed": 13156,
+      "score": 80,
+      "passed": true,
+      "counts": {
+        "exact": 20,
+        "off": 13,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.351,
+      "feelSoundsCount": 33,
+      "minGain": 0.01949,
+      "maxGain": 0.133,
+      "rimCount": 33,
+      "rimMarks": {
+        "two": 19,
+        "late": 13,
+        "four": 1
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 640,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    },
+    {
+      "id": "sc-cafe-4",
+      "name": "LAST CUP",
+      "level": "cafe",
+      "bpm": 124,
+      "bars": 4,
+      "units": 33,
+      "profile": "skilled",
+      "seed": 13656,
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 33,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.75,
+      "feelSoundsCount": 33,
+      "minGain": 0.04938,
+      "maxGain": 0.161,
+      "rimCount": 33,
+      "rimMarks": {
+        "two": 3,
+        "four": 30
+      },
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 640,
+        "coversListenAndPlay": true
+      },
+      "returnMismatchCount": 0,
+      "sampleVels": {
+        "A": [],
+        "n": [],
+        "g": []
+      }
+    }
+  ],
+  "layoutChecks": [
+    {
+      "tag": "390x664_title_super",
+      "venue": "super",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            }
+          ]
+        }
+      ],
+      "band1": "スーパー 01  /  2 B  /  112 BPMAISLE BEAT",
+      "band2": [
+        "BACKBEAT",
+        "GHOST"
+      ],
+      "band3": "店内 BGM の2拍目と4拍目に、そっと乗る。",
+      "taglineText": "スーパーの試打コーナー店内 BGM 風のシティポップ。試食コーナーのとなりに、スネアが一台。",
+      "entryPhrases": [
+        {
+          "text": "店内 BGM 風のシティポップ。",
+          "lineCount": 1,
+          "rect": {
+            "x": 16,
+            "y": 548.5,
+            "w": 194,
+            "h": 18.3,
+            "right": 210,
+            "bottom": 566.8
+          }
+        },
+        {
+          "text": "試食コーナーのとなりに、スネアが一台。",
+          "lineCount": 1,
+          "rect": {
+            "x": 16,
+            "y": 566.8,
+            "w": 266,
+            "h": 18.3,
+            "right": 282,
+            "bottom": 585
+          }
+        }
+      ],
+      "logoRect": {
+        "x": 16,
+        "y": 254.1,
+        "w": 358,
+        "h": 25.9,
+        "right": 374,
+        "bottom": 280
+      },
+      "pillsRect": {
+        "x": 16,
+        "y": 106,
+        "w": 358,
+        "h": 44,
+        "right": 374,
+        "bottom": 150
+      },
+      "artRect": {
+        "x": 0,
+        "y": 288,
+        "w": 390,
+        "h": 225.9,
+        "right": 390,
+        "bottom": 513.9
+      },
+      "taglineRect": {
+        "x": 16,
+        "y": 522.9,
+        "w": 358,
+        "h": 62.1,
+        "right": 374,
+        "bottom": 585
+      },
+      "logoOverlapsArt": false,
+      "logoOverlapsPills": false,
+      "innerW": 390,
+      "scrollW": 390,
+      "innerH": 664,
+      "scrollH": 664
+    },
+    {
+      "tag": "390x664_title_club",
+      "venue": "club",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            }
+          ]
+        }
+      ],
+      "band1": "クラブ 01  /  2 B  /  124 BPMFOUR ON THE FLOOR",
+      "band2": [
+        "BACKBEAT"
+      ],
+      "band3": "四つ打ちのキックに、2拍目と4拍目のクラップ。",
+      "taglineText": "クラブハウス（四つ打ち）。四つ打ちの上で、2拍目と4拍目を鳴らす。",
+      "entryPhrases": [
+        {
+          "text": "ハウス（四つ打ち）。",
+          "lineCount": 1,
+          "rect": {
+            "x": 16,
+            "y": 548.5,
+            "w": 140,
+            "h": 18.3,
+            "right": 156,
+            "bottom": 566.8
+          }
+        },
+        {
+          "text": "四つ打ちの上で、2拍目と4拍目を鳴らす。",
+          "lineCount": 1,
+          "rect": {
+            "x": 16,
+            "y": 566.8,
+            "w": 268,
+            "h": 18.3,
+            "right": 284,
+            "bottom": 585
+          }
+        }
+      ],
+      "logoRect": {
+        "x": 16,
+        "y": 254.1,
+        "w": 358,
+        "h": 25.9,
+        "right": 374,
+        "bottom": 280
+      },
+      "pillsRect": {
+        "x": 16,
+        "y": 106,
+        "w": 358,
+        "h": 44,
+        "right": 374,
+        "bottom": 150
+      },
+      "artRect": {
+        "x": 0,
+        "y": 288,
+        "w": 390,
+        "h": 225.9,
+        "right": 390,
+        "bottom": 513.9
+      },
+      "taglineRect": {
+        "x": 16,
+        "y": 522.9,
+        "w": 358,
+        "h": 62.1,
+        "right": 374,
+        "bottom": 585
+      },
+      "logoOverlapsArt": false,
+      "logoOverlapsPills": false,
+      "innerW": 390,
+      "scrollW": 390,
+      "innerH": 664,
+      "scrollH": 664
+    },
+    {
+      "tag": "390x664_title_gyudon",
+      "venue": "gyudon",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            }
+          ]
+        }
+      ],
+      "band1": "牛丼屋 01  /  2 B  /  84 BPMLATE NIGHT",
+      "band2": [
+        "BACKBEAT",
+        "SWING"
+      ],
+      "band3": "後ろノリ。急がない。",
+      "taglineText": "牛丼屋の路地裏換気口から漏れる lo-fi。ハネた後ろノリで、ゆっくり。",
+      "entryPhrases": [
+        {
+          "text": "換気口から漏れる lo-fi。",
+          "lineCount": 1,
+          "rect": {
+            "x": 16,
+            "y": 548.5,
+            "w": 174,
+            "h": 18.3,
+            "right": 190,
+            "bottom": 566.8
+          }
+        },
+        {
+          "text": "ハネた後ろノリで、ゆっくり。",
+          "lineCount": 1,
+          "rect": {
+            "x": 16,
+            "y": 566.8,
+            "w": 196,
+            "h": 18.3,
+            "right": 212,
+            "bottom": 585
+          }
+        }
+      ],
+      "logoRect": {
+        "x": 16,
+        "y": 254.1,
+        "w": 358,
+        "h": 25.9,
+        "right": 374,
+        "bottom": 280
+      },
+      "pillsRect": {
+        "x": 16,
+        "y": 106,
+        "w": 358,
+        "h": 44,
+        "right": 374,
+        "bottom": 150
+      },
+      "artRect": {
+        "x": 0,
+        "y": 288,
+        "w": 390,
+        "h": 225.9,
+        "right": 390,
+        "bottom": 513.9
+      },
+      "taglineRect": {
+        "x": 16,
+        "y": 522.9,
+        "w": 358,
+        "h": 62.1,
+        "right": 374,
+        "bottom": 585
+      },
+      "logoOverlapsArt": false,
+      "logoOverlapsPills": false,
+      "innerW": 390,
+      "scrollW": 390,
+      "innerH": 664,
+      "scrollH": 664
+    },
+    {
+      "tag": "390x664_title_cafe",
+      "venue": "cafe",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            }
+          ]
+        }
+      ],
+      "band1": "カフェ 01  /  2 B  /  124 BPMCLAVE",
+      "band2": [
+        "CLAVE"
+      ],
+      "band3": "クラーベ（3-2）。3つと2つ。",
+      "taglineText": "カフェの裏裏口から漏れるボッサ・ノヴァ。クラーベのシンコペーションに乗る。",
+      "entryPhrases": [
+        {
+          "text": "裏口から漏れるボッサ・ノヴァ。",
+          "lineCount": 1,
+          "rect": {
+            "x": 16,
+            "y": 548.5,
+            "w": 210,
+            "h": 18.3,
+            "right": 226,
+            "bottom": 566.8
+          }
+        },
+        {
+          "text": "クラーベのシンコペーションに乗る。",
+          "lineCount": 1,
+          "rect": {
+            "x": 16,
+            "y": 566.8,
+            "w": 238,
+            "h": 18.3,
+            "right": 254,
+            "bottom": 585
+          }
+        }
+      ],
+      "logoRect": {
+        "x": 16,
+        "y": 254.1,
+        "w": 358,
+        "h": 25.9,
+        "right": 374,
+        "bottom": 280
+      },
+      "pillsRect": {
+        "x": 16,
+        "y": 106,
+        "w": 358,
+        "h": 44,
+        "right": 374,
+        "bottom": 150
+      },
+      "artRect": {
+        "x": 0,
+        "y": 288,
+        "w": 390,
+        "h": 225.9,
+        "right": 390,
+        "bottom": 513.9
+      },
+      "taglineRect": {
+        "x": 16,
+        "y": 522.9,
+        "w": 358,
+        "h": 62.1,
+        "right": 374,
+        "bottom": 585
+      },
+      "logoOverlapsArt": false,
+      "logoOverlapsPills": false,
+      "innerW": 390,
+      "scrollW": 390,
+      "innerH": 664,
+      "scrollH": 664
+    },
+    {
+      "tag": "390x664_play_cafe",
+      "innerW": 390,
+      "innerH": 664,
+      "scrollW": 390,
+      "scrollH": 664,
+      "pad": {
+        "x": 36.7,
+        "y": 304.7,
+        "w": 316.5,
+        "h": 316.5,
+        "bottom": 621.3
+      },
+      "lane": {
+        "x": 16,
+        "y": 108,
+        "w": 358,
+        "h": 104,
+        "bottom": 212
+      },
+      "sceneStrip": {
+        "x": 0,
+        "y": 277,
+        "w": 390,
+        "h": 63,
+        "bottom": 340
+      },
+      "performer": {
+        "x": 5,
+        "y": 278,
+        "w": 54,
+        "h": 54,
+        "bottom": 332
+      },
+      "audience": {
+        "x": 331,
+        "y": 276.4,
+        "w": 54,
+        "h": 54,
+        "bottom": 330.4
+      },
+      "stripBgImage": "linear-gradient(90deg, rgba(23, 25, 25, 0.41), rgba(0, 0, 0, 0) 32%, rgba(0, 0, 0, 0) calc(100% - 102px), rgba(34, 28, 24, 0.92) calc(100% - 59px), rgba(34, 28, 24, 0.96)), url(\"https://hex4d.github.io/snare-mimic/assets/scenes/cafe.webp\")",
+      "crowdPoses": [
+        {
+          "row": "front",
+          "pose": "cheer"
+        }
+      ]
+    },
+    {
+      "tag": "320x480_title_super",
+      "venue": "super",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            }
+          ]
+        }
+      ],
+      "band1": "スーパー 01  /  2 B  /  112 BPMAISLE BEAT",
+      "band2": [
+        "BACKBEAT",
+        "GHOST"
+      ],
+      "band3": "店内 BGM の2拍目と4拍目に、そっと乗る。",
+      "taglineText": "スーパーの試打コーナー店内 BGM 風のシティポップ。試食コーナーのとなりに、スネアが一台。",
+      "entryPhrases": [
+        {
+          "text": "店内 BGM 風のシティポップ。",
+          "lineCount": 1,
+          "rect": {
+            "x": 16,
+            "y": 367.2,
+            "w": 183,
+            "h": 16.9,
+            "right": 199,
+            "bottom": 384.1
+          }
+        },
+        {
+          "text": "試食コーナーのとなりに、スネアが一台。",
+          "lineCount": 1,
+          "rect": {
+            "x": 16,
+            "y": 384.1,
+            "w": 247,
+            "h": 16.9,
+            "right": 263,
+            "bottom": 401
+          }
+        }
+      ],
+      "logoRect": {
+        "x": 16,
+        "y": 248.7,
+        "w": 288,
+        "h": 20,
+        "right": 304,
+        "bottom": 268.7
+      },
+      "pillsRect": {
+        "x": 16,
+        "y": 106,
+        "w": 288,
+        "h": 44,
+        "right": 304,
+        "bottom": 150
+      },
+      "artRect": {
+        "x": 0,
+        "y": 272.7,
+        "w": 320,
+        "h": 63.5,
+        "right": 320,
+        "bottom": 336.2
+      },
+      "taglineRect": {
+        "x": 16,
+        "y": 345.2,
+        "w": 288,
+        "h": 55.8,
+        "right": 304,
+        "bottom": 401
+      },
+      "logoOverlapsArt": false,
+      "logoOverlapsPills": false,
+      "innerW": 320,
+      "scrollW": 320,
+      "innerH": 480,
+      "scrollH": 480
+    },
+    {
+      "tag": "320x480_title_club",
+      "venue": "club",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            }
+          ]
+        }
+      ],
+      "band1": "クラブ 01  /  2 B  /  124 BPMFOUR ON THE FLOOR",
+      "band2": [
+        "BACKBEAT"
+      ],
+      "band3": "四つ打ちのキックに、2拍目と4拍目のクラップ。",
+      "taglineText": "クラブハウス（四つ打ち）。四つ打ちの上で、2拍目と4拍目を鳴らす。",
+      "entryPhrases": [
+        {
+          "text": "ハウス（四つ打ち）。",
+          "lineCount": 1,
+          "rect": {
+            "x": 16,
+            "y": 367.2,
+            "w": 130,
+            "h": 16.9,
+            "right": 146,
+            "bottom": 384.1
+          }
+        },
+        {
+          "text": "四つ打ちの上で、2拍目と4拍目を鳴らす。",
+          "lineCount": 1,
+          "rect": {
+            "x": 16,
+            "y": 384.1,
+            "w": 250,
+            "h": 16.9,
+            "right": 266,
+            "bottom": 401
+          }
+        }
+      ],
+      "logoRect": {
+        "x": 16,
+        "y": 266.9,
+        "w": 288,
+        "h": 20,
+        "right": 304,
+        "bottom": 286.9
+      },
+      "pillsRect": {
+        "x": 16,
+        "y": 106,
+        "w": 288,
+        "h": 44,
+        "right": 304,
+        "bottom": 150
+      },
+      "artRect": {
+        "x": 0,
+        "y": 290.9,
+        "w": 320,
+        "h": 45.3,
+        "right": 320,
+        "bottom": 336.2
+      },
+      "taglineRect": {
+        "x": 16,
+        "y": 345.2,
+        "w": 288,
+        "h": 55.8,
+        "right": 304,
+        "bottom": 401
+      },
+      "logoOverlapsArt": false,
+      "logoOverlapsPills": false,
+      "innerW": 320,
+      "scrollW": 320,
+      "innerH": 480,
+      "scrollH": 480
+    },
+    {
+      "tag": "320x480_title_gyudon",
+      "venue": "gyudon",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            }
+          ]
+        }
+      ],
+      "band1": "牛丼屋 01  /  2 B  /  84 BPMLATE NIGHT",
+      "band2": [
+        "BACKBEAT",
+        "SWING"
+      ],
+      "band3": "後ろノリ。急がない。",
+      "taglineText": "牛丼屋の路地裏換気口から漏れる lo-fi。ハネた後ろノリで、ゆっくり。",
+      "entryPhrases": [
+        {
+          "text": "換気口から漏れる lo-fi。",
+          "lineCount": 1,
+          "rect": {
+            "x": 16,
+            "y": 367.2,
+            "w": 165,
+            "h": 16.9,
+            "right": 181,
+            "bottom": 384.1
+          }
+        },
+        {
+          "text": "ハネた後ろノリで、ゆっくり。",
+          "lineCount": 1,
+          "rect": {
+            "x": 16,
+            "y": 384.1,
+            "w": 182,
+            "h": 16.9,
+            "right": 198,
+            "bottom": 401
+          }
+        }
+      ],
+      "logoRect": {
+        "x": 16,
+        "y": 248.7,
+        "w": 288,
+        "h": 20,
+        "right": 304,
+        "bottom": 268.7
+      },
+      "pillsRect": {
+        "x": 16,
+        "y": 106,
+        "w": 288,
+        "h": 44,
+        "right": 304,
+        "bottom": 150
+      },
+      "artRect": {
+        "x": 0,
+        "y": 272.7,
+        "w": 320,
+        "h": 63.5,
+        "right": 320,
+        "bottom": 336.2
+      },
+      "taglineRect": {
+        "x": 16,
+        "y": 345.2,
+        "w": 288,
+        "h": 55.8,
+        "right": 304,
+        "bottom": 401
+      },
+      "logoOverlapsArt": false,
+      "logoOverlapsPills": false,
+      "innerW": 320,
+      "scrollW": 320,
+      "innerH": 480,
+      "scrollH": 480
+    },
+    {
+      "tag": "320x480_title_cafe",
+      "venue": "cafe",
+      "sceneChapter": true,
+      "groups": [
+        {
+          "label": "場面",
+          "tabs": [
+            {
+              "level": "super",
+              "title": "スーパー",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "club",
+              "title": "クラブ",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "gyudon",
+              "title": "牛丼屋",
+              "sub": "1 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "cafe",
+              "title": "カフェ",
+              "sub": "0 / 4",
+              "locked": false,
+              "disabled": false,
+              "sel": true,
+              "done": false
+            }
+          ]
+        },
+        {
+          "label": "練習",
+          "tabs": [
+            {
+              "level": "beginner",
+              "title": "BEG",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "intermediate",
+              "title": "INT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "advanced",
+              "title": "ADV",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "extreme",
+              "title": "EXT",
+              "sub": "0 / 6",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            },
+            {
+              "level": "song",
+              "title": "SONG",
+              "sub": "0 / 1",
+              "locked": false,
+              "disabled": false,
+              "sel": false,
+              "done": false
+            }
+          ]
+        }
+      ],
+      "band1": "カフェ 01  /  2 B  /  124 BPMCLAVE",
+      "band2": [
+        "CLAVE"
+      ],
+      "band3": "クラーベ（3-2）。3つと2つ。",
+      "taglineText": "カフェの裏裏口から漏れるボッサ・ノヴァ。クラーベのシンコペーションに乗る。",
+      "entryPhrases": [
+        {
+          "text": "裏口から漏れるボッサ・ノヴァ。",
+          "lineCount": 1,
+          "rect": {
+            "x": 16,
+            "y": 367.2,
+            "w": 195,
+            "h": 16.9,
+            "right": 211,
+            "bottom": 384.1
+          }
+        },
+        {
+          "text": "クラーベのシンコペーションに乗る。",
+          "lineCount": 1,
+          "rect": {
+            "x": 16,
+            "y": 384.1,
+            "w": 221,
+            "h": 16.9,
+            "right": 237,
+            "bottom": 401
+          }
+        }
+      ],
+      "logoRect": {
+        "x": 16,
+        "y": 248.7,
+        "w": 288,
+        "h": 20,
+        "right": 304,
+        "bottom": 268.7
+      },
+      "pillsRect": {
+        "x": 16,
+        "y": 106,
+        "w": 288,
+        "h": 44,
+        "right": 304,
+        "bottom": 150
+      },
+      "artRect": {
+        "x": 0,
+        "y": 272.7,
+        "w": 320,
+        "h": 63.5,
+        "right": 320,
+        "bottom": 336.2
+      },
+      "taglineRect": {
+        "x": 16,
+        "y": 345.2,
+        "w": 288,
+        "h": 55.8,
+        "right": 304,
+        "bottom": 401
+      },
+      "logoOverlapsArt": false,
+      "logoOverlapsPills": false,
+      "innerW": 320,
+      "scrollW": 320,
+      "innerH": 480,
+      "scrollH": 480
+    },
+    {
+      "tag": "320x480_play_cafe",
+      "innerW": 320,
+      "innerH": 480,
+      "scrollW": 320,
+      "scrollH": 480,
+      "pad": {
+        "x": 67,
+        "y": 274,
+        "w": 186,
+        "h": 186,
+        "bottom": 460
+      },
+      "lane": {
+        "x": 16,
+        "y": 100,
+        "w": 288,
+        "h": 104,
+        "bottom": 204
+      },
+      "sceneStrip": {
+        "x": 0,
+        "y": 269,
+        "w": 320,
+        "h": 65,
+        "bottom": 334
+      },
+      "performer": {
+        "x": 6,
+        "y": 270,
+        "w": 64,
+        "h": 64,
+        "bottom": 334
+      },
+      "audience": {
+        "x": 250,
+        "y": 268.7,
+        "w": 64,
+        "h": 64,
+        "bottom": 332.7
+      },
+      "stripBgImage": "linear-gradient(90deg, rgba(23, 25, 25, 0.41), rgba(0, 0, 0, 0) 32%, rgba(0, 0, 0, 0) calc(100% - 112px), rgba(34, 28, 24, 0.92) calc(100% - 69px), rgba(34, 28, 24, 0.96)), url(\"https://hex4d.github.io/snare-mimic/assets/scenes/cafe.webp\")",
+      "crowdPoses": [
+        {
+          "row": "front",
+          "pose": "cheer"
+        }
+      ]
+    }
+  ],
+  "smallFirstAndRepeat": {
+    "first": {
+      "score": 100,
+      "passed": true,
+      "firstClear": true,
+      "counts": {
+        "exact": 33,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.75,
+      "outcome": "final",
+      "resPillText": "4 / 4 CLEAR",
+      "resPillClass": "pill all",
+      "resPillAnim": "stamp",
+      "resPillBorder": "3px double",
+      "resStory": "最後の一打。カップを置いた客が拍手する。",
+      "resStoryHidden": false,
+      "resNextNote": "",
+      "resNextNoteHidden": true,
+      "nextBtnText": "NEXT",
+      "nextBtnDisabled": true,
+      "feelSoundsCount": 33,
+      "feelGains": [
+        0.133,
+        0.04938,
+        0.04938,
+        0.161,
+        0.05977,
+        0.05977,
+        0.161,
+        0.05977,
+        0.05977,
+        0.05977,
+        0.161,
+        0.05977,
+        0.05977,
+        0.161,
+        0.05977,
+        0.05977,
+        0.161,
+        0.05977,
+        0.05977,
+        0.161,
+        0.05977,
+        0.05977,
+        0.161,
+        0.05977,
+        0.05977,
+        0.05977,
+        0.161,
+        0.05977,
+        0.10333,
+        0.05977,
+        0.10333,
+        0.05977,
+        0.161
+      ],
+      "rimCount": 33,
+      "rimMarks": {
+        "two": 3,
+        "four": 30
+      },
+      "crowdPosesResult": [
+        {
+          "row": "front",
+          "pose": "both"
+        }
+      ],
+      "unitReturnHits": [
+        {
+          "pos": "1.1·1",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "1.1·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "1.2·1",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "1.2·2",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "1.3·1",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "1.3·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "1.4·1",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "1.4·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "2.1·1",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "2.1·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "2.2·1",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "2.2·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "2.3·1",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "2.3·2",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "2.4·1",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "2.4·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "3.1·1",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "3.1·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "3.2·1",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "3.2·2",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "3.3·1",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "3.3·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "3.4·1",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "3.4·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "4.1·1",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "4.1·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "4.2·1",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "4.2·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "4.3·1",
+          "wantKind": "n",
+          "wantVel": 0.72,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "4.3·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "4.3·3",
+          "wantKind": "n",
+          "wantVel": 0.72,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "4.3·4",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "4.4",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        }
+      ],
+      "playHitsCount": 33,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 640,
+        "coversListenAndPlay": true
+      }
+    },
+    "repeat": {
+      "score": 100,
+      "passed": true,
+      "firstClear": false,
+      "counts": {
+        "exact": 33,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "heat": 0.75,
+      "outcome": "clear",
+      "resPillText": "4 / 4 CLEAR",
+      "resPillClass": "pill ok repeat",
+      "resPillAnim": "none",
+      "resPillBorder": "1px solid",
+      "resStory": "客席から、もう一度拍手。",
+      "resStoryHidden": false,
+      "resNextNote": "",
+      "resNextNoteHidden": true,
+      "nextBtnText": "NEXT",
+      "nextBtnDisabled": true,
+      "feelSoundsCount": 33,
+      "feelGains": [
+        0.133,
+        0.04938,
+        0.04938,
+        0.161,
+        0.05977,
+        0.05977,
+        0.161,
+        0.05977,
+        0.05977,
+        0.05977,
+        0.161,
+        0.05977,
+        0.05977,
+        0.161,
+        0.05977,
+        0.05977,
+        0.161,
+        0.05977,
+        0.05977,
+        0.161,
+        0.05977,
+        0.05977,
+        0.161,
+        0.05977,
+        0.05977,
+        0.05977,
+        0.161,
+        0.05977,
+        0.10333,
+        0.05977,
+        0.10333,
+        0.05977,
+        0.161
+      ],
+      "rimCount": 33,
+      "rimMarks": {
+        "two": 3,
+        "four": 30
+      },
+      "crowdPosesResult": [
+        {
+          "row": "front",
+          "pose": "both"
+        }
+      ],
+      "unitReturnHits": [
+        {
+          "pos": "1.1·1",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "1.1·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "1.2·1",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "1.2·2",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "1.3·1",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "1.3·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "1.4·1",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "1.4·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "2.1·1",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "2.1·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "2.2·1",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "2.2·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "2.3·1",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "2.3·2",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "2.4·1",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "2.4·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "3.1·1",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "3.1·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "3.2·1",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "3.2·2",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "3.3·1",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "3.3·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "3.4·1",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "3.4·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "4.1·1",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "4.1·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "4.2·1",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "4.2·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "4.3·1",
+          "wantKind": "n",
+          "wantVel": 0.72,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "4.3·2",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "4.3·3",
+          "wantKind": "n",
+          "wantVel": 0.72,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "4.3·4",
+          "wantKind": "g",
+          "wantVel": 0.48,
+          "gotVel": null,
+          "gotAccent": null
+        },
+        {
+          "pos": "4.4",
+          "wantKind": "A",
+          "wantVel": 1,
+          "gotVel": null,
+          "gotAccent": null
+        }
+      ],
+      "playHitsCount": 33,
+      "bgmSchedule": {
+        "hasBgmObj": true,
+        "oscCount": 640,
+        "coversListenAndPlay": true
+      }
+    }
+  },
+  "rmResult": {
+    "score": 100,
+    "passed": true,
+    "pillAnim": "none",
+    "layout": {
+      "innerW": 320,
+      "innerH": 480,
+      "scrollW": 320,
+      "scrollH": 480,
+      "pad": {
+        "x": 67,
+        "y": 274,
+        "w": 186,
+        "h": 186,
+        "bottom": 460
+      },
+      "lane": {
+        "x": 16,
+        "y": 100,
+        "w": 288,
+        "h": 104,
+        "bottom": 204
+      },
+      "sceneStrip": {
+        "x": 0,
+        "y": 269,
+        "w": 320,
+        "h": 65,
+        "bottom": 334
+      },
+      "performer": {
+        "x": 6,
+        "y": 270,
+        "w": 64,
+        "h": 64,
+        "bottom": 334
+      },
+      "audience": {
+        "x": 250,
+        "y": 270,
+        "w": 64,
+        "h": 64,
+        "bottom": 334
+      },
+      "stripBgImage": "linear-gradient(90deg, rgba(23, 25, 25, 0.41), rgba(0, 0, 0, 0) 32%, rgba(0, 0, 0, 0) calc(100% - 112px), rgba(34, 28, 24, 0.92) calc(100% - 69px), rgba(34, 28, 24, 0.96)), url(\"https://hex4d.github.io/snare-mimic/assets/scenes/cafe.webp\")",
+      "crowdPoses": [
+        {
+          "row": "front",
+          "pose": "cheer"
+        }
+      ]
+    }
+  },
+  "practice24Tags": [
+    {
+      "id": "b1",
+      "level": "beginner",
+      "name": "FIRST HIT",
+      "tags": [
+        "ACCENT"
+      ]
+    },
+    {
+      "id": "b2",
+      "level": "beginner",
+      "name": "ROCK FILL",
+      "tags": [
+        "ACCENT"
+      ]
+    },
+    {
+      "id": "b3",
+      "level": "beginner",
+      "name": "MARCH STEP",
+      "tags": [
+        "ACCENT"
+      ]
+    },
+    {
+      "id": "b5",
+      "level": "beginner",
+      "name": "COUNT OFF",
+      "tags": [
+        "ACCENT"
+      ]
+    },
+    {
+      "id": 1,
+      "level": "beginner",
+      "name": "BACKBEAT CALL",
+      "tags": [
+        "ACCENT"
+      ]
+    },
+    {
+      "id": "b6",
+      "level": "beginner",
+      "name": "SIXTEEN RUN",
+      "tags": [
+        "ACCENT"
+      ]
+    },
+    {
+      "id": "i1",
+      "level": "intermediate",
+      "name": "OFFBEAT",
+      "tags": [
+        "ACCENT"
+      ]
+    },
+    {
+      "id": 2,
+      "level": "intermediate",
+      "name": "GHOST FUNK",
+      "tags": [
+        "ACCENT",
+        "GHOST"
+      ]
+    },
+    {
+      "id": "i3",
+      "level": "intermediate",
+      "name": "DISPLACED THREES",
+      "tags": [
+        "ACCENT"
+      ]
+    },
+    {
+      "id": "i4",
+      "level": "intermediate",
+      "name": "SECOND LINE",
+      "tags": [
+        "ACCENT",
+        "GHOST"
+      ]
+    },
+    {
+      "id": "i5",
+      "level": "intermediate",
+      "name": "STOP AND GO",
+      "tags": [
+        "ACCENT"
+      ]
+    },
+    {
+      "id": "i6",
+      "level": "intermediate",
+      "name": "PUSH BEAT",
+      "tags": [
+        "ACCENT",
+        "GHOST"
+      ]
+    },
+    {
+      "id": 3,
+      "level": "advanced",
+      "name": "TRIPLET ROLL",
+      "tags": [
+        "ACCENT",
+        "TRIPLET"
+      ]
+    },
+    {
+      "id": 4,
+      "level": "advanced",
+      "name": "FLAM FILL",
+      "tags": [
+        "ACCENT",
+        "32ND",
+        "FLAM"
+      ]
+    },
+    {
+      "id": "a5",
+      "level": "advanced",
+      "name": "LESSON 25",
+      "tags": [
+        "ACCENT",
+        "32ND",
+        "FLAM",
+        "DRAG"
+      ]
+    },
+    {
+      "id": "a3",
+      "level": "advanced",
+      "name": "SWISS ARMY",
+      "tags": [
+        "ACCENT",
+        "TRIPLET",
+        "FLAM",
+        "DRAG"
+      ]
+    },
+    {
+      "id": 5,
+      "level": "advanced",
+      "name": "STREET CADENCE",
+      "tags": [
+        "ACCENT",
+        "TRIPLET",
+        "FLAM",
+        "DRAG",
+        "RUFF"
+      ]
+    },
+    {
+      "id": 6,
+      "level": "advanced",
+      "name": "LINEAR BREAK",
+      "tags": [
+        "ACCENT",
+        "TRIPLET",
+        "32ND",
+        "FLAM",
+        "RUFF"
+      ]
+    },
+    {
+      "id": "x1",
+      "level": "extreme",
+      "name": "MACHINE GUN",
+      "tags": [
+        "ACCENT",
+        "TRIPLET",
+        "32ND",
+        "FLAM"
+      ]
+    },
+    {
+      "id": "x3",
+      "level": "extreme",
+      "name": "GHOST RIOT",
+      "tags": [
+        "ACCENT",
+        "GHOST",
+        "32ND"
+      ]
+    },
+    {
+      "id": "x2",
+      "level": "extreme",
+      "name": "DRUM CORPS",
+      "tags": [
+        "ACCENT",
+        "TRIPLET",
+        "32ND",
+        "FLAM",
+        "DRAG",
+        "RUFF"
+      ]
+    },
+    {
+      "id": "x4",
+      "level": "extreme",
+      "name": "TRIPLET STORM",
+      "tags": [
+        "ACCENT",
+        "TRIPLET",
+        "32ND",
+        "FLAM",
+        "RUFF"
+      ]
+    },
+    {
+      "id": "x5",
+      "level": "extreme",
+      "name": "BLAST CHAMBER",
+      "tags": [
+        "ACCENT",
+        "TRIPLET",
+        "32ND",
+        "FLAM",
+        "DRAG"
+      ]
+    },
+    {
+      "id": 7,
+      "level": "extreme",
+      "name": "THE GAUNTLET",
+      "tags": [
+        "ACCENT",
+        "TRIPLET",
+        "32ND",
+        "FLAM",
+        "DRAG",
+        "RUFF"
+      ]
+    }
+  ],
+  "existingResults": [
+    {
+      "name": "FIRST HIT",
+      "level": "beginner",
+      "song": false,
+      "tags": [
+        "ACCENT"
+      ],
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 6,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "resPillText": "CLEARED",
+      "hasBgmObj": false,
+      "songPlays": 0
+    },
+    {
+      "name": "GHOST FUNK",
+      "level": "intermediate",
+      "song": false,
+      "tags": [
+        "ACCENT",
+        "GHOST"
+      ],
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 21,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "resPillText": "CLEARED",
+      "hasBgmObj": false,
+      "songPlays": 0
+    },
+    {
+      "name": "TRIPLET ROLL",
+      "level": "advanced",
+      "song": false,
+      "tags": [
+        "ACCENT",
+        "TRIPLET"
+      ],
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 14,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "resPillText": "CLEARED",
+      "hasBgmObj": false,
+      "songPlays": 0
+    },
+    {
+      "name": "THE GAUNTLET",
+      "level": "extreme",
+      "song": false,
+      "tags": [
+        "ACCENT",
+        "TRIPLET",
+        "32ND",
+        "FLAM",
+        "DRAG",
+        "RUFF"
+      ],
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 112,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "resPillText": "ALL CLEAR",
+      "hasBgmObj": false,
+      "songPlays": 0
+    },
+    {
+      "name": "SHINING STAR",
+      "level": "song",
+      "song": true,
+      "tags": [
+        "ACCENT",
+        "GHOST",
+        "FLAM"
+      ],
+      "score": 100,
+      "passed": true,
+      "counts": {
+        "exact": 64,
+        "off": 0,
+        "miss": 0,
+        "extra": 0
+      },
+      "resPillText": "CLEARED",
+      "hasBgmObj": false,
+      "songPlays": 1
+    }
+  ],
+  "pageErrors": []
+}
