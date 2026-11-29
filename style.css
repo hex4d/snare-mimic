@@ -253,6 +253,7 @@ canvas.minimap.result { height: 44px; }
 .actions { flex: none; display: flex; gap: 10px; margin-top: 6px; }
 .actions .btn { height: 48px; font-size: 26px; }
 #result:is([data-outcome="clear"],[data-outcome="final"]) .pill { animation: stamp .31s cubic-bezier(.2,.8,.2,1); }
+#result[data-outcome="clear"] .pill.repeat { animation: none; transform: none; border: 1px solid; }
 @keyframes stamp { from { opacity: .2; transform: translateY(-3px) rotate(-10deg) scale(1.23); }
   65% { transform: translateY(1px) rotate(-4deg) scale(.96); } }
 .result-map { position: relative; flex: none; overflow: hidden; }
@@ -393,6 +394,7 @@ canvas.minimap.result { height: 44px; }
 .scene-chapter .snare-art { background-position: center var(--focus, 50%); }
 .scene-chapter .tagline { display: grid; gap: 3px; font-size: clamp(19px, 5.8vw, 26px); }
 .scene-chapter .venue-entry { line-height: 1.3; }
+.entry-phrase { display: inline-block; max-width: 100%; }
 .scene-chapter .scene-strip { background: linear-gradient(90deg, #17191969, transparent 32% 62%, #191818a6), var(--room) center var(--focus, 50%) / cover; }
 .scene-chapter .scene-performer { filter: drop-shadow(1px 1px 0 #211b17); }
 .scene-chapter .stage-pills { grid-template-columns: repeat(4, minmax(0,1fr)); }
@@ -410,7 +412,10 @@ canvas.minimap.result { height: 44px; }
 }
 /* 売り場の帯には試食台を寄せて切り出す。スネアは左袖の一台。 */
 #app[data-venue="super"] .scene-strip { background-size: auto, 230% auto; background-position: center, left 52%; }
+/* カフェの右袖だけを暗くし、テラスの椅子の手前に客席を浮かべる。 */
+#app[data-venue="cafe"] .scene-strip {
+  background-image: linear-gradient(90deg, #17191969, transparent 32%, transparent calc(100% - var(--wing) - 48px),
+    #221c18eb calc(100% - var(--wing) - 5px), #221c18f5), var(--room); }
 @media (max-height: 550px) {
-  .scene-chapter .stage-pills ~ .logo { position: relative; z-index: 1; align-self: flex-start;
-    margin: 3px 0 -22px; padding: 3px 5px; font-size: 20px; line-height: .8; background: var(--bg); }
+  .scene-chapter .stage-pills ~ .logo { margin: 4px 0; font-size: 20px; line-height: 1; }
 }
