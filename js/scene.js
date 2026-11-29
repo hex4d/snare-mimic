@@ -60,10 +60,6 @@ function drawCrowd() {
   audience.style.opacity = listening ? '.72' : String(.72 + .28 * heat);
   for (const row of cast.children) {
     const layer = row.dataset.row;
-    if (layer === 'feet') {
-      row.style.opacity = event === 'final-fail' ? '1' : '0';
-      continue;
-    }
     if (venue === 'beginner') {
       row.style.opacity = !listening && (heat >= .18 || cleared) ? '1' : '0';
       continue;
@@ -72,6 +68,7 @@ function drawCrowd() {
     const level = Math.min(3, Math.max(0, Math.floor((heat - delay) * 4)));
     let pose = listening ? 'listen' : poses[level];
     if (fill && layer === 'front' && pose !== 'both') pose = 'cheer';
+    if (event === 'final-fail' && layer === 'front') pose = 'wait';
     if (cleared) pose = 'both';
     if (layer === 'balcony' && pose === 'both' && event !== 'final-clear') pose = 'cheer';
     if (row.dataset.pose === pose) continue;
