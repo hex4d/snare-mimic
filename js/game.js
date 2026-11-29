@@ -244,6 +244,8 @@ function startStage(i) {
   // 曲は譜面の頭に休符があり（歌い出しの弱起）、最初の音の手前から受け付ける
   const lead = ph.song && first ? first.ms : 0;
   const minMs = first && first.graces.length ? firstHit - 60 : lead - Math.max(60, Math.min(90, first ? first.early.good : 60));
+  // 演出側の効果音が同じ音の出口（遅れの補正・コンプレッサー込み）を使えるように渡す
+  fx.audio?.({ ctx: audio.ctx, dest: audio.bus, latency: () => audio.latency() });
   run = { i, ph, taps: [], consumed: new Array(ph.hits.length).fill(false), phase: '', lastBeat: -1, lit: 0, minMs, heat: 0, lastMiss: 0 };
   storyState.setResume(ph.id);
   setVenue(ph, i);
