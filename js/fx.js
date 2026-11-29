@@ -74,6 +74,19 @@ let lastVerdict;
 const pending = new Map();
 const active = new Map();
 let frame = 0;
+let appliedPose;
+
+// 同じフレームでは強い打撃を優先し、すでに出した姿勢の戻りタイマーを延ばさない。
+function strikePending() {
+  let pose;
+  if (pending.has('accent')) pose = 'accent';
+  else if (pending.has('normal')) pose = 'normal';
+  else if (pending.has('ghost') || pending.has('grace')) pose = 'ghost';
+  if (pose && pose !== appliedPose) {
+    strike(pose);
+    appliedPose = pose;
+  }
+}
 
 function renderHits() {
   frame = 0;
@@ -98,10 +111,9 @@ function renderHits() {
       duration: ms, easing: 'ease-out',
     }));
   }
-  if (pending.has('accent')) strike('accent');
-  else if (pending.has('normal')) strike('normal');
-  else if (pending.has('ghost') || pending.has('grace')) strike('ghost');
+  strikePending();
   pending.clear();
+  appliedPose = undefined;
 }
 
 function pulse(name, strength) {
@@ -113,6 +125,7 @@ function resetPad() {
   cancelAnimationFrame(frame);
   frame = 0;
   pending.clear();
+  appliedPose = undefined;
   for (const animation of active.values()) animation.cancel();
   active.clear();
 }
@@ -150,6 +163,7 @@ export const fx = {
   },
   modelHit(hit) {
     pulse(voice(hit), .64 + hit.vel * .34);
+    strikePending();
   },
   tap(hit) {
     if (!hit.live) {
