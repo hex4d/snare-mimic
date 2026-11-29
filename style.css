@@ -241,8 +241,6 @@ canvas.minimap.result { height: 44px; }
 @keyframes stamp-echo { from { opacity: .8; transform: scale(1); } to { opacity: 0; transform: scale(1.35); } }
 
 @media (max-height: 700px) {
-  .song-panel:not([hidden]) ~ .tagline { display: none; }
-  .song-panel:not([hidden]) ~ .snare-art { margin-bottom: 8px; }
   .heading { height: 60px; }
   .h-big { font-size: 40px; }
   .heading.count .h-big { font-size: 38px; }
@@ -344,6 +342,8 @@ canvas.minimap.result { height: 44px; }
   .logo { font-size: min(24vw, 12dvh); margin-block: 8px; }
 }
 @media (max-height: 610px) {
+  .song-panel:not([hidden]) ~ .tagline { display: none; }
+  .song-panel:not([hidden]) ~ .snare-art { margin-bottom: 8px; }
   #result { overflow-y: auto; }
   #result > .scene-strip { --wing: 28px; height: 29px; margin: 0; }
   #resLane { height: 75px; }
