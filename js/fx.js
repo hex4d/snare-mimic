@@ -9,6 +9,7 @@
 //                      verdict はその場の目安：'exact' | 'off' | 'extra' | 'grace'（確定の判定は結果で出る）。deltaMs は近い本体とのずれ（+ は遅い）
 //   result(info)       結果が出た。{ score, passed, final, allClear, counts }
 import { STAGES, SONGS, PASS_SCORE } from './phrases.js';
+import { connectFeelAudio, feelTap, resetFeel } from './feel.js';
 import { setVenue, setCrowd, scenePhase, strike, crowdBeat } from './scene.js';
 
 const stages = [...STAGES, ...SONGS];
@@ -139,8 +140,13 @@ function voice({ accent, grace, ghost }) {
 
 export const fx = {
   venue: setVenue,
-  crowd: setCrowd,
+  audio: connectFeelAudio,
+  crowd(info) {
+    if (info.event === 'miss' || info.event === 'reset') resetFeel();
+    setCrowd(info);
+  },
   phase(name, info) {
+    if (name === 'result' || name === 'title') resetFeel();
     scenePhase(name);
     game.classList.toggle('song', !!info.song);
     if (name === 'result') {
@@ -170,6 +176,7 @@ export const fx = {
       pulse('idle', .48);
       return;
     }
+    feelTap(hit, game.classList.contains('song'));
     pulse(voice(hit), .7 + hit.vel * .3);
     lastVerdict = hit;
     pulse('verdict', 1);
