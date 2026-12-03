@@ -1,0 +1,3111 @@
+{
+  "entry": {
+    "390x664": {
+      "entryRect": {
+        "text": "REALTIME 試作 →",
+        "href": "realtime.html",
+        "x": 255,
+        "y": 410,
+        "w": 119,
+        "h": 28,
+        "scrollW": 390,
+        "innerW": 390
+      },
+      "titleShot": "entry-title-390x664.webp",
+      "rtMenuShot": "rt-menu-390x664.webp",
+      "rtLayout": {
+        "url": "https://hex4d.github.io/snare-mimic/realtime.html",
+        "scrollW": 390,
+        "innerW": 390,
+        "scrollH": 664,
+        "innerH": 664
+      },
+      "errs": []
+    },
+    "320x480": {
+      "entryRect": {
+        "text": "REALTIME 試作 →",
+        "href": "realtime.html",
+        "x": 185,
+        "y": 303,
+        "w": 119,
+        "h": 28,
+        "scrollW": 320,
+        "innerW": 320
+      },
+      "titleShot": "entry-title-320x480.webp",
+      "rtMenuShot": "rt-menu-320x480.webp",
+      "rtLayout": {
+        "url": "https://hex4d.github.io/snare-mimic/realtime.html",
+        "scrollW": 320,
+        "innerW": 320,
+        "scrollH": 480,
+        "innerH": 480
+      },
+      "errs": []
+    }
+  },
+  "runs": [
+    {
+      "label": "track-skilled-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "menuMetrics": {
+        "innerW": 390,
+        "innerH": 664,
+        "scrollW": 390,
+        "scrollH": 664,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 115,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 186
+      },
+      "plannedTaps": 186,
+      "res": {
+        "id": "track",
+        "score": 98,
+        "counts": {
+          "exact": 182,
+          "off": 4,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 12.12,
+        "maxCombo": 186,
+        "secs": [
+          {
+            "name": "KICK IN",
+            "pct": "95%"
+          },
+          {
+            "name": "GROOVE",
+            "pct": "98%"
+          },
+          {
+            "name": "BREAK",
+            "pct": "100%"
+          },
+          {
+            "name": "BUILD UP",
+            "pct": "100%"
+          },
+          {
+            "name": "DROP",
+            "pct": "99%"
+          },
+          {
+            "name": "LAST CALL",
+            "pct": "100%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 4958,
+        "avgFrameMs": 17.12,
+        "slowFrames": 33,
+        "drift": [
+          {
+            "perfElapsed": 5002.1,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002.1,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 19992.38
+          },
+          {
+            "perfElapsed": 25002.1,
+            "rtDelta": 24993.38
+          },
+          {
+            "perfElapsed": 30002.1,
+            "rtDelta": 30000.18
+          },
+          {
+            "perfElapsed": 35002.1,
+            "rtDelta": 34992.47
+          },
+          {
+            "perfElapsed": 40002.1,
+            "rtDelta": 40007.98
+          },
+          {
+            "perfElapsed": 45002.1,
+            "rtDelta": 45000.27
+          },
+          {
+            "perfElapsed": 50002.1,
+            "rtDelta": 49946.12
+          },
+          {
+            "perfElapsed": 55008.9,
+            "rtDelta": 54958.73
+          },
+          {
+            "perfElapsed": 60010.2,
+            "rtDelta": 59814.6
+          },
+          {
+            "perfElapsed": 65003,
+            "rtDelta": 64806.89
+          },
+          {
+            "perfElapsed": 70000.6,
+            "rtDelta": 69166.44
+          },
+          {
+            "perfElapsed": 75002.1,
+            "rtDelta": 73923.63
+          },
+          {
+            "perfElapsed": 80004.9,
+            "rtDelta": 78773.7
+          }
+        ],
+        "tapCount": 186
+      },
+      "takenShots": [
+        {
+          "name": "play-390-leadin",
+          "file": "play-390-leadin.webp",
+          "targetMs": 2200,
+          "section": "LEAD IN"
+        },
+        {
+          "name": "play-390-kickin",
+          "file": "play-390-kickin.webp",
+          "targetMs": 8500,
+          "section": "KICK IN"
+        },
+        {
+          "name": "play-390-groove",
+          "file": "play-390-groove.webp",
+          "targetMs": 29000,
+          "section": "GROOVE"
+        },
+        {
+          "name": "play-390-break",
+          "file": "play-390-break.webp",
+          "targetMs": 37500,
+          "section": "BREAK"
+        },
+        {
+          "name": "play-390-buildup",
+          "file": "play-390-buildup.webp",
+          "targetMs": 48500,
+          "section": "BUILD UP"
+        },
+        {
+          "name": "play-390-drop",
+          "file": "play-390-drop.webp",
+          "targetMs": 52000,
+          "section": "DROP"
+        },
+        {
+          "name": "play-390-lastcall",
+          "file": "play-390-lastcall.webp",
+          "targetMs": 78500,
+          "section": "LAST CALL"
+        }
+      ],
+      "resultShot": "track-skilled-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "track-normal-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "menuMetrics": {
+        "innerW": 390,
+        "innerH": 664,
+        "scrollW": 390,
+        "scrollH": 664,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 115,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 186
+      },
+      "plannedTaps": 189,
+      "res": {
+        "id": "track",
+        "score": 88,
+        "counts": {
+          "exact": 144,
+          "off": 42,
+          "miss": 0,
+          "extra": 3
+        },
+        "mean": 19.17,
+        "maxCombo": 67,
+        "secs": [
+          {
+            "name": "KICK IN",
+            "pct": "95%"
+          },
+          {
+            "name": "GROOVE",
+            "pct": "83%"
+          },
+          {
+            "name": "BREAK",
+            "pct": "83%"
+          },
+          {
+            "name": "BUILD UP",
+            "pct": "87%"
+          },
+          {
+            "name": "DROP",
+            "pct": "89%"
+          },
+          {
+            "name": "LAST CALL",
+            "pct": "91%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 5018,
+        "avgFrameMs": 17,
+        "slowFrames": 21,
+        "drift": [
+          {
+            "perfElapsed": 5000.2,
+            "rtDelta": 4976.29
+          },
+          {
+            "perfElapsed": 10000.2,
+            "rtDelta": 9991.8
+          },
+          {
+            "perfElapsed": 15000.1,
+            "rtDelta": 14984.09
+          },
+          {
+            "perfElapsed": 20000.1,
+            "rtDelta": 19976.38
+          },
+          {
+            "perfElapsed": 25000.1,
+            "rtDelta": 24991.89
+          },
+          {
+            "perfElapsed": 30000.2,
+            "rtDelta": 29984.18
+          },
+          {
+            "perfElapsed": 35000.1,
+            "rtDelta": 34976.47
+          },
+          {
+            "perfElapsed": 40000.1,
+            "rtDelta": 39991.98
+          },
+          {
+            "perfElapsed": 45000.2,
+            "rtDelta": 44984.27
+          },
+          {
+            "perfElapsed": 50000.2,
+            "rtDelta": 49930.12
+          },
+          {
+            "perfElapsed": 55004.6,
+            "rtDelta": 54925.32
+          },
+          {
+            "perfElapsed": 60001.7,
+            "rtDelta": 59914.7
+          },
+          {
+            "perfElapsed": 65019.7,
+            "rtDelta": 64892.48
+          },
+          {
+            "perfElapsed": 70000.5,
+            "rtDelta": 68639.6
+          },
+          {
+            "perfElapsed": 75000.6,
+            "rtDelta": 73568.04
+          },
+          {
+            "perfElapsed": 80000.2,
+            "rtDelta": 78421.01
+          },
+          {
+            "perfElapsed": 85000.2,
+            "rtDelta": 83320.42
+          }
+        ],
+        "tapCount": 189
+      },
+      "takenShots": [],
+      "resultShot": "track-normal-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "track-skilled-320",
+      "vp": {
+        "width": 320,
+        "height": 480
+      },
+      "menuMetrics": {
+        "innerW": 320,
+        "innerH": 480,
+        "scrollW": 320,
+        "scrollH": 480,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 92,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 92,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 92,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 92,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 92,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 320,
+        "h": 280,
+        "padW": 136,
+        "padH": 136,
+        "noteCount": 186
+      },
+      "plannedTaps": 186,
+      "res": {
+        "id": "track",
+        "score": 98,
+        "counts": {
+          "exact": 181,
+          "off": 5,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 12.04,
+        "maxCombo": 186,
+        "secs": [
+          {
+            "name": "KICK IN",
+            "pct": "95%"
+          },
+          {
+            "name": "GROOVE",
+            "pct": "98%"
+          },
+          {
+            "name": "BREAK",
+            "pct": "100%"
+          },
+          {
+            "name": "BUILD UP",
+            "pct": "100%"
+          },
+          {
+            "name": "DROP",
+            "pct": "99%"
+          },
+          {
+            "name": "LAST CALL",
+            "pct": "99%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 480,
+          "scrollH": 480,
+          "innerW": 320,
+          "scrollW": 320
+        },
+        "frames": 5029,
+        "avgFrameMs": 16.96,
+        "slowFrames": 18,
+        "drift": [
+          {
+            "perfElapsed": 5002.2,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 9984.58
+          },
+          {
+            "perfElapsed": 15002.1,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 19992.38
+          },
+          {
+            "perfElapsed": 25002.1,
+            "rtDelta": 24984.67
+          },
+          {
+            "perfElapsed": 30002.1,
+            "rtDelta": 30000.18
+          },
+          {
+            "perfElapsed": 35002.1,
+            "rtDelta": 34992.47
+          },
+          {
+            "perfElapsed": 40002.1,
+            "rtDelta": 40007.98
+          },
+          {
+            "perfElapsed": 45002.1,
+            "rtDelta": 45000.27
+          },
+          {
+            "perfElapsed": 50002.3,
+            "rtDelta": 49969.34
+          },
+          {
+            "perfElapsed": 55002.1,
+            "rtDelta": 54941.32
+          },
+          {
+            "perfElapsed": 60002.4,
+            "rtDelta": 59776.87
+          },
+          {
+            "perfElapsed": 65002.1,
+            "rtDelta": 64783.67
+          },
+          {
+            "perfElapsed": 70002.2,
+            "rtDelta": 68754.29
+          },
+          {
+            "perfElapsed": 75005.8,
+            "rtDelta": 73572.43
+          },
+          {
+            "perfElapsed": 80004.2,
+            "rtDelta": 78425.4
+          },
+          {
+            "perfElapsed": 85002.1,
+            "rtDelta": 83278.37
+          }
+        ],
+        "tapCount": 186
+      },
+      "takenShots": [],
+      "resultShot": "track-skilled-320-result.webp",
+      "errs": []
+    },
+    {
+      "label": "track-normal-320",
+      "vp": {
+        "width": 320,
+        "height": 480
+      },
+      "menuMetrics": {
+        "innerW": 320,
+        "innerH": 480,
+        "scrollW": 320,
+        "scrollH": 480,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 92,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 92,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 92,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 92,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 92,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 320,
+        "h": 280,
+        "padW": 136,
+        "padH": 136,
+        "noteCount": 186
+      },
+      "plannedTaps": 189,
+      "res": {
+        "id": "track",
+        "score": 88,
+        "counts": {
+          "exact": 143,
+          "off": 43,
+          "miss": 0,
+          "extra": 3
+        },
+        "mean": 19.18,
+        "maxCombo": 67,
+        "secs": [
+          {
+            "name": "KICK IN",
+            "pct": "93%"
+          },
+          {
+            "name": "GROOVE",
+            "pct": "85%"
+          },
+          {
+            "name": "BREAK",
+            "pct": "83%"
+          },
+          {
+            "name": "BUILD UP",
+            "pct": "87%"
+          },
+          {
+            "name": "DROP",
+            "pct": "87%"
+          },
+          {
+            "name": "LAST CALL",
+            "pct": "92%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 480,
+          "scrollH": 480,
+          "innerW": 320,
+          "scrollW": 320
+        },
+        "frames": 5058,
+        "avgFrameMs": 16.99,
+        "slowFrames": 16,
+        "drift": [
+          {
+            "perfElapsed": 5002.3,
+            "rtDelta": 5015.51
+          },
+          {
+            "perfElapsed": 10002.2,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002.2,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.2,
+            "rtDelta": 20015.6
+          },
+          {
+            "perfElapsed": 25002.2,
+            "rtDelta": 25007.89
+          },
+          {
+            "perfElapsed": 30002.2,
+            "rtDelta": 30000.18
+          },
+          {
+            "perfElapsed": 35002.1,
+            "rtDelta": 35015.69
+          },
+          {
+            "perfElapsed": 40002.1,
+            "rtDelta": 40007.98
+          },
+          {
+            "perfElapsed": 45002.2,
+            "rtDelta": 45000.27
+          },
+          {
+            "perfElapsed": 50002.1,
+            "rtDelta": 49946.12
+          },
+          {
+            "perfElapsed": 55002.2,
+            "rtDelta": 54868.75
+          },
+          {
+            "perfElapsed": 60002.7,
+            "rtDelta": 59768.16
+          },
+          {
+            "perfElapsed": 65009,
+            "rtDelta": 64757.55
+          },
+          {
+            "perfElapsed": 70004.2,
+            "rtDelta": 68310.2
+          },
+          {
+            "perfElapsed": 75003.4,
+            "rtDelta": 72962.9
+          },
+          {
+            "perfElapsed": 80002.1,
+            "rtDelta": 77879.73
+          },
+          {
+            "perfElapsed": 85002.1,
+            "rtDelta": 82686.26
+          }
+        ],
+        "tapCount": 189
+      },
+      "takenShots": [
+        {
+          "name": "play-320-kickin",
+          "file": "play-320-kickin.webp",
+          "targetMs": 8500,
+          "section": "KICK IN"
+        },
+        {
+          "name": "play-320-buildup",
+          "file": "play-320-buildup.webp",
+          "targetMs": 48500,
+          "section": "BUILD UP"
+        },
+        {
+          "name": "play-320-drop",
+          "file": "play-320-drop.webp",
+          "targetMs": 52000,
+          "section": "DROP"
+        }
+      ],
+      "resultShot": "track-normal-320-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p1-skilled-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "menuMetrics": {
+        "innerW": 390,
+        "innerH": 664,
+        "scrollW": 390,
+        "scrollH": 664,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 115,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 19
+      },
+      "plannedTaps": 19,
+      "res": {
+        "id": "p1",
+        "score": 97,
+        "counts": {
+          "exact": 18,
+          "off": 1,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 11.55,
+        "maxCombo": 19,
+        "secs": [
+          {
+            "name": "2・4拍",
+            "pct": "97%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1304,
+        "avgFrameMs": 16.66,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5000.1,
+            "rtDelta": 5015.51
+          },
+          {
+            "perfElapsed": 10000,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15000.1,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20000.1,
+            "rtDelta": 20015.6
+          }
+        ],
+        "tapCount": 19
+      },
+      "takenShots": [],
+      "resultShot": "p1-skilled-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p2-skilled-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "menuMetrics": {
+        "innerW": 390,
+        "innerH": 664,
+        "scrollW": 390,
+        "scrollH": 664,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 115,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 39
+      },
+      "plannedTaps": 39,
+      "res": {
+        "id": "p2",
+        "score": 97,
+        "counts": {
+          "exact": 37,
+          "off": 2,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 14,
+        "maxCombo": 39,
+        "secs": [
+          {
+            "name": "裏拍",
+            "pct": "97%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1304,
+        "avgFrameMs": 16.66,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5002.1,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10002,
+            "rtDelta": 9987.48
+          },
+          {
+            "perfElapsed": 15002,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002,
+            "rtDelta": 19992.38
+          }
+        ],
+        "tapCount": 39
+      },
+      "takenShots": [],
+      "resultShot": null,
+      "errs": []
+    },
+    {
+      "label": "p3-skilled-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "menuMetrics": {
+        "innerW": 390,
+        "innerH": 664,
+        "scrollW": 390,
+        "scrollH": 664,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 115,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 35
+      },
+      "plannedTaps": 35,
+      "res": {
+        "id": "p3",
+        "score": 100,
+        "counts": {
+          "exact": 35,
+          "off": 0,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 14.73,
+        "maxCombo": 35,
+        "secs": [
+          {
+            "name": "16分の拾い",
+            "pct": "100%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1304,
+        "avgFrameMs": 16.66,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5002.2,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002.1,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 20009.8
+          }
+        ],
+        "tapCount": 35
+      },
+      "takenShots": [],
+      "resultShot": null,
+      "errs": []
+    },
+    {
+      "label": "p4-skilled-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "menuMetrics": {
+        "innerW": 390,
+        "innerH": 664,
+        "scrollW": 390,
+        "scrollH": 664,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 115,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 35
+      },
+      "plannedTaps": 35,
+      "res": {
+        "id": "p4",
+        "score": 100,
+        "counts": {
+          "exact": 35,
+          "off": 0,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 11.27,
+        "maxCombo": 35,
+        "secs": [
+          {
+            "name": "3・3・2",
+            "pct": "100%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1304,
+        "avgFrameMs": 16.65,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5003.7,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10003.2,
+            "rtDelta": 9984.58
+          },
+          {
+            "perfElapsed": 15003.2,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.5,
+            "rtDelta": 19992.38
+          }
+        ],
+        "tapCount": 35
+      },
+      "takenShots": [],
+      "resultShot": null,
+      "errs": []
+    },
+    {
+      "label": "p5-skilled-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "menuMetrics": {
+        "innerW": 390,
+        "innerH": 664,
+        "scrollW": 390,
+        "scrollH": 664,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 115,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 53
+      },
+      "plannedTaps": 53,
+      "res": {
+        "id": "p5",
+        "score": 99,
+        "counts": {
+          "exact": 52,
+          "off": 1,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 11.56,
+        "maxCombo": 53,
+        "secs": [
+          {
+            "name": "連打",
+            "pct": "99%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1304,
+        "avgFrameMs": 16.66,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5000.1,
+            "rtDelta": 5015.51
+          },
+          {
+            "perfElapsed": 10000.1,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15000.1,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20000.1,
+            "rtDelta": 20015.6
+          }
+        ],
+        "tapCount": 53
+      },
+      "takenShots": [],
+      "resultShot": null,
+      "errs": []
+    },
+    {
+      "label": "p1-normal-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "menuMetrics": {
+        "innerW": 390,
+        "innerH": 664,
+        "scrollW": 390,
+        "scrollH": 664,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 115,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 19
+      },
+      "plannedTaps": 20,
+      "res": {
+        "id": "p1",
+        "score": 82,
+        "counts": {
+          "exact": 13,
+          "off": 6,
+          "miss": 0,
+          "extra": 1
+        },
+        "mean": 22.67,
+        "maxCombo": 15,
+        "secs": [
+          {
+            "name": "2・4拍",
+            "pct": "83%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1291,
+        "avgFrameMs": 16.82,
+        "slowFrames": 3,
+        "drift": [
+          {
+            "perfElapsed": 5002.2,
+            "rtDelta": 5015.51
+          },
+          {
+            "perfElapsed": 10003.2,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002.5,
+            "rtDelta": 15017.51
+          },
+          {
+            "perfElapsed": 20002.6,
+            "rtDelta": 20015.6
+          }
+        ],
+        "tapCount": 20
+      },
+      "takenShots": [
+        {
+          "name": "p1-390-mid",
+          "file": "p1-390-mid.webp",
+          "targetMs": 9000,
+          "section": "2・4拍"
+        }
+      ],
+      "resultShot": "p1-normal-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p2-normal-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "menuMetrics": {
+        "innerW": 390,
+        "innerH": 664,
+        "scrollW": 390,
+        "scrollH": 664,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 115,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 39
+      },
+      "plannedTaps": 39,
+      "res": {
+        "id": "p2",
+        "score": 87,
+        "counts": {
+          "exact": 29,
+          "off": 10,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 22.11,
+        "maxCombo": 39,
+        "secs": [
+          {
+            "name": "裏拍",
+            "pct": "88%"
+          },
+          {
+            "name": "OUT",
+            "pct": "50%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1298,
+        "avgFrameMs": 16.73,
+        "slowFrames": 1,
+        "drift": [
+          {
+            "perfElapsed": 5002.1,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10002,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 19992.38
+          }
+        ],
+        "tapCount": 39
+      },
+      "takenShots": [
+        {
+          "name": "p2-390-mid",
+          "file": "p2-390-mid.webp",
+          "targetMs": 9000,
+          "section": "裏拍"
+        }
+      ],
+      "resultShot": "p2-normal-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p3-normal-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "menuMetrics": {
+        "innerW": 390,
+        "innerH": 664,
+        "scrollW": 390,
+        "scrollH": 664,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 115,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 35
+      },
+      "plannedTaps": 35,
+      "res": {
+        "id": "p3",
+        "score": 85,
+        "counts": {
+          "exact": 25,
+          "off": 10,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 24.59,
+        "maxCombo": 35,
+        "secs": [
+          {
+            "name": "16分の拾い",
+            "pct": "85%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1277,
+        "avgFrameMs": 17.01,
+        "slowFrames": 2,
+        "drift": [
+          {
+            "perfElapsed": 5003.1,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10003.2,
+            "rtDelta": 9996.19
+          },
+          {
+            "perfElapsed": 15003.2,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20003.1,
+            "rtDelta": 19992.38
+          }
+        ],
+        "tapCount": 35
+      },
+      "takenShots": [
+        {
+          "name": "p3-390-mid",
+          "file": "p3-390-mid.webp",
+          "targetMs": 9000,
+          "section": "16分の拾い"
+        }
+      ],
+      "resultShot": "p3-normal-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p4-normal-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "menuMetrics": {
+        "innerW": 390,
+        "innerH": 664,
+        "scrollW": 390,
+        "scrollH": 664,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 115,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 35
+      },
+      "plannedTaps": 37,
+      "res": {
+        "id": "p4",
+        "score": 84,
+        "counts": {
+          "exact": 25,
+          "off": 10,
+          "miss": 0,
+          "extra": 2
+        },
+        "mean": 19.58,
+        "maxCombo": 29,
+        "secs": [
+          {
+            "name": "3・3・2",
+            "pct": "87%"
+          },
+          {
+            "name": "OUT",
+            "pct": "50%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1285,
+        "avgFrameMs": 16.9,
+        "slowFrames": 2,
+        "drift": [
+          {
+            "perfElapsed": 5003.2,
+            "rtDelta": 5015.51
+          },
+          {
+            "perfElapsed": 10003.1,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15003.1,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20003.2,
+            "rtDelta": 20015.6
+          }
+        ],
+        "tapCount": 37
+      },
+      "takenShots": [
+        {
+          "name": "p4-390-mid",
+          "file": "p4-390-mid.webp",
+          "targetMs": 9000,
+          "section": "3・3・2"
+        }
+      ],
+      "resultShot": "p4-normal-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p5-normal-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "menuMetrics": {
+        "innerW": 390,
+        "innerH": 664,
+        "scrollW": 390,
+        "scrollH": 664,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 115,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 53
+      },
+      "plannedTaps": 54,
+      "res": {
+        "id": "p5",
+        "score": 83,
+        "counts": {
+          "exact": 37,
+          "off": 15,
+          "miss": 1,
+          "extra": 2
+        },
+        "mean": 18.81,
+        "maxCombo": 44,
+        "secs": [
+          {
+            "name": "連打",
+            "pct": "84%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1278,
+        "avgFrameMs": 16.99,
+        "slowFrames": 2,
+        "drift": [
+          {
+            "perfElapsed": 5003.2,
+            "rtDelta": 4995.19
+          },
+          {
+            "perfElapsed": 10003.2,
+            "rtDelta": 9987.48
+          },
+          {
+            "perfElapsed": 15003.1,
+            "rtDelta": 15002.99
+          },
+          {
+            "perfElapsed": 20003.3,
+            "rtDelta": 19995.28
+          }
+        ],
+        "tapCount": 54
+      },
+      "takenShots": [
+        {
+          "name": "p5-390-mid",
+          "file": "p5-390-mid.webp",
+          "targetMs": 9000,
+          "section": "連打"
+        }
+      ],
+      "resultShot": "p5-normal-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p4-normal-320",
+      "vp": {
+        "width": 320,
+        "height": 480
+      },
+      "menuMetrics": {
+        "innerW": 320,
+        "innerH": 480,
+        "scrollW": 320,
+        "scrollH": 480,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 92,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 92,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 92,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 92,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 92,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 320,
+        "h": 280,
+        "padW": 136,
+        "padH": 136,
+        "noteCount": 35
+      },
+      "plannedTaps": 35,
+      "res": {
+        "id": "p4",
+        "score": 91,
+        "counts": {
+          "exact": 29,
+          "off": 6,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 15.59,
+        "maxCombo": 35,
+        "secs": [
+          {
+            "name": "3・3・2",
+            "pct": "91%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 480,
+          "scrollH": 480,
+          "innerW": 320,
+          "scrollW": 320
+        },
+        "frames": 1304,
+        "avgFrameMs": 16.66,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5002.1,
+            "rtDelta": 4976.29
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 9991.8
+          },
+          {
+            "perfElapsed": 15002,
+            "rtDelta": 14984.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 19976.38
+          }
+        ],
+        "tapCount": 35
+      },
+      "takenShots": [
+        {
+          "name": "p4-320-mid",
+          "file": "p4-320-mid.webp",
+          "targetMs": 9000,
+          "section": "3・3・2"
+        }
+      ],
+      "resultShot": "p4-normal-320-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p5-normal-320",
+      "vp": {
+        "width": 320,
+        "height": 480
+      },
+      "menuMetrics": {
+        "innerW": 320,
+        "innerH": 480,
+        "scrollW": 320,
+        "scrollH": 480,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 92,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 92,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 92,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 92,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 92,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 320,
+        "h": 280,
+        "padW": 136,
+        "padH": 136,
+        "noteCount": 53
+      },
+      "plannedTaps": 53,
+      "res": {
+        "id": "p5",
+        "score": 84,
+        "counts": {
+          "exact": 40,
+          "off": 11,
+          "miss": 2,
+          "extra": 2
+        },
+        "mean": 15.9,
+        "maxCombo": 34,
+        "secs": [
+          {
+            "name": "連打",
+            "pct": "86%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 480,
+          "scrollH": 480,
+          "innerW": 320,
+          "scrollW": 320
+        },
+        "frames": 1305,
+        "avgFrameMs": 16.66,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5002.2,
+            "rtDelta": 4976.29
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 9991.8
+          },
+          {
+            "perfElapsed": 15002.1,
+            "rtDelta": 14984.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 19976.38
+          }
+        ],
+        "tapCount": 53
+      },
+      "takenShots": [
+        {
+          "name": "p5-320-mid",
+          "file": "p5-320-mid.webp",
+          "targetMs": 16500,
+          "section": "連打"
+        }
+      ],
+      "resultShot": "p5-normal-320-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p1-idle-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "menuMetrics": {
+        "innerW": 390,
+        "innerH": 664,
+        "scrollW": 390,
+        "scrollH": 664,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 115,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 19
+      },
+      "plannedTaps": 0,
+      "res": {
+        "id": "p1",
+        "score": 0,
+        "counts": {
+          "exact": 0,
+          "off": 0,
+          "miss": 19,
+          "extra": 0
+        },
+        "mean": null,
+        "maxCombo": 0,
+        "secs": [
+          {
+            "name": "2・4拍",
+            "pct": "0%"
+          },
+          {
+            "name": "OUT",
+            "pct": "0%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1186,
+        "avgFrameMs": 18.31,
+        "slowFrames": 13,
+        "drift": [
+          {
+            "perfElapsed": 5000.7,
+            "rtDelta": 5003.9
+          },
+          {
+            "perfElapsed": 10000.2,
+            "rtDelta": 9996.19
+          },
+          {
+            "perfElapsed": 15000.2,
+            "rtDelta": 15011.7
+          },
+          {
+            "perfElapsed": 20012.6,
+            "rtDelta": 20003.99
+          }
+        ],
+        "tapCount": 0
+      },
+      "takenShots": [
+        {
+          "name": "p1-idle-mid",
+          "file": "p1-idle-mid.webp",
+          "targetMs": 9000,
+          "section": "2・4拍"
+        }
+      ],
+      "resultShot": "p1-idle-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p1-off75ms-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "menuMetrics": {
+        "innerW": 390,
+        "innerH": 664,
+        "scrollW": 390,
+        "scrollH": 664,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 115,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 19
+      },
+      "plannedTaps": 19,
+      "res": {
+        "id": "p1",
+        "score": 42,
+        "counts": {
+          "exact": 0,
+          "off": 17,
+          "miss": 2,
+          "extra": 2
+        },
+        "mean": -6.33,
+        "maxCombo": 9,
+        "secs": [
+          {
+            "name": "2・4拍",
+            "pct": "44%"
+          },
+          {
+            "name": "OUT",
+            "pct": "50%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1194,
+        "avgFrameMs": 18.18,
+        "slowFrames": 12,
+        "drift": [
+          {
+            "perfElapsed": 5002.2,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 9996.19
+          },
+          {
+            "perfElapsed": 15006.1,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 19992.38
+          }
+        ],
+        "tapCount": 19
+      },
+      "takenShots": [],
+      "resultShot": "p1-off75ms-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p1-spam16th-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "menuMetrics": {
+        "innerW": 390,
+        "innerH": 664,
+        "scrollW": 390,
+        "scrollH": 664,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 115,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 19
+      },
+      "plannedTaps": 129,
+      "res": {
+        "id": "p1",
+        "score": 0,
+        "counts": {
+          "exact": 19,
+          "off": 0,
+          "miss": 0,
+          "extra": 110
+        },
+        "mean": 8.5,
+        "maxCombo": 1,
+        "secs": [
+          {
+            "name": "2・4拍",
+            "pct": "100%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1196,
+        "avgFrameMs": 18.18,
+        "slowFrames": 10,
+        "drift": [
+          {
+            "perfElapsed": 5002.2,
+            "rtDelta": 4984.29
+          },
+          {
+            "perfElapsed": 10002.5,
+            "rtDelta": 9964.97
+          },
+          {
+            "perfElapsed": 15002.2,
+            "rtDelta": 14980.48
+          },
+          {
+            "perfElapsed": 20004.6,
+            "rtDelta": 19972.77
+          }
+        ],
+        "tapCount": 129
+      },
+      "takenShots": [],
+      "resultShot": "p1-spam16th-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p1-spam75ms-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "menuMetrics": {
+        "innerW": 390,
+        "innerH": 664,
+        "scrollW": 390,
+        "scrollH": 664,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 115,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 19
+      },
+      "plannedTaps": 208,
+      "res": {
+        "id": "p1",
+        "score": 0,
+        "counts": {
+          "exact": 7,
+          "off": 12,
+          "miss": 0,
+          "extra": 189
+        },
+        "mean": -50.13,
+        "maxCombo": 1,
+        "secs": [
+          {
+            "name": "2・4拍",
+            "pct": "67%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1204,
+        "avgFrameMs": 18.02,
+        "slowFrames": 5,
+        "drift": [
+          {
+            "perfElapsed": 5003.1,
+            "rtDelta": 4995.19
+          },
+          {
+            "perfElapsed": 10005,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15004.4,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20000.1,
+            "rtDelta": 19992.38
+          }
+        ],
+        "tapCount": 208
+      },
+      "takenShots": [],
+      "resultShot": "p1-spam75ms-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p5-spam16th-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "menuMetrics": {
+        "innerW": 390,
+        "innerH": 664,
+        "scrollW": 390,
+        "scrollH": 664,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 115,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 53
+      },
+      "plannedTaps": 129,
+      "res": {
+        "id": "p5",
+        "score": 64,
+        "counts": {
+          "exact": 53,
+          "off": 0,
+          "miss": 0,
+          "extra": 76
+        },
+        "mean": 7.98,
+        "maxCombo": 9,
+        "secs": [
+          {
+            "name": "連打",
+            "pct": "100%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1189,
+        "avgFrameMs": 18.2,
+        "slowFrames": 14,
+        "drift": [
+          {
+            "perfElapsed": 5006.6,
+            "rtDelta": 5015.51
+          },
+          {
+            "perfElapsed": 10003.1,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15003.3,
+            "rtDelta": 15011.7
+          },
+          {
+            "perfElapsed": 20005.5,
+            "rtDelta": 20015.6
+          }
+        ],
+        "tapCount": 129
+      },
+      "takenShots": [],
+      "resultShot": "p5-spam16th-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "track-spam16th-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "menuMetrics": {
+        "innerW": 390,
+        "innerH": 664,
+        "scrollW": 390,
+        "scrollH": 664,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 115,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 186
+      },
+      "plannedTaps": 641,
+      "res": {
+        "id": "track",
+        "score": 38,
+        "counts": {
+          "exact": 186,
+          "off": 0,
+          "miss": 0,
+          "extra": 455
+        },
+        "mean": 8.57,
+        "maxCombo": 9,
+        "secs": [
+          {
+            "name": "KICK IN",
+            "pct": "100%"
+          },
+          {
+            "name": "GROOVE",
+            "pct": "100%"
+          },
+          {
+            "name": "BREAK",
+            "pct": "100%"
+          },
+          {
+            "name": "BUILD UP",
+            "pct": "100%"
+          },
+          {
+            "name": "DROP",
+            "pct": "100%"
+          },
+          {
+            "name": "LAST CALL",
+            "pct": "100%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 4905,
+        "avgFrameMs": 17.07,
+        "slowFrames": 15,
+        "drift": [
+          {
+            "perfElapsed": 5002.2,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10000.3,
+            "rtDelta": 9984.58
+          },
+          {
+            "perfElapsed": 15002.1,
+            "rtDelta": 14976.87
+          },
+          {
+            "perfElapsed": 20002.2,
+            "rtDelta": 19969.16
+          },
+          {
+            "perfElapsed": 25002.2,
+            "rtDelta": 24984.67
+          },
+          {
+            "perfElapsed": 30003.2,
+            "rtDelta": 29907.3
+          },
+          {
+            "perfElapsed": 35002.2,
+            "rtDelta": 34908.3
+          },
+          {
+            "perfElapsed": 40002.2,
+            "rtDelta": 39915.1
+          },
+          {
+            "perfElapsed": 45002.2,
+            "rtDelta": 44907.39
+          },
+          {
+            "perfElapsed": 50002.1,
+            "rtDelta": 49922.9
+          },
+          {
+            "perfElapsed": 55002.1,
+            "rtDelta": 54915.19
+          },
+          {
+            "perfElapsed": 60002.2,
+            "rtDelta": 59907.48
+          },
+          {
+            "perfElapsed": 65002.2,
+            "rtDelta": 64922.99
+          },
+          {
+            "perfElapsed": 70002.2,
+            "rtDelta": 69915.28
+          },
+          {
+            "perfElapsed": 75002.2,
+            "rtDelta": 74907.57
+          },
+          {
+            "perfElapsed": 80002.1,
+            "rtDelta": 79923.08
+          }
+        ],
+        "tapCount": 641
+      },
+      "takenShots": [],
+      "resultShot": "track-spam16th-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "track-spam8th-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "menuMetrics": {
+        "innerW": 390,
+        "innerH": 664,
+        "scrollW": 390,
+        "scrollH": 664,
+        "startH": 56,
+        "pracBtns": [
+          {
+            "text": "2・4拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "裏拍",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "16分の拾い",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "3・3・2",
+            "w": 115,
+            "h": 44
+          },
+          {
+            "text": "連打",
+            "w": 115,
+            "h": 44
+          }
+        ]
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 186
+      },
+      "plannedTaps": 321,
+      "res": {
+        "id": "track",
+        "score": 63,
+        "counts": {
+          "exact": 159,
+          "off": 0,
+          "miss": 27,
+          "extra": 162
+        },
+        "mean": 9.47,
+        "maxCombo": 13,
+        "secs": [
+          {
+            "name": "KICK IN",
+            "pct": "100%"
+          },
+          {
+            "name": "GROOVE",
+            "pct": "91%"
+          },
+          {
+            "name": "BREAK",
+            "pct": "87%"
+          },
+          {
+            "name": "BUILD UP",
+            "pct": "85%"
+          },
+          {
+            "name": "DROP",
+            "pct": "82%"
+          },
+          {
+            "name": "LAST CALL",
+            "pct": "78%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 4899,
+        "avgFrameMs": 17.09,
+        "slowFrames": 14,
+        "drift": [
+          {
+            "perfElapsed": 5002.5,
+            "rtDelta": 4984.29
+          },
+          {
+            "perfElapsed": 10006.1,
+            "rtDelta": 9999.8
+          },
+          {
+            "perfElapsed": 15002,
+            "rtDelta": 14992.09
+          },
+          {
+            "perfElapsed": 20004.8,
+            "rtDelta": 19984.38
+          },
+          {
+            "perfElapsed": 25002.1,
+            "rtDelta": 24999.89
+          },
+          {
+            "perfElapsed": 30005.4,
+            "rtDelta": 29922.52
+          },
+          {
+            "perfElapsed": 35004.3,
+            "rtDelta": 34891.59
+          },
+          {
+            "perfElapsed": 40002.1,
+            "rtDelta": 39907.1
+          },
+          {
+            "perfElapsed": 45002,
+            "rtDelta": 44899.39
+          },
+          {
+            "perfElapsed": 50002.1,
+            "rtDelta": 49891.68
+          },
+          {
+            "perfElapsed": 55002,
+            "rtDelta": 54907.19
+          },
+          {
+            "perfElapsed": 60002.1,
+            "rtDelta": 59899.48
+          },
+          {
+            "perfElapsed": 65002.1,
+            "rtDelta": 64894.68
+          },
+          {
+            "perfElapsed": 70002.1,
+            "rtDelta": 69907.28
+          },
+          {
+            "perfElapsed": 75002.1,
+            "rtDelta": 74899.57
+          },
+          {
+            "perfElapsed": 80002.1,
+            "rtDelta": 79903.47
+          }
+        ],
+        "tapCount": 321
+      },
+      "takenShots": [],
+      "resultShot": "track-spam8th-390-result.webp",
+      "errs": []
+    }
+  ],
+  "flows": {
+    "beforeQuit": {
+      "active": "rtPlay",
+      "now": 4224.7210884353735
+    },
+    "afterQuit": {
+      "active": "rtMenu",
+      "now": null
+    },
+    "firstScore": 100,
+    "retryStarted": {
+      "active": "rtPlay",
+      "now": 13.909297052154699,
+      "notesLen": 19
+    },
+    "errs": []
+  },
+  "existing": {
+    "initialTabs": [
+      {
+        "level": "super",
+        "text": "スーパー0 / 4",
+        "disabled": false
+      },
+      {
+        "level": "club",
+        "text": "クラブLOCKED",
+        "disabled": true
+      },
+      {
+        "level": "gyudon",
+        "text": "牛丼屋LOCKED",
+        "disabled": true
+      },
+      {
+        "level": "cafe",
+        "text": "カフェLOCKED",
+        "disabled": true
+      },
+      {
+        "level": "beginner",
+        "text": "BEG0 / 6",
+        "disabled": false
+      },
+      {
+        "level": "intermediate",
+        "text": "INT0 / 6",
+        "disabled": false
+      },
+      {
+        "level": "advanced",
+        "text": "ADV0 / 6",
+        "disabled": false
+      },
+      {
+        "level": "extreme",
+        "text": "EXT0 / 6",
+        "disabled": false
+      },
+      {
+        "level": "song",
+        "text": "SONG0 / 1",
+        "disabled": false
+      }
+    ],
+    "tabsChecked": [
+      {
+        "level": "super",
+        "pillsCount": 4,
+        "b1": "スーパー 01  /  2 B  /  112 BPMAISLE BEAT",
+        "b2": "BACKBEATGHOST",
+        "b3": "店内 BGM の2拍目と4拍目に、そっと乗る。",
+        "tagline": "スーパーの試打コーナー店内 BGM 風のシティポップ。試食コーナーのとなりに、スネアが一台。",
+        "badge": "スーパー 01 / 04",
+        "hSmall": "LISTEN IN",
+        "hBig": "4",
+        "bpm": "112"
+      },
+      {
+        "level": "club",
+        "pillsCount": 4,
+        "b1": "クラブ 01  /  2 B  /  124 BPMFOUR ON THE FLOOR",
+        "b2": "BACKBEAT",
+        "b3": "四つ打ちのキックに、2拍目と4拍目のクラップ。",
+        "tagline": "クラブハウス（四つ打ち）。四つ打ちの上で、2拍目と4拍目を鳴らす。",
+        "badge": "クラブ 01 / 04",
+        "hSmall": "LISTEN IN",
+        "hBig": "",
+        "bpm": "124"
+      },
+      {
+        "level": "gyudon",
+        "pillsCount": 4,
+        "b1": "牛丼屋 01  /  2 B  /  84 BPMLATE NIGHT",
+        "b2": "BACKBEATSWING",
+        "b3": "後ろノリ。急がない。",
+        "tagline": "牛丼屋の路地裏換気口から漏れる lo-fi。ハネた後ろノリで、ゆっくり。",
+        "badge": "牛丼屋 01 / 04",
+        "hSmall": "LISTEN IN",
+        "hBig": "",
+        "bpm": "84"
+      },
+      {
+        "level": "cafe",
+        "pillsCount": 4,
+        "b1": "カフェ 01  /  2 B  /  124 BPMCLAVE",
+        "b2": "CLAVE",
+        "b3": "クラーベ（3-2）。3つと2つ。",
+        "tagline": "カフェの裏裏口から漏れるボッサ・ノヴァ。クラーベのシンコペーションに乗る。",
+        "badge": "カフェ 01 / 04",
+        "hSmall": "LISTEN IN",
+        "hBig": "",
+        "bpm": "124"
+      },
+      {
+        "level": "beginner",
+        "pillsCount": 6,
+        "b1": "BEG 01  /  1 B  /  80 BPMFIRST HIT",
+        "b2": "ACCENT",
+        "b3": "ドン。……ちゃんと鳴る。",
+        "tagline": "修理工房閉店。試奏の時間。",
+        "badge": "BEG 01 / 06",
+        "hSmall": "LISTEN IN",
+        "hBig": "",
+        "bpm": "80"
+      },
+      {
+        "level": "intermediate",
+        "pillsCount": 6,
+        "b1": "INT 01  /  1 B  /  100 BPMOFFBEAT",
+        "b2": "ACCENT",
+        "b3": "足が床を離れたとこで、一発。",
+        "tagline": "地下の小箱五人。全員と目が合う。",
+        "badge": "INT 01 / 06",
+        "hSmall": "LISTEN IN",
+        "hBig": "",
+        "bpm": "100"
+      },
+      {
+        "level": "advanced",
+        "pillsCount": 6,
+        "b1": "ADV 01  /  1 B  /  104 BPMTRIPLET ROLL",
+        "b2": "ACCENTTRIPLET",
+        "b3": "三つ転がす。知らない肩が拍を取る。",
+        "tagline": "対バン知ってるシャツが、一枚もない。",
+        "badge": "ADV 01 / 06",
+        "hSmall": "LISTEN IN",
+        "hBig": "",
+        "bpm": "104"
+      },
+      {
+        "level": "extreme",
+        "pillsCount": 6,
+        "b1": "EXT 01  /  2 B  /  132 BPMMACHINE GUN",
+        "b2": "ACCENTTRIPLET32NDFLAM",
+        "b3": "細かい連打が、二階へ駆け上がる。",
+        "tagline": "大ホールいちばん奥は、顔も見えない。",
+        "badge": "EXT 01 / 06",
+        "hSmall": "LISTEN IN",
+        "hBig": "",
+        "bpm": "132"
+      },
+      {
+        "level": "song",
+        "pillsCount": 1,
+        "b1": "SONG  /  17 B  /  158 BPMSHINING STAR",
+        "b2": "ACCENTGHOSTFLAM",
+        "b3": "",
+        "tagline": "大ホールアンコール",
+        "badge": "SONG · 音楽：魔王魂",
+        "hSmall": "シャイニングスター · 音楽：魔王魂",
+        "hBig": "LEAD IN",
+        "bpm": "158"
+      }
+    ],
+    "errs": []
+  }
+}
