@@ -137,8 +137,10 @@ function draw(r, ms, beat, si) {
   };
   line(lo, hi, '#3b3d58', 15); line(lo, hi, '#23243a', 10);
   if (beat > 0) line(Math.max(0, lo), beat, 'rgba(255,87,56,.75)', 5);
-  // 拍の目印：道を横切る短い線（小節の頭は太い）
+  // 拍の目印：道を横切る短い線（小節の頭は太い。打がある拍は打の丸が目印になるので描かない）
+  const hitBeats = new Set(ch.notes.map((n) => n.beat));
   for (let b = Math.max(0, Math.ceil(lo)); b <= hi; b++) {
+    if (hitBeats.has(b)) continue;
     const p = posAt(pts, b); const q = posAt(pts, b + 0.01); const dx = q.x >= p.x ? 1 : -1; const len = b % 4 === 0 ? 8 : 5;
     const x = sx(p); const y = sy(p); g.beginPath(); g.moveTo(x - len * 0.7, y - dx * len * 0.7); g.lineTo(x + len * 0.7, y + dx * len * 0.7);
     g.strokeStyle = b % 4 === 0 ? '#b9b6d6' : '#6d6e90'; g.lineWidth = b % 4 === 0 ? 3 : 2; g.stroke();
