@@ -1,6 +1,6 @@
 // リアルタイム型の即時判定。叩いた瞬間に、いちばん近い未判定の打と比べて確定する（画面・音に依存しない）。
 export const EXACT_MS = 35;
-export const EXTRA_COST = 25;
+export const EXTRA_COST = 50;
 export class RtJudge {
   constructor(notes) {
     this.notes = notes; this.res = new Array(notes.length).fill(null); this.next = 0;

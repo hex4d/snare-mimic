@@ -31,6 +31,6 @@ assert.equal(j.combo, 0);
 assert.deepEqual(j.sweep(ns[2].ms + 90), []);
 assert.deepEqual(j.sweep(ns[2].ms + 91), [2]);
 assert.deepEqual(j.finish().counts, { exact: 1, off: 1, miss: 1, extra: 1 });
-assert.equal(j.finish().score, Math.floor((100 + 50 - 25) / 3));
+assert.equal(j.finish().score, Math.floor((100 + 50 - 50) / 3));
 assert.ok(Math.abs(BEAT_MS - 483.871) < 0.001);
 console.log('realtime ok');

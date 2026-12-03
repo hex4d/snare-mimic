@@ -9,7 +9,7 @@
 #rtPlay { touch-action: none; }
 .rt-bar { flex: none; height: 4px; background: var(--subtle); } .rt-bar i { display: block; height: 100%; width: 100%; background: var(--accent); transform-origin: left; transform: scaleX(0); }
 #rtCanvas { flex: 1; min-height: 0; width: calc(100% + 32px); margin: 0 -16px; display: block; }
-.rt-combo { position: absolute; right: 18px; top: 72px; text-align: right; pointer-events: none; }
+.rt-combo { position: absolute; left: 18px; bottom: 9%; z-index: 3; pointer-events: none; }
 .rt-combo b { display: block; font: 900 44px/1 var(--display); } .rt-combo small { font: 700 10px/1 var(--mono); color: var(--muted); }
 .rt-pad-area { flex: none; height: 31%; display: grid; place-items: center; position: relative; pointer-events: none; }
 #rtPad { height: 96%; width: auto; aspect-ratio: 1; }

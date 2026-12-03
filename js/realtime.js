@@ -30,10 +30,21 @@ async function start(tr) {
     const ch = compileTrack(tr); const t0 = audio.ctx.currentTime + 0.25;
     connectFeelAudio({ ctx: audio.ctx, dest: audio.bus });
     run = { ch, pts: buildPath(ch), t0, lat: audio.latency(), judge: new RtJudge(ch.notes), taps: [], fx: [], shake: 0, section: -1,
-      music: new RtMusic(audio.ctx, audio.ctx.destination, ch, t0, (t, v) => audio.hit(t, v)) };
+      music: new RtMusic(audio.ctx, output(), ch, t0, (t, v) => audio.hit(t, v)) };
     $('rtCombo').textContent = ''; $('rtVerdict').textContent = '';
     show('rtPlay'); sizeCanvas(); requestAnimationFrame(frame);
   } finally { starting = false; }
+}
+// 出口：スネアと音楽の合計を、遅れを足さずに 0 dBFS の内側へ丸める（-3 dB までは素通し）
+let master = null;
+function output() {
+  if (master) return master;
+  const c = audio.ctx; const pre = c.createGain(); pre.gain.value = 0.25; // 4倍（+12 dB）までを受ける
+  const ws = c.createWaveShaper(); const n = 4097; const curve = new Float32Array(n);
+  for (let i = 0; i < n; i++) { const x = (i / (n - 1) * 2 - 1) * 4; const a = Math.abs(x); curve[i] = Math.sign(x) * (a < 0.7 ? a : 0.7 + 0.28 * Math.tanh((a - 0.7) / 0.28)); }
+  ws.curve = curve; pre.connect(ws).connect(c.destination);
+  audio.out.disconnect(); audio.out.connect(pre); master = pre;
+  return master;
 }
 const nowMs = (r, at = audio.ctx.currentTime) => (at - r.t0 - r.lat) * 1000;
 
@@ -105,7 +116,7 @@ function frame() {
 function draw(r, ms, beat, si) {
   const { pts, ch } = r; const ball = posAt(pts, beat);
   // カメラ：少し先までの道の平均を追う（折れるたびに揺れない）
-  let cx = 0; for (let k = 0; k < 13; k++) cx += posAt(pts, beat - 1 + k * 0.35).x; cx /= 13;
+  let cx = 0; for (let k = 0; k < 13; k++) cx += posAt(pts, beat - 0.8 + k * 0.4).x; cx /= 13;
   const oy = H * 0.74; const sx = (p) => W / 2 + p.x - cx; const sy = (p) => oy + p.y - ball.y;
   const frac = beat - Math.floor(beat); const pulse = beat >= 0 && !reduced.matches ? Math.max(0, 1 - frac * 3) : 0;
   const heat = Math.min(1, r.judge.combo / 24);
@@ -128,14 +139,16 @@ function draw(r, ms, beat, si) {
   if (beat > 0) line(Math.max(0, lo), beat, 'rgba(255,87,56,.75)', 5);
   // 拍の目印：道を横切る短い線（小節の頭は太い）
   for (let b = Math.max(0, Math.ceil(lo)); b <= hi; b++) {
-    const p = posAt(pts, b); g.fillStyle = b % 4 === 0 ? '#b9b6d6' : '#6d6e90';
-    g.beginPath(); g.arc(sx(p), sy(p), b % 4 === 0 ? 4 : 2.5, 0, 7); g.fill();
+    const p = posAt(pts, b); const q = posAt(pts, b + 0.01); const dx = q.x >= p.x ? 1 : -1; const len = b % 4 === 0 ? 8 : 5;
+    const x = sx(p); const y = sy(p); g.beginPath(); g.moveTo(x - len * 0.7, y - dx * len * 0.7); g.lineTo(x + len * 0.7, y + dx * len * 0.7);
+    g.strokeStyle = b % 4 === 0 ? '#b9b6d6' : '#6d6e90'; g.lineWidth = b % 4 === 0 ? 3 : 2; g.stroke();
   }
   // 打の位置
   for (const n of ch.notes) {
     if (n.beat < lo || n.beat > hi) continue;
     const p = posAt(pts, n.beat); const x = sx(p); const y = sy(p); const res = r.judge.res[n.i];
-    const rad = n.accent ? 11 : 7.5;
+    const dense = Math.min(n.beat - (ch.notes[n.i - 1]?.beat ?? -9), (ch.notes[n.i + 1]?.beat ?? 1e9) - n.beat) < 0.3;
+    const rad = n.accent ? (dense ? 9 : 11) : dense ? 5.5 : 7.5;
     g.beginPath(); g.arc(x, y, rad, 0, 7);
     g.fillStyle = res ? COL[res.status] : n.accent ? COL.accent : COL.text; g.globalAlpha = res ? 0.65 : 1; g.fill(); g.globalAlpha = 1;
     if (n.flam && !res) { g.beginPath(); g.arc(x, y, rad + 4, 0, 7); g.strokeStyle = COL.accent; g.lineWidth = 2; g.stroke(); }
