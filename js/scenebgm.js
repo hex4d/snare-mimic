@@ -10,7 +10,7 @@ const NOTE = { C: 0, 'C#': 1, Db: 1, D: 2, Eb: 3, E: 4, F: 5, 'F#': 6, G: 7, Ab:
 const hz = (midi) => 440 * 2 ** ((midi - 69) / 12);
 const MAJ7 = [0, 4, 7, 11], MIN7 = [0, 3, 7, 10], DOM7 = [0, 4, 7, 10], MIN9 = [0, 3, 7, 10, 14], MAJ9 = [0, 4, 7, 11, 14], DOM9 = [0, 4, 10, 14];
 
-function kit(ctx, dest, gain) {
+export function kit(ctx, dest, gain) {
   const out = ctx.createGain();
   out.gain.value = gain;
   out.connect(dest);
@@ -92,8 +92,8 @@ function kit(ctx, dest, gain) {
   return k;
 }
 const chordAt = (prog, bar) => prog[bar % prog.length];
-const voicing = (root, ints, base) => ints.map((iv) => hz(base + ((NOTE[root] + iv - (base % 12) + 120) % 12) + (iv >= 12 ? 12 : 0)));
-const low = (root) => hz(28 + ((NOTE[root] - 4 + 12) % 12)); // E1〜D#2
+export const voicing = (root, ints, base) => ints.map((iv) => hz(base + ((NOTE[root] + iv - (base % 12) + 120) % 12) + (iv >= 12 ? 12 : 0)));
+export const low = (root) => hz(28 + ((NOTE[root] - 4 + 12) % 12)); // E1〜D#2
 
 // ---- スーパーの売り場：店内 BGM 風の軽いシティポップ（8小節）
 const SUPER = [['F', MAJ9], ['E', MIN7], ['D', MIN9], ['C', MAJ7], ['Bb', MAJ7], ['A', MIN7], ['G', MIN7], ['C', DOM9]];
@@ -122,7 +122,7 @@ const superPop = {
 };
 
 // ---- クラブ：ハウス（四つ打ち、裏のオープンハット、ベースは裏、スタブ）（8小節）
-const CLUB = [['A', MIN7], ['A', MIN7], ['F', MAJ7], ['F', MAJ7], ['D', MIN7], ['D', MIN7], ['E', MIN7], ['E', DOM7]];
+export const CLUB = [['A', MIN7], ['A', MIN7], ['F', MAJ7], ['F', MAJ7], ['D', MIN7], ['D', MIN7], ['E', MIN7], ['E', DOM7]];
 const clubHouse = {
   name: 'クラブのハウス',
   play(ctx, dest, t0, { bpm = 124, bars = 8, gain = 0.66 } = {}) {

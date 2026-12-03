@@ -419,3 +419,8 @@ canvas.minimap.result { height: 44px; }
 @media (max-height: 550px) {
   .scene-chapter .stage-pills ~ .logo { margin: 4px 0; font-size: 20px; line-height: 1; }
 }
+
+/* リアルタイム型の試作への入口（ロゴの行の右端。ほかの並びは動かさない） */
+.logo { position: relative; }
+.rt-entry { position: absolute; right: 0; bottom: 0; padding: 7px 8px; border: 1px solid var(--beat); border-radius: 3px; background: var(--bg); color: var(--text); text-decoration: none; font: 700 12px/1 var(--mono); letter-spacing: 0; }
+.rt-entry::before { content: ""; position: absolute; inset: -9px 0; }

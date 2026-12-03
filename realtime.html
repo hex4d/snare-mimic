@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#171918">
+<title>REALTIME 試作 · SNARE</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="realtime.css">
+</head>
+<body>
+<div id="app" data-venue="club">
+  <section id="rtMenu" class="screen active">
+    <header class="topbar"><a class="home" href="index.html">← SNARE MIMIC</a><span class="stage-badge">124 BPM</span></header>
+    <h1 class="rt-logo">REALTIME<small>試作 · クラブ</small></h1>
+    <div class="rt-art" aria-hidden="true"></div>
+    <p class="rt-how">音楽は止まらない。光が<b>角</b>に来た瞬間に、画面のどこでもいいから叩く。</p>
+    <div class="rt-label">フレーズ練習（音楽つき・約20秒）</div>
+    <div class="rt-practice" id="rtPractice"></div>
+    <button class="btn primary" id="rtStart">1曲を叩く</button>
+  </section>
+  <section id="rtPlay" class="screen">
+    <header class="topbar"><button class="home" id="rtQuit">← やめる</button><span class="stage-badge" id="rtSection"></span></header>
+    <div class="rt-bar"><i id="rtProg"></i></div>
+    <canvas id="rtCanvas"></canvas>
+    <div class="rt-combo"><b id="rtCombo"></b><small>COMBO</small></div>
+    <div class="rt-pad-area"><div class="pad live" id="rtPad"><i class="membrane"></i><i class="impact normal"></i><i class="impact accent"></i><i class="rim-response"></i><span id="rtVerdict"></span></div></div>
+  </section>
+  <section id="rtResult" class="screen">
+    <header class="topbar"><button class="home" id="rtHome">← 選び直す</button><span class="stage-badge" id="rtResName"></span></header>
+    <div class="rt-score"><b id="rtScore"></b><span>/ 100</span></div>
+    <div class="rt-counts" id="rtCounts"></div>
+    <canvas id="rtHist"></canvas>
+    <p class="rt-mean" id="rtMean"></p>
+    <div class="rt-secs" id="rtSecs"></div>
+    <div class="actions"><button class="btn ghost" id="rtMenuBtn">選ぶ</button><button class="btn primary" id="rtRetry">もう一度</button></div>
+  </section>
+</div>
+<script>document.addEventListener('gesturestart', (e) => e.preventDefault());</script>
+<script type="module" src="js/realtime.js"></script>
+</body>
+</html>

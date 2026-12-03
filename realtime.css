@@ -1,0 +1,25 @@
+.topbar a.home { color: inherit; text-decoration: none; }
+.rt-logo { font: 900 clamp(44px, 17vw, 78px)/.9 var(--display); margin: 10px 0 6px; color: var(--accent); }
+.rt-logo small { display: block; font: 700 14px/1.5 var(--mono); color: var(--text); }
+.rt-art { flex: 1; min-height: 40px; margin: 0 -16px; background: url('assets/scenes/club.webp') center / cover; }
+.rt-how { margin: 12px 0; font: 500 15px/1.6 var(--mono); } .rt-how b { color: var(--accent); }
+.rt-label { font: 700 12px/1.6 var(--mono); color: var(--muted); }
+.rt-practice { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 4px 0 12px; }
+.rt-practice button { min-height: 44px; border: 1px solid var(--beat); border-radius: 3px; background: var(--surface); font: 700 13px/1.2 var(--mono); }
+#rtPlay { touch-action: none; }
+.rt-bar { flex: none; height: 4px; background: var(--subtle); } .rt-bar i { display: block; height: 100%; width: 100%; background: var(--accent); transform-origin: left; transform: scaleX(0); }
+#rtCanvas { flex: 1; min-height: 0; width: calc(100% + 32px); margin: 0 -16px; display: block; }
+.rt-combo { position: absolute; right: 18px; top: 72px; text-align: right; pointer-events: none; }
+.rt-combo b { display: block; font: 900 44px/1 var(--display); } .rt-combo small { font: 700 10px/1 var(--mono); color: var(--muted); }
+.rt-pad-area { flex: none; height: 31%; display: grid; place-items: center; position: relative; pointer-events: none; }
+#rtPad { height: 96%; width: auto; aspect-ratio: 1; }
+#rtVerdict { position: relative; z-index: 3; font: 900 24px/1 var(--display); color: #251b18; }
+.rt-score { display: flex; align-items: baseline; gap: 8px; } .rt-score b { font: 900 clamp(70px, 26vw, 116px)/1 var(--display); color: var(--accent); }
+.rt-counts { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; text-align: center; font: 500 11px/1.4 var(--mono); color: var(--muted); } .rt-counts b { display: block; font: 900 26px/1.1 var(--display); color: var(--text); }
+#rtHist { flex: none; width: 100%; height: 76px; margin-top: 12px; }
+.rt-mean { margin: 4px 0 10px; font: 500 12px/1.5 var(--mono); color: var(--muted); }
+.rt-secs { flex: 1; min-height: 0; overflow: auto; } .rt-secs div { display: grid; grid-template-columns: 92px 1fr 44px; gap: 8px; align-items: center; font: 500 12px/2 var(--mono); }
+.rt-secs i { height: 8px; background: var(--subtle); } .rt-secs i u { display: block; height: 100%; background: var(--exact); }
+.actions { flex: none; }
+@media (max-height: 560px) { .rt-how { margin: 6px 0; font-size: 13px; } .rt-logo { font-size: 40px; margin: 4px 0; } .rt-score b { font-size: 60px; } #rtHist { height: 50px; } .rt-secs div { line-height: 1.5; } .rt-combo b { font-size: 34px; } }
+.rt-combo:has(b:empty) { display: none; }
