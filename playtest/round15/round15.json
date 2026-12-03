@@ -1,0 +1,4316 @@
+{
+  "entry": {
+    "390x664": {
+      "rtMenuShot": "rt-menu-390x664.webp",
+      "rtLayout": {
+        "scrollW": 390,
+        "innerW": 390,
+        "scrollH": 664,
+        "innerH": 664
+      },
+      "errs": []
+    },
+    "320x480": {
+      "rtMenuShot": "rt-menu-320x480.webp",
+      "rtLayout": {
+        "scrollW": 320,
+        "innerW": 320,
+        "scrollH": 480,
+        "innerH": 480
+      },
+      "errs": []
+    }
+  },
+  "pathGeom": {
+    "390x664": {
+      "track": {
+        "noteCount": 187,
+        "maxAbsOffsetFromCenter": 234.2,
+        "minNoteX": 53.9,
+        "maxNoteX": 429.2,
+        "outOfViewNotes": 1,
+        "nearBottomLeftNotes": 25
+      },
+      "p1": {
+        "noteCount": 22,
+        "maxAbsOffsetFromCenter": 234.2,
+        "minNoteX": -39.2,
+        "maxNoteX": 416.2,
+        "outOfViewNotes": 1,
+        "nearBottomLeftNotes": 15
+      },
+      "p2": {
+        "noteCount": 39,
+        "maxAbsOffsetFromCenter": 234.2,
+        "minNoteX": 101.9,
+        "maxNoteX": 429.2,
+        "outOfViewNotes": 1,
+        "nearBottomLeftNotes": 0
+      },
+      "p3": {
+        "noteCount": 37,
+        "maxAbsOffsetFromCenter": 234.2,
+        "minNoteX": 69.4,
+        "maxNoteX": 429.2,
+        "outOfViewNotes": 1,
+        "nearBottomLeftNotes": 8
+      },
+      "p4": {
+        "noteCount": 35,
+        "maxAbsOffsetFromCenter": 234.2,
+        "minNoteX": 77.4,
+        "maxNoteX": 429.2,
+        "outOfViewNotes": 1,
+        "nearBottomLeftNotes": 5
+      },
+      "p5": {
+        "noteCount": 53,
+        "maxAbsOffsetFromCenter": 234.2,
+        "minNoteX": 85.9,
+        "maxNoteX": 429.2,
+        "outOfViewNotes": 1,
+        "nearBottomLeftNotes": 0
+      }
+    },
+    "320x480": {
+      "track": {
+        "noteCount": 187,
+        "maxAbsOffsetFromCenter": 234.2,
+        "minNoteX": 18.9,
+        "maxNoteX": 394.2,
+        "outOfViewNotes": 1,
+        "nearBottomLeftNotes": 114
+      },
+      "p1": {
+        "noteCount": 22,
+        "maxAbsOffsetFromCenter": 234.2,
+        "minNoteX": -74.2,
+        "maxNoteX": 303.1,
+        "outOfViewNotes": 1,
+        "nearBottomLeftNotes": 31
+      },
+      "p2": {
+        "noteCount": 39,
+        "maxAbsOffsetFromCenter": 234.2,
+        "minNoteX": 80.7,
+        "maxNoteX": 394.2,
+        "outOfViewNotes": 1,
+        "nearBottomLeftNotes": 0
+      },
+      "p3": {
+        "noteCount": 37,
+        "maxAbsOffsetFromCenter": 234.2,
+        "minNoteX": 34.4,
+        "maxNoteX": 394.2,
+        "outOfViewNotes": 1,
+        "nearBottomLeftNotes": 47
+      },
+      "p4": {
+        "noteCount": 35,
+        "maxAbsOffsetFromCenter": 234.2,
+        "minNoteX": 42.4,
+        "maxNoteX": 394.2,
+        "outOfViewNotes": 1,
+        "nearBottomLeftNotes": 17
+      },
+      "p5": {
+        "noteCount": 53,
+        "maxAbsOffsetFromCenter": 234.2,
+        "minNoteX": 74.2,
+        "maxNoteX": 394.2,
+        "outOfViewNotes": 1,
+        "nearBottomLeftNotes": 0
+      }
+    }
+  },
+  "runs": [
+    {
+      "label": "track-skilled-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 187
+      },
+      "plannedTaps": 187,
+      "res": {
+        "id": "track",
+        "score": 99,
+        "counts": {
+          "exact": 184,
+          "off": 3,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 13.04,
+        "maxCombo": 187,
+        "secs": [
+          {
+            "name": "KICK IN",
+            "pct": "98%"
+          },
+          {
+            "name": "GROOVE",
+            "pct": "98%"
+          },
+          {
+            "name": "BREAK",
+            "pct": "100%"
+          },
+          {
+            "name": "BUILD UP",
+            "pct": "98%"
+          },
+          {
+            "name": "DROP",
+            "pct": "100%"
+          },
+          {
+            "name": "LAST CALL",
+            "pct": "100%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 5005,
+        "avgFrameMs": 16.71,
+        "slowFrames": 4,
+        "drift": [
+          {
+            "perfElapsed": 5002.1,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 19992.38
+          },
+          {
+            "perfElapsed": 25002.1,
+            "rtDelta": 25007.89
+          },
+          {
+            "perfElapsed": 30002.1,
+            "rtDelta": 30000.18
+          },
+          {
+            "perfElapsed": 35002.1,
+            "rtDelta": 34992.47
+          },
+          {
+            "perfElapsed": 40002.1,
+            "rtDelta": 40007.98
+          },
+          {
+            "perfElapsed": 45002.1,
+            "rtDelta": 45000.27
+          },
+          {
+            "perfElapsed": 50002.1,
+            "rtDelta": 49992.56
+          },
+          {
+            "perfElapsed": 55002.1,
+            "rtDelta": 55008.07
+          },
+          {
+            "perfElapsed": 60003.5,
+            "rtDelta": 60000.36
+          },
+          {
+            "perfElapsed": 65003.6,
+            "rtDelta": 65007.17
+          },
+          {
+            "perfElapsed": 70003.7,
+            "rtDelta": 70008.16
+          },
+          {
+            "perfElapsed": 75003.3,
+            "rtDelta": 75000.45
+          },
+          {
+            "perfElapsed": 80003.4,
+            "rtDelta": 80010.16
+          }
+        ],
+        "comboGeomSamples": [
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 71,
+              "b": 604.3,
+              "w": 53,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 28.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 71,
+              "b": 604.3,
+              "w": 53,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 28.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 71,
+              "b": 604.3,
+              "w": 53,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 28.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 71,
+              "b": 604.3,
+              "w": 53,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 28.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 71,
+              "b": 604.3,
+              "w": 53,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 28.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 71,
+              "b": 604.3,
+              "w": 53,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 28.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 71,
+              "b": 604.3,
+              "w": 53,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 28.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 71,
+              "b": 604.3,
+              "w": 53,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 28.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 71,
+              "b": 604.3,
+              "w": 53,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 28.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 71,
+              "b": 604.3,
+              "w": 53,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 28.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 71,
+              "b": 604.3,
+              "w": 53,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 28.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 71,
+              "b": 604.3,
+              "w": 53,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 28.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 71,
+              "b": 604.3,
+              "w": 53,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 28.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 71,
+              "b": 604.3,
+              "w": 53,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 28.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 64,
+              "b": 604.3,
+              "w": 46,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 35.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 64,
+              "b": 604.3,
+              "w": 46,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 35.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 64,
+              "b": 604.3,
+              "w": 46,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 35.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 64,
+              "b": 604.3,
+              "w": 46,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 35.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 64,
+              "b": 604.3,
+              "w": 46,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 35.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 64,
+              "b": 604.3,
+              "w": 46,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 35.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 64,
+              "b": 604.3,
+              "w": 46,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 35.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 64,
+              "b": 604.3,
+              "w": 46,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 35.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 64,
+              "b": 604.3,
+              "w": 46,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 35.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 64,
+              "b": 604.3,
+              "w": 46,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 35.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 64,
+              "b": 604.3,
+              "w": 46,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 35.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 64,
+              "b": 604.3,
+              "w": 46,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 35.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 64,
+              "b": 604.3,
+              "w": 46,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 35.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 64,
+              "b": 604.3,
+              "w": 46,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 35.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 64,
+              "b": 604.3,
+              "w": 46,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 35.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 540.3,
+              "r": 64,
+              "b": 604.3,
+              "w": 46,
+              "h": 64
+            },
+            "pr": {
+              "x": 99.5,
+              "y": 455,
+              "r": 290.5,
+              "b": 646
+            },
+            "cvBottom": 451,
+            "gapToPad": 35.5,
+            "overlapPad": false,
+            "overlapCanvas": false
+          }
+        ],
+        "tapCount": 187
+      },
+      "takenShots": [
+        {
+          "name": "play-390-kickin",
+          "file": "play-390-kickin.webp",
+          "targetMs": 8500,
+          "section": "KICK IN",
+          "geom": {
+            "comboText": "5",
+            "comboRect": {
+              "x": 18,
+              "y": 540.3,
+              "w": 30,
+              "h": 64,
+              "right": 48,
+              "bottom": 604.3
+            },
+            "padRect": {
+              "x": 99.5,
+              "y": 455,
+              "w": 191,
+              "h": 191,
+              "right": 290.5,
+              "bottom": 646
+            },
+            "canvasRect": {
+              "x": 0,
+              "y": 52,
+              "w": 390,
+              "h": 399,
+              "right": 390,
+              "bottom": 451
+            },
+            "overlapComboPad": false,
+            "overlapComboCanvas": false,
+            "comboGapToPadPx": 51.5,
+            "comboTopAboveCanvasBottomPx": -89.3
+          }
+        },
+        {
+          "name": "play-390-buildup",
+          "file": "play-390-buildup.webp",
+          "targetMs": 48500,
+          "section": "BUILD UP",
+          "geom": {
+            "comboText": "90",
+            "comboRect": {
+              "x": 18,
+              "y": 540.3,
+              "w": 40,
+              "h": 64,
+              "right": 58,
+              "bottom": 604.3
+            },
+            "padRect": {
+              "x": 99.5,
+              "y": 455,
+              "w": 191,
+              "h": 191,
+              "right": 290.5,
+              "bottom": 646
+            },
+            "canvasRect": {
+              "x": 0,
+              "y": 52,
+              "w": 390,
+              "h": 399,
+              "right": 390,
+              "bottom": 451
+            },
+            "overlapComboPad": false,
+            "overlapComboCanvas": false,
+            "comboGapToPadPx": 41.5,
+            "comboTopAboveCanvasBottomPx": -89.3
+          }
+        },
+        {
+          "name": "play-390-drop-combo100",
+          "file": "play-390-drop-combo100.webp",
+          "targetMs": 60000,
+          "section": "DROP",
+          "geom": {
+            "comboText": "118",
+            "comboRect": {
+              "x": 18,
+              "y": 540.3,
+              "w": 46,
+              "h": 64,
+              "right": 64,
+              "bottom": 604.3
+            },
+            "padRect": {
+              "x": 99.5,
+              "y": 455,
+              "w": 191,
+              "h": 191,
+              "right": 290.5,
+              "bottom": 646
+            },
+            "canvasRect": {
+              "x": 0,
+              "y": 52,
+              "w": 390,
+              "h": 399,
+              "right": 390,
+              "bottom": 451
+            },
+            "overlapComboPad": false,
+            "overlapComboCanvas": false,
+            "comboGapToPadPx": 35.5,
+            "comboTopAboveCanvasBottomPx": -89.3
+          }
+        },
+        {
+          "name": "play-390-lastcall-combo3",
+          "file": "play-390-lastcall-combo3.webp",
+          "targetMs": 78500,
+          "section": "LAST CALL",
+          "geom": {
+            "comboText": "173",
+            "comboRect": {
+              "x": 18,
+              "y": 540.3,
+              "w": 52,
+              "h": 64,
+              "right": 70,
+              "bottom": 604.3
+            },
+            "padRect": {
+              "x": 99.5,
+              "y": 455,
+              "w": 191,
+              "h": 191,
+              "right": 290.5,
+              "bottom": 646
+            },
+            "canvasRect": {
+              "x": 0,
+              "y": 52,
+              "w": 390,
+              "h": 399,
+              "right": 390,
+              "bottom": 451
+            },
+            "overlapComboPad": false,
+            "overlapComboCanvas": false,
+            "comboGapToPadPx": 29.5,
+            "comboTopAboveCanvasBottomPx": -89.3
+          }
+        }
+      ],
+      "resultShot": "track-skilled-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "track-normal-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 187
+      },
+      "plannedTaps": 190,
+      "res": {
+        "id": "track",
+        "score": 85,
+        "counts": {
+          "exact": 135,
+          "off": 52,
+          "miss": 0,
+          "extra": 3
+        },
+        "mean": 20.4,
+        "maxCombo": 68,
+        "secs": [
+          {
+            "name": "KICK IN",
+            "pct": "89%"
+          },
+          {
+            "name": "GROOVE",
+            "pct": "85%"
+          },
+          {
+            "name": "BREAK",
+            "pct": "80%"
+          },
+          {
+            "name": "BUILD UP",
+            "pct": "81%"
+          },
+          {
+            "name": "DROP",
+            "pct": "86%"
+          },
+          {
+            "name": "LAST CALL",
+            "pct": "90%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 5015,
+        "avgFrameMs": 16.68,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5003.1,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10003,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15003,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20003.1,
+            "rtDelta": 19992.38
+          },
+          {
+            "perfElapsed": 25003.1,
+            "rtDelta": 25007.89
+          },
+          {
+            "perfElapsed": 30004.8,
+            "rtDelta": 30000.18
+          },
+          {
+            "perfElapsed": 35004.4,
+            "rtDelta": 35004.08
+          },
+          {
+            "perfElapsed": 40003.9,
+            "rtDelta": 40007.98
+          },
+          {
+            "perfElapsed": 45003.7,
+            "rtDelta": 45000.27
+          },
+          {
+            "perfElapsed": 50003.8,
+            "rtDelta": 50007.07
+          },
+          {
+            "perfElapsed": 55004.1,
+            "rtDelta": 55008.07
+          },
+          {
+            "perfElapsed": 60003.1,
+            "rtDelta": 60000.36
+          },
+          {
+            "perfElapsed": 65003.3,
+            "rtDelta": 65007.17
+          },
+          {
+            "perfElapsed": 70003.2,
+            "rtDelta": 70008.16
+          },
+          {
+            "perfElapsed": 75003.1,
+            "rtDelta": 75000.45
+          },
+          {
+            "perfElapsed": 80003,
+            "rtDelta": 80007.26
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 190
+      },
+      "takenShots": [],
+      "resultShot": "track-normal-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "track-skilled-320",
+      "vp": {
+        "width": 320,
+        "height": 480
+      },
+      "canvas": {
+        "w": 320,
+        "h": 280,
+        "padW": 136,
+        "padH": 136,
+        "noteCount": 187
+      },
+      "plannedTaps": 187,
+      "res": {
+        "id": "track",
+        "score": 99,
+        "counts": {
+          "exact": 184,
+          "off": 3,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 12.51,
+        "maxCombo": 187,
+        "secs": [
+          {
+            "name": "KICK IN",
+            "pct": "98%"
+          },
+          {
+            "name": "GROOVE",
+            "pct": "98%"
+          },
+          {
+            "name": "BREAK",
+            "pct": "100%"
+          },
+          {
+            "name": "BUILD UP",
+            "pct": "98%"
+          },
+          {
+            "name": "DROP",
+            "pct": "100%"
+          },
+          {
+            "name": "LAST CALL",
+            "pct": "100%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 480,
+          "scrollH": 480,
+          "innerW": 320,
+          "scrollW": 320
+        },
+        "frames": 4992,
+        "avgFrameMs": 16.76,
+        "slowFrames": 4,
+        "drift": [
+          {
+            "perfElapsed": 5002.2,
+            "rtDelta": 5015.51
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002.2,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 20015.6
+          },
+          {
+            "perfElapsed": 25002.1,
+            "rtDelta": 25007.89
+          },
+          {
+            "perfElapsed": 30002.1,
+            "rtDelta": 30000.18
+          },
+          {
+            "perfElapsed": 35002.1,
+            "rtDelta": 35015.69
+          },
+          {
+            "perfElapsed": 40002.1,
+            "rtDelta": 40007.98
+          },
+          {
+            "perfElapsed": 45002.1,
+            "rtDelta": 45000.27
+          },
+          {
+            "perfElapsed": 50002.1,
+            "rtDelta": 50015.78
+          },
+          {
+            "perfElapsed": 55003,
+            "rtDelta": 55008.07
+          },
+          {
+            "perfElapsed": 60003.2,
+            "rtDelta": 60003.27
+          },
+          {
+            "perfElapsed": 65002.9,
+            "rtDelta": 65015.87
+          },
+          {
+            "perfElapsed": 70002.8,
+            "rtDelta": 70008.16
+          },
+          {
+            "perfElapsed": 75002.3,
+            "rtDelta": 75003.36
+          },
+          {
+            "perfElapsed": 80002.6,
+            "rtDelta": 80015.96
+          }
+        ],
+        "comboGeomSamples": [
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 60,
+              "b": 436.8,
+              "w": 42,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 31.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 60,
+              "b": 436.8,
+              "w": 42,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 31.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 60,
+              "b": 436.8,
+              "w": 42,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 31.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 60,
+              "b": 436.8,
+              "w": 42,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 31.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 60,
+              "b": 436.8,
+              "w": 42,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 31.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 60,
+              "b": 436.8,
+              "w": 42,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 31.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 60,
+              "b": 436.8,
+              "w": 42,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 31.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 60,
+              "b": 436.8,
+              "w": 42,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 31.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 60,
+              "b": 436.8,
+              "w": 42,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 31.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 60,
+              "b": 436.8,
+              "w": 42,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 31.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 60,
+              "b": 436.8,
+              "w": 42,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 31.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 60,
+              "b": 436.8,
+              "w": 42,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 31.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 60,
+              "b": 436.8,
+              "w": 42,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 31.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "100",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 60,
+              "b": 436.8,
+              "w": 42,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 31.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 54,
+              "b": 436.8,
+              "w": 36,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 37.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 54,
+              "b": 436.8,
+              "w": 36,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 37.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 54,
+              "b": 436.8,
+              "w": 36,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 37.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 54,
+              "b": 436.8,
+              "w": 36,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 37.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 54,
+              "b": 436.8,
+              "w": 36,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 37.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 54,
+              "b": 436.8,
+              "w": 36,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 37.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 54,
+              "b": 436.8,
+              "w": 36,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 37.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 54,
+              "b": 436.8,
+              "w": 36,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 37.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 54,
+              "b": 436.8,
+              "w": 36,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 37.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 54,
+              "b": 436.8,
+              "w": 36,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 37.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 54,
+              "b": 436.8,
+              "w": 36,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 37.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 54,
+              "b": 436.8,
+              "w": 36,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 37.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 54,
+              "b": 436.8,
+              "w": 36,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 37.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 54,
+              "b": 436.8,
+              "w": 36,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 37.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 54,
+              "b": 436.8,
+              "w": 36,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 37.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          },
+          {
+            "comboText": "101",
+            "cr": {
+              "x": 18,
+              "y": 382.8,
+              "r": 54,
+              "b": 436.8,
+              "w": 36,
+              "h": 54
+            },
+            "pr": {
+              "x": 91.9,
+              "y": 326.9,
+              "r": 228.1,
+              "b": 463.2
+            },
+            "cvBottom": 324,
+            "gapToPad": 37.9,
+            "overlapPad": false,
+            "overlapCanvas": false
+          }
+        ],
+        "tapCount": 187
+      },
+      "takenShots": [
+        {
+          "name": "play-320-kickin",
+          "file": "play-320-kickin.webp",
+          "targetMs": 8500,
+          "section": "KICK IN",
+          "geom": {
+            "comboText": "5",
+            "comboRect": {
+              "x": 18,
+              "y": 382.8,
+              "w": 30,
+              "h": 54,
+              "right": 48,
+              "bottom": 436.8
+            },
+            "padRect": {
+              "x": 91.9,
+              "y": 326.9,
+              "w": 136.3,
+              "h": 136.3,
+              "right": 228.1,
+              "bottom": 463.2
+            },
+            "canvasRect": {
+              "x": 0,
+              "y": 44,
+              "w": 320,
+              "h": 280,
+              "right": 320,
+              "bottom": 324
+            },
+            "overlapComboPad": false,
+            "overlapComboCanvas": false,
+            "comboGapToPadPx": 43.9,
+            "comboTopAboveCanvasBottomPx": -58.8
+          }
+        },
+        {
+          "name": "play-320-buildup",
+          "file": "play-320-buildup.webp",
+          "targetMs": 48500,
+          "section": "BUILD UP",
+          "geom": {
+            "comboText": "90",
+            "comboRect": {
+              "x": 18,
+              "y": 382.8,
+              "w": 32,
+              "h": 54,
+              "right": 50,
+              "bottom": 436.8
+            },
+            "padRect": {
+              "x": 91.9,
+              "y": 326.9,
+              "w": 136.3,
+              "h": 136.3,
+              "right": 228.1,
+              "bottom": 463.2
+            },
+            "canvasRect": {
+              "x": 0,
+              "y": 44,
+              "w": 320,
+              "h": 280,
+              "right": 320,
+              "bottom": 324
+            },
+            "overlapComboPad": false,
+            "overlapComboCanvas": false,
+            "comboGapToPadPx": 41.9,
+            "comboTopAboveCanvasBottomPx": -58.8
+          }
+        },
+        {
+          "name": "play-320-drop-combo100",
+          "file": "play-320-drop-combo100.webp",
+          "targetMs": 60000,
+          "section": "DROP",
+          "geom": {
+            "comboText": "118",
+            "comboRect": {
+              "x": 18,
+              "y": 382.8,
+              "w": 35,
+              "h": 54,
+              "right": 53,
+              "bottom": 436.8
+            },
+            "padRect": {
+              "x": 91.9,
+              "y": 326.9,
+              "w": 136.3,
+              "h": 136.3,
+              "right": 228.1,
+              "bottom": 463.2
+            },
+            "canvasRect": {
+              "x": 0,
+              "y": 44,
+              "w": 320,
+              "h": 280,
+              "right": 320,
+              "bottom": 324
+            },
+            "overlapComboPad": false,
+            "overlapComboCanvas": false,
+            "comboGapToPadPx": 38.9,
+            "comboTopAboveCanvasBottomPx": -58.8
+          }
+        },
+        {
+          "name": "play-320-lastcall-combo3",
+          "file": "play-320-lastcall-combo3.webp",
+          "targetMs": 78500,
+          "section": "LAST CALL",
+          "geom": {
+            "comboText": "173",
+            "comboRect": {
+              "x": 18,
+              "y": 382.8,
+              "w": 40,
+              "h": 54,
+              "right": 58,
+              "bottom": 436.8
+            },
+            "padRect": {
+              "x": 91.9,
+              "y": 326.9,
+              "w": 136.3,
+              "h": 136.3,
+              "right": 228.1,
+              "bottom": 463.2
+            },
+            "canvasRect": {
+              "x": 0,
+              "y": 44,
+              "w": 320,
+              "h": 280,
+              "right": 320,
+              "bottom": 324
+            },
+            "overlapComboPad": false,
+            "overlapComboCanvas": false,
+            "comboGapToPadPx": 33.9,
+            "comboTopAboveCanvasBottomPx": -58.8
+          }
+        }
+      ],
+      "resultShot": "track-skilled-320-result.webp",
+      "errs": []
+    },
+    {
+      "label": "track-normal-320",
+      "vp": {
+        "width": 320,
+        "height": 480
+      },
+      "canvas": {
+        "w": 320,
+        "h": 280,
+        "padW": 136,
+        "padH": 136,
+        "noteCount": 187
+      },
+      "plannedTaps": 190,
+      "res": {
+        "id": "track",
+        "score": 85,
+        "counts": {
+          "exact": 134,
+          "off": 53,
+          "miss": 0,
+          "extra": 3
+        },
+        "mean": 20.34,
+        "maxCombo": 68,
+        "secs": [
+          {
+            "name": "KICK IN",
+            "pct": "89%"
+          },
+          {
+            "name": "GROOVE",
+            "pct": "86%"
+          },
+          {
+            "name": "BREAK",
+            "pct": "80%"
+          },
+          {
+            "name": "BUILD UP",
+            "pct": "81%"
+          },
+          {
+            "name": "DROP",
+            "pct": "84%"
+          },
+          {
+            "name": "LAST CALL",
+            "pct": "89%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 480,
+          "scrollH": 480,
+          "innerW": 320,
+          "scrollW": 320
+        },
+        "frames": 5016,
+        "avgFrameMs": 16.68,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5002.1,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002,
+            "rtDelta": 19992.38
+          },
+          {
+            "perfElapsed": 25002,
+            "rtDelta": 25007.89
+          },
+          {
+            "perfElapsed": 30002.1,
+            "rtDelta": 30000.18
+          },
+          {
+            "perfElapsed": 35002.1,
+            "rtDelta": 34992.47
+          },
+          {
+            "perfElapsed": 40002.1,
+            "rtDelta": 40007.98
+          },
+          {
+            "perfElapsed": 45002.1,
+            "rtDelta": 45000.27
+          },
+          {
+            "perfElapsed": 50002.1,
+            "rtDelta": 49995.46
+          },
+          {
+            "perfElapsed": 55002.1,
+            "rtDelta": 55008.07
+          },
+          {
+            "perfElapsed": 60002,
+            "rtDelta": 60000.36
+          },
+          {
+            "perfElapsed": 65002.1,
+            "rtDelta": 65001.36
+          },
+          {
+            "perfElapsed": 70002.1,
+            "rtDelta": 70008.16
+          },
+          {
+            "perfElapsed": 75002.1,
+            "rtDelta": 75000.45
+          },
+          {
+            "perfElapsed": 80002.7,
+            "rtDelta": 80007.26
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 190
+      },
+      "takenShots": [],
+      "resultShot": "track-normal-320-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p1-skilled-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 22
+      },
+      "plannedTaps": 22,
+      "res": {
+        "id": "p1",
+        "score": 95,
+        "counts": {
+          "exact": 20,
+          "off": 2,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 15.81,
+        "maxCombo": 22,
+        "secs": [
+          {
+            "name": "2・4拍",
+            "pct": "95%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1303,
+        "avgFrameMs": 16.66,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5002.2,
+            "rtDelta": 5009.71
+          },
+          {
+            "perfElapsed": 10002.2,
+            "rtDelta": 10002
+          },
+          {
+            "perfElapsed": 15002.2,
+            "rtDelta": 15017.51
+          },
+          {
+            "perfElapsed": 20002.2,
+            "rtDelta": 20009.8
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 22
+      },
+      "takenShots": [],
+      "resultShot": null,
+      "errs": []
+    },
+    {
+      "label": "p2-skilled-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 39
+      },
+      "plannedTaps": 39,
+      "res": {
+        "id": "p2",
+        "score": 97,
+        "counts": {
+          "exact": 37,
+          "off": 2,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 13.56,
+        "maxCombo": 39,
+        "secs": [
+          {
+            "name": "裏拍",
+            "pct": "97%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1304,
+        "avgFrameMs": 16.66,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5002.2,
+            "rtDelta": 5015.51
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002.1,
+            "rtDelta": 15011.7
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 20015.6
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 39
+      },
+      "takenShots": [],
+      "resultShot": null,
+      "errs": []
+    },
+    {
+      "label": "p3-skilled-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 37
+      },
+      "plannedTaps": 37,
+      "res": {
+        "id": "p3",
+        "score": 95,
+        "counts": {
+          "exact": 34,
+          "off": 3,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 17.59,
+        "maxCombo": 37,
+        "secs": [
+          {
+            "name": "16分の拾い",
+            "pct": "97%"
+          },
+          {
+            "name": "OUT",
+            "pct": "50%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1304,
+        "avgFrameMs": 16.66,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5002.2,
+            "rtDelta": 5015.51
+          },
+          {
+            "perfElapsed": 10002.2,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002.2,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 20015.6
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 37
+      },
+      "takenShots": [],
+      "resultShot": null,
+      "errs": []
+    },
+    {
+      "label": "p4-skilled-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 35
+      },
+      "plannedTaps": 35,
+      "res": {
+        "id": "p4",
+        "score": 100,
+        "counts": {
+          "exact": 35,
+          "off": 0,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 11.77,
+        "maxCombo": 35,
+        "secs": [
+          {
+            "name": "3・3・2",
+            "pct": "100%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1303,
+        "avgFrameMs": 16.66,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5002.1,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 9984.58
+          },
+          {
+            "perfElapsed": 15002.1,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 19992.38
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 35
+      },
+      "takenShots": [],
+      "resultShot": null,
+      "errs": []
+    },
+    {
+      "label": "p5-skilled-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 53
+      },
+      "plannedTaps": 53,
+      "res": {
+        "id": "p5",
+        "score": 98,
+        "counts": {
+          "exact": 51,
+          "off": 2,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 12.34,
+        "maxCombo": 53,
+        "secs": [
+          {
+            "name": "連打",
+            "pct": "98%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1304,
+        "avgFrameMs": 16.66,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5002.1,
+            "rtDelta": 5015.51
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002.1,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 20015.6
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 53
+      },
+      "takenShots": [],
+      "resultShot": null,
+      "errs": []
+    },
+    {
+      "label": "p1-normal-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 22
+      },
+      "plannedTaps": 23,
+      "res": {
+        "id": "p1",
+        "score": 77,
+        "counts": {
+          "exact": 13,
+          "off": 9,
+          "miss": 0,
+          "extra": 1
+        },
+        "mean": 26.36,
+        "maxCombo": 15,
+        "secs": [
+          {
+            "name": "2・4拍",
+            "pct": "81%"
+          },
+          {
+            "name": "OUT",
+            "pct": "50%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1290,
+        "avgFrameMs": 16.83,
+        "slowFrames": 2,
+        "drift": [
+          {
+            "perfElapsed": 5002.2,
+            "rtDelta": 4976.29
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 9968.58
+          },
+          {
+            "perfElapsed": 15002.1,
+            "rtDelta": 14984.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 19976.38
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 23
+      },
+      "takenShots": [
+        {
+          "name": "p1-390-mid",
+          "file": "p1-390-mid.webp",
+          "targetMs": 9000,
+          "section": "2・4拍",
+          "geom": {
+            "comboText": "6",
+            "comboRect": {
+              "x": 18,
+              "y": 540.3,
+              "w": 30,
+              "h": 64,
+              "right": 48,
+              "bottom": 604.3
+            },
+            "padRect": {
+              "x": 99.5,
+              "y": 455,
+              "w": 191,
+              "h": 191,
+              "right": 290.5,
+              "bottom": 646
+            },
+            "canvasRect": {
+              "x": 0,
+              "y": 52,
+              "w": 390,
+              "h": 399,
+              "right": 390,
+              "bottom": 451
+            },
+            "overlapComboPad": false,
+            "overlapComboCanvas": false,
+            "comboGapToPadPx": 51.5,
+            "comboTopAboveCanvasBottomPx": -89.3
+          }
+        }
+      ],
+      "resultShot": "p1-normal-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p2-normal-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 39
+      },
+      "plannedTaps": 39,
+      "res": {
+        "id": "p2",
+        "score": 85,
+        "counts": {
+          "exact": 28,
+          "off": 11,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 21.99,
+        "maxCombo": 39,
+        "secs": [
+          {
+            "name": "裏拍",
+            "pct": "87%"
+          },
+          {
+            "name": "OUT",
+            "pct": "50%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1285,
+        "avgFrameMs": 16.89,
+        "slowFrames": 2,
+        "drift": [
+          {
+            "perfElapsed": 5002.1,
+            "rtDelta": 4976.29
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 9991.8
+          },
+          {
+            "perfElapsed": 15002.1,
+            "rtDelta": 14984.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 19976.38
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 39
+      },
+      "takenShots": [
+        {
+          "name": "p2-390-mid",
+          "file": "p2-390-mid.webp",
+          "targetMs": 9000,
+          "section": "裏拍",
+          "geom": {
+            "comboText": "11",
+            "comboRect": {
+              "x": 18,
+              "y": 540.3,
+              "w": 30,
+              "h": 64,
+              "right": 48,
+              "bottom": 604.3
+            },
+            "padRect": {
+              "x": 99.5,
+              "y": 455,
+              "w": 191,
+              "h": 191,
+              "right": 290.5,
+              "bottom": 646
+            },
+            "canvasRect": {
+              "x": 0,
+              "y": 52,
+              "w": 390,
+              "h": 399,
+              "right": 390,
+              "bottom": 451
+            },
+            "overlapComboPad": false,
+            "overlapComboCanvas": false,
+            "comboGapToPadPx": 51.5,
+            "comboTopAboveCanvasBottomPx": -89.3
+          }
+        }
+      ],
+      "resultShot": "p2-normal-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p3-normal-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 37
+      },
+      "plannedTaps": 37,
+      "res": {
+        "id": "p3",
+        "score": 86,
+        "counts": {
+          "exact": 27,
+          "off": 10,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 25.91,
+        "maxCombo": 37,
+        "secs": [
+          {
+            "name": "16分の拾い",
+            "pct": "88%"
+          },
+          {
+            "name": "OUT",
+            "pct": "50%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1292,
+        "avgFrameMs": 16.8,
+        "slowFrames": 3,
+        "drift": [
+          {
+            "perfElapsed": 5002.1,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 19992.38
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 37
+      },
+      "takenShots": [
+        {
+          "name": "p3-390-early",
+          "file": "p3-390-early.webp",
+          "targetMs": 7500,
+          "section": "16分の拾い",
+          "geom": {
+            "comboText": "9",
+            "comboRect": {
+              "x": 18,
+              "y": 540.3,
+              "w": 30,
+              "h": 64,
+              "right": 48,
+              "bottom": 604.3
+            },
+            "padRect": {
+              "x": 99.5,
+              "y": 455,
+              "w": 191,
+              "h": 191,
+              "right": 290.5,
+              "bottom": 646
+            },
+            "canvasRect": {
+              "x": 0,
+              "y": 52,
+              "w": 390,
+              "h": 399,
+              "right": 390,
+              "bottom": 451
+            },
+            "overlapComboPad": false,
+            "overlapComboCanvas": false,
+            "comboGapToPadPx": 51.5,
+            "comboTopAboveCanvasBottomPx": -89.3
+          }
+        },
+        {
+          "name": "p3-390-late",
+          "file": "p3-390-late.webp",
+          "targetMs": 14500,
+          "section": "16分の拾い",
+          "geom": {
+            "comboText": "25",
+            "comboRect": {
+              "x": 18,
+              "y": 540.3,
+              "w": 40,
+              "h": 64,
+              "right": 58,
+              "bottom": 604.3
+            },
+            "padRect": {
+              "x": 99.5,
+              "y": 455,
+              "w": 191,
+              "h": 191,
+              "right": 290.5,
+              "bottom": 646
+            },
+            "canvasRect": {
+              "x": 0,
+              "y": 52,
+              "w": 390,
+              "h": 399,
+              "right": 390,
+              "bottom": 451
+            },
+            "overlapComboPad": false,
+            "overlapComboCanvas": false,
+            "comboGapToPadPx": 41.5,
+            "comboTopAboveCanvasBottomPx": -89.3
+          }
+        }
+      ],
+      "resultShot": "p3-normal-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p4-normal-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 35
+      },
+      "plannedTaps": 37,
+      "res": {
+        "id": "p4",
+        "score": 82,
+        "counts": {
+          "exact": 25,
+          "off": 10,
+          "miss": 0,
+          "extra": 2
+        },
+        "mean": 20.32,
+        "maxCombo": 29,
+        "secs": [
+          {
+            "name": "3・3・2",
+            "pct": "87%"
+          },
+          {
+            "name": "OUT",
+            "pct": "50%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1297,
+        "avgFrameMs": 16.74,
+        "slowFrames": 2,
+        "drift": [
+          {
+            "perfElapsed": 5002.1,
+            "rtDelta": 4976.29
+          },
+          {
+            "perfElapsed": 10002,
+            "rtDelta": 9980.19
+          },
+          {
+            "perfElapsed": 15002,
+            "rtDelta": 14984.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 19976.38
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 37
+      },
+      "takenShots": [
+        {
+          "name": "p4-390-mid",
+          "file": "p4-390-mid.webp",
+          "targetMs": 9000,
+          "section": "3・3・2",
+          "geom": {
+            "comboText": "10",
+            "comboRect": {
+              "x": 18,
+              "y": 540.3,
+              "w": 33,
+              "h": 64,
+              "right": 51,
+              "bottom": 604.3
+            },
+            "padRect": {
+              "x": 99.5,
+              "y": 455,
+              "w": 191,
+              "h": 191,
+              "right": 290.5,
+              "bottom": 646
+            },
+            "canvasRect": {
+              "x": 0,
+              "y": 52,
+              "w": 390,
+              "h": 399,
+              "right": 390,
+              "bottom": 451
+            },
+            "overlapComboPad": false,
+            "overlapComboCanvas": false,
+            "comboGapToPadPx": 48.5,
+            "comboTopAboveCanvasBottomPx": -89.3
+          }
+        }
+      ],
+      "resultShot": "p4-normal-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p5-normal-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 53
+      },
+      "plannedTaps": 54,
+      "res": {
+        "id": "p5",
+        "score": 84,
+        "counts": {
+          "exact": 38,
+          "off": 15,
+          "miss": 0,
+          "extra": 1
+        },
+        "mean": 20.98,
+        "maxCombo": 51,
+        "secs": [
+          {
+            "name": "連打",
+            "pct": "86%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1298,
+        "avgFrameMs": 16.75,
+        "slowFrames": 2,
+        "drift": [
+          {
+            "perfElapsed": 5002.1,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002.1,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 19992.38
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 54
+      },
+      "takenShots": [
+        {
+          "name": "p5-390-mid",
+          "file": "p5-390-mid.webp",
+          "targetMs": 16500,
+          "section": "連打",
+          "geom": {
+            "comboText": "37",
+            "comboRect": {
+              "x": 18,
+              "y": 540.3,
+              "w": 39,
+              "h": 64,
+              "right": 57,
+              "bottom": 604.3
+            },
+            "padRect": {
+              "x": 99.5,
+              "y": 455,
+              "w": 191,
+              "h": 191,
+              "right": 290.5,
+              "bottom": 646
+            },
+            "canvasRect": {
+              "x": 0,
+              "y": 52,
+              "w": 390,
+              "h": 399,
+              "right": 390,
+              "bottom": 451
+            },
+            "overlapComboPad": false,
+            "overlapComboCanvas": false,
+            "comboGapToPadPx": 42.5,
+            "comboTopAboveCanvasBottomPx": -89.3
+          }
+        }
+      ],
+      "resultShot": "p5-normal-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p3-normal-320",
+      "vp": {
+        "width": 320,
+        "height": 480
+      },
+      "canvas": {
+        "w": 320,
+        "h": 280,
+        "padW": 136,
+        "padH": 136,
+        "noteCount": 37
+      },
+      "plannedTaps": 38,
+      "res": {
+        "id": "p3",
+        "score": 89,
+        "counts": {
+          "exact": 30,
+          "off": 7,
+          "miss": 0,
+          "extra": 1
+        },
+        "mean": 14.93,
+        "maxCombo": 22,
+        "secs": [
+          {
+            "name": "16分の拾い",
+            "pct": "90%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 480,
+          "scrollH": 480,
+          "innerW": 320,
+          "scrollW": 320
+        },
+        "frames": 1304,
+        "avgFrameMs": 16.66,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5002.2,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10002.2,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002.2,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.2,
+            "rtDelta": 19992.38
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 38
+      },
+      "takenShots": [
+        {
+          "name": "p3-320-early",
+          "file": "p3-320-early.webp",
+          "targetMs": 7500,
+          "section": "16分の拾い",
+          "geom": {
+            "comboText": "9",
+            "comboRect": {
+              "x": 18,
+              "y": 382.8,
+              "w": 30,
+              "h": 54,
+              "right": 48,
+              "bottom": 436.8
+            },
+            "padRect": {
+              "x": 91.9,
+              "y": 326.9,
+              "w": 136.3,
+              "h": 136.3,
+              "right": 228.1,
+              "bottom": 463.2
+            },
+            "canvasRect": {
+              "x": 0,
+              "y": 44,
+              "w": 320,
+              "h": 280,
+              "right": 320,
+              "bottom": 324
+            },
+            "overlapComboPad": false,
+            "overlapComboCanvas": false,
+            "comboGapToPadPx": 43.9,
+            "comboTopAboveCanvasBottomPx": -58.8
+          }
+        }
+      ],
+      "resultShot": "p3-normal-320-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p4-normal-320",
+      "vp": {
+        "width": 320,
+        "height": 480
+      },
+      "canvas": {
+        "w": 320,
+        "h": 280,
+        "padW": 136,
+        "padH": 136,
+        "noteCount": 35
+      },
+      "plannedTaps": 35,
+      "res": {
+        "id": "p4",
+        "score": 92,
+        "counts": {
+          "exact": 30,
+          "off": 5,
+          "miss": 0,
+          "extra": 0
+        },
+        "mean": 15.34,
+        "maxCombo": 35,
+        "secs": [
+          {
+            "name": "3・3・2",
+            "pct": "93%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 480,
+          "scrollH": 480,
+          "innerW": 320,
+          "scrollW": 320
+        },
+        "frames": 1304,
+        "avgFrameMs": 16.66,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5002,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002.1,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002,
+            "rtDelta": 19992.38
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 35
+      },
+      "takenShots": [
+        {
+          "name": "p4-320-mid",
+          "file": "p4-320-mid.webp",
+          "targetMs": 9000,
+          "section": "3・3・2",
+          "geom": {
+            "comboText": "10",
+            "comboRect": {
+              "x": 18,
+              "y": 382.8,
+              "w": 30,
+              "h": 54,
+              "right": 48,
+              "bottom": 436.8
+            },
+            "padRect": {
+              "x": 91.9,
+              "y": 326.9,
+              "w": 136.3,
+              "h": 136.3,
+              "right": 228.1,
+              "bottom": 463.2
+            },
+            "canvasRect": {
+              "x": 0,
+              "y": 44,
+              "w": 320,
+              "h": 280,
+              "right": 320,
+              "bottom": 324
+            },
+            "overlapComboPad": false,
+            "overlapComboCanvas": false,
+            "comboGapToPadPx": 43.9,
+            "comboTopAboveCanvasBottomPx": -58.8
+          }
+        }
+      ],
+      "resultShot": "p4-normal-320-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p5-normal-320",
+      "vp": {
+        "width": 320,
+        "height": 480
+      },
+      "canvas": {
+        "w": 320,
+        "h": 280,
+        "padW": 136,
+        "padH": 136,
+        "noteCount": 53
+      },
+      "plannedTaps": 53,
+      "res": {
+        "id": "p5",
+        "score": 83,
+        "counts": {
+          "exact": 40,
+          "off": 11,
+          "miss": 2,
+          "extra": 2
+        },
+        "mean": 15.91,
+        "maxCombo": 34,
+        "secs": [
+          {
+            "name": "連打",
+            "pct": "86%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 480,
+          "scrollH": 480,
+          "innerW": 320,
+          "scrollW": 320
+        },
+        "frames": 1304,
+        "avgFrameMs": 16.66,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5002.2,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10002.2,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002.2,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 19998.19
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 53
+      },
+      "takenShots": [
+        {
+          "name": "p5-320-mid",
+          "file": "p5-320-mid.webp",
+          "targetMs": 16500,
+          "section": "連打",
+          "geom": {
+            "comboText": "2",
+            "comboRect": {
+              "x": 18,
+              "y": 382.8,
+              "w": 30,
+              "h": 54,
+              "right": 48,
+              "bottom": 436.8
+            },
+            "padRect": {
+              "x": 91.9,
+              "y": 326.9,
+              "w": 136.3,
+              "h": 136.3,
+              "right": 228.1,
+              "bottom": 463.2
+            },
+            "canvasRect": {
+              "x": 0,
+              "y": 44,
+              "w": 320,
+              "h": 280,
+              "right": 320,
+              "bottom": 324
+            },
+            "overlapComboPad": false,
+            "overlapComboCanvas": false,
+            "comboGapToPadPx": 43.9,
+            "comboTopAboveCanvasBottomPx": -58.8
+          }
+        }
+      ],
+      "resultShot": "p5-normal-320-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p1-idle-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 22
+      },
+      "plannedTaps": 0,
+      "res": {
+        "id": "p1",
+        "score": 0,
+        "counts": {
+          "exact": 0,
+          "off": 0,
+          "miss": 22,
+          "extra": 0
+        },
+        "mean": null,
+        "maxCombo": 0,
+        "secs": [
+          {
+            "name": "2・4拍",
+            "pct": "0%"
+          },
+          {
+            "name": "OUT",
+            "pct": "0%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1302,
+        "avgFrameMs": 16.69,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5002.2,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002.1,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 19992.38
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 0
+      },
+      "takenShots": [],
+      "resultShot": "p1-idle-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p1-off75ms-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 22
+      },
+      "plannedTaps": 22,
+      "res": {
+        "id": "p1",
+        "score": 31,
+        "counts": {
+          "exact": 0,
+          "off": 18,
+          "miss": 4,
+          "extra": 4
+        },
+        "mean": -7.36,
+        "maxCombo": 11,
+        "secs": [
+          {
+            "name": "2・4拍",
+            "pct": "43%"
+          },
+          {
+            "name": "OUT",
+            "pct": "0%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1302,
+        "avgFrameMs": 16.67,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5002.2,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10002.2,
+            "rtDelta": 9984.58
+          },
+          {
+            "perfElapsed": 15002.1,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 19992.38
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 22
+      },
+      "takenShots": [],
+      "resultShot": "p1-off75ms-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p1-spam16th-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 22
+      },
+      "plannedTaps": 129,
+      "res": {
+        "id": "p1",
+        "score": 0,
+        "counts": {
+          "exact": 22,
+          "off": 0,
+          "miss": 0,
+          "extra": 107
+        },
+        "mean": 9.91,
+        "maxCombo": 1,
+        "secs": [
+          {
+            "name": "2・4拍",
+            "pct": "100%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1305,
+        "avgFrameMs": 16.67,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5002.1,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002.1,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.2,
+            "rtDelta": 19992.38
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 129
+      },
+      "takenShots": [],
+      "resultShot": "p1-spam16th-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p1-spam75ms-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 22
+      },
+      "plannedTaps": 208,
+      "res": {
+        "id": "p1",
+        "score": 0,
+        "counts": {
+          "exact": 8,
+          "off": 14,
+          "miss": 0,
+          "extra": 186
+        },
+        "mean": -47.91,
+        "maxCombo": 1,
+        "secs": [
+          {
+            "name": "2・4拍",
+            "pct": "67%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1302,
+        "avgFrameMs": 16.67,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5002.1,
+            "rtDelta": 4992.29
+          },
+          {
+            "perfElapsed": 10002.1,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002.1,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 19992.38
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 208
+      },
+      "takenShots": [],
+      "resultShot": "p1-spam75ms-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p5-spam16th-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 53
+      },
+      "plannedTaps": 129,
+      "res": {
+        "id": "p5",
+        "score": 28,
+        "counts": {
+          "exact": 53,
+          "off": 0,
+          "miss": 0,
+          "extra": 76
+        },
+        "mean": 10.06,
+        "maxCombo": 9,
+        "secs": [
+          {
+            "name": "連打",
+            "pct": "100%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1305,
+        "avgFrameMs": 16.66,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5002.2,
+            "rtDelta": 5015.51
+          },
+          {
+            "perfElapsed": 10002.2,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15000.7,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20000.1,
+            "rtDelta": 20015.6
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 129
+      },
+      "takenShots": [],
+      "resultShot": "p5-spam16th-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "p5-spam8th-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 53
+      },
+      "plannedTaps": 65,
+      "res": {
+        "id": "p5",
+        "score": 66,
+        "counts": {
+          "exact": 45,
+          "off": 0,
+          "miss": 8,
+          "extra": 20
+        },
+        "mean": 10.7,
+        "maxCombo": 13,
+        "secs": [
+          {
+            "name": "連打",
+            "pct": "85%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 1306,
+        "avgFrameMs": 16.68,
+        "slowFrames": 0,
+        "drift": [
+          {
+            "perfElapsed": 5002.1,
+            "rtDelta": 5000.29
+          },
+          {
+            "perfElapsed": 10002.6,
+            "rtDelta": 9992.58
+          },
+          {
+            "perfElapsed": 15002.2,
+            "rtDelta": 15008.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 20000.38
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 65
+      },
+      "takenShots": [],
+      "resultShot": "p5-spam8th-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "track-spam16th-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 187
+      },
+      "plannedTaps": 641,
+      "res": {
+        "id": "track",
+        "score": 0,
+        "counts": {
+          "exact": 187,
+          "off": 0,
+          "miss": 0,
+          "extra": 454
+        },
+        "mean": 9.79,
+        "maxCombo": 9,
+        "secs": [
+          {
+            "name": "KICK IN",
+            "pct": "100%"
+          },
+          {
+            "name": "GROOVE",
+            "pct": "100%"
+          },
+          {
+            "name": "BREAK",
+            "pct": "100%"
+          },
+          {
+            "name": "BUILD UP",
+            "pct": "100%"
+          },
+          {
+            "name": "DROP",
+            "pct": "100%"
+          },
+          {
+            "name": "LAST CALL",
+            "pct": "100%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 5017,
+        "avgFrameMs": 16.68,
+        "slowFrames": 2,
+        "drift": [
+          {
+            "perfElapsed": 5002.1,
+            "rtDelta": 5000.29
+          },
+          {
+            "perfElapsed": 10002.5,
+            "rtDelta": 10015.8
+          },
+          {
+            "perfElapsed": 15002.1,
+            "rtDelta": 15008.09
+          },
+          {
+            "perfElapsed": 20002.1,
+            "rtDelta": 20000.38
+          },
+          {
+            "perfElapsed": 25003,
+            "rtDelta": 25015.89
+          },
+          {
+            "perfElapsed": 30002.2,
+            "rtDelta": 30008.18
+          },
+          {
+            "perfElapsed": 35002.1,
+            "rtDelta": 35000.47
+          },
+          {
+            "perfElapsed": 40002.1,
+            "rtDelta": 40015.98
+          },
+          {
+            "perfElapsed": 45002.1,
+            "rtDelta": 45008.27
+          },
+          {
+            "perfElapsed": 50002.2,
+            "rtDelta": 50000.56
+          },
+          {
+            "perfElapsed": 55002.1,
+            "rtDelta": 55016.07
+          },
+          {
+            "perfElapsed": 60002.2,
+            "rtDelta": 60008.36
+          },
+          {
+            "perfElapsed": 65002.1,
+            "rtDelta": 65006.46
+          },
+          {
+            "perfElapsed": 70002.1,
+            "rtDelta": 70016.16
+          },
+          {
+            "perfElapsed": 75002.1,
+            "rtDelta": 75008.45
+          },
+          {
+            "perfElapsed": 80002.1,
+            "rtDelta": 80006.55
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 641
+      },
+      "takenShots": [],
+      "resultShot": "track-spam16th-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "track-spam8th-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 187
+      },
+      "plannedTaps": 321,
+      "res": {
+        "id": "track",
+        "score": 42,
+        "counts": {
+          "exact": 160,
+          "off": 0,
+          "miss": 27,
+          "extra": 161
+        },
+        "mean": 9.16,
+        "maxCombo": 13,
+        "secs": [
+          {
+            "name": "KICK IN",
+            "pct": "100%"
+          },
+          {
+            "name": "GROOVE",
+            "pct": "91%"
+          },
+          {
+            "name": "BREAK",
+            "pct": "87%"
+          },
+          {
+            "name": "BUILD UP",
+            "pct": "85%"
+          },
+          {
+            "name": "DROP",
+            "pct": "82%"
+          },
+          {
+            "name": "LAST CALL",
+            "pct": "78%"
+          },
+          {
+            "name": "OUT",
+            "pct": "100%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 5019,
+        "avgFrameMs": 16.68,
+        "slowFrames": 1,
+        "drift": [
+          {
+            "perfElapsed": 5003.2,
+            "rtDelta": 5023.51
+          },
+          {
+            "perfElapsed": 10003.2,
+            "rtDelta": 10015.8
+          },
+          {
+            "perfElapsed": 15003.2,
+            "rtDelta": 15031.31
+          },
+          {
+            "perfElapsed": 20003.3,
+            "rtDelta": 20023.6
+          },
+          {
+            "perfElapsed": 25003.2,
+            "rtDelta": 25015.89
+          },
+          {
+            "perfElapsed": 30003.2,
+            "rtDelta": 30031.4
+          },
+          {
+            "perfElapsed": 35000.6,
+            "rtDelta": 35023.69
+          },
+          {
+            "perfElapsed": 40000.5,
+            "rtDelta": 40015.98
+          },
+          {
+            "perfElapsed": 45000.3,
+            "rtDelta": 45025.69
+          },
+          {
+            "perfElapsed": 50003.2,
+            "rtDelta": 50023.78
+          },
+          {
+            "perfElapsed": 55003.2,
+            "rtDelta": 55016.07
+          },
+          {
+            "perfElapsed": 60003.3,
+            "rtDelta": 60031.58
+          },
+          {
+            "perfElapsed": 65003.2,
+            "rtDelta": 65023.87
+          },
+          {
+            "perfElapsed": 70003.2,
+            "rtDelta": 70016.16
+          },
+          {
+            "perfElapsed": 75003.2,
+            "rtDelta": 75031.67
+          },
+          {
+            "perfElapsed": 80003.2,
+            "rtDelta": 80023.96
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 321
+      },
+      "takenShots": [],
+      "resultShot": "track-spam8th-390-result.webp",
+      "errs": []
+    },
+    {
+      "label": "track-spam75ms-390",
+      "vp": {
+        "width": 390,
+        "height": 664
+      },
+      "canvas": {
+        "w": 390,
+        "h": 399,
+        "padW": 191,
+        "padH": 191,
+        "noteCount": 187
+      },
+      "plannedTaps": 1034,
+      "res": {
+        "id": "track",
+        "score": 0,
+        "counts": {
+          "exact": 43,
+          "off": 144,
+          "miss": 0,
+          "extra": 847
+        },
+        "mean": -53.99,
+        "maxCombo": 2,
+        "secs": [
+          {
+            "name": "KICK IN",
+            "pct": "59%"
+          },
+          {
+            "name": "GROOVE",
+            "pct": "61%"
+          },
+          {
+            "name": "BREAK",
+            "pct": "60%"
+          },
+          {
+            "name": "BUILD UP",
+            "pct": "67%"
+          },
+          {
+            "name": "DROP",
+            "pct": "62%"
+          },
+          {
+            "name": "LAST CALL",
+            "pct": "61%"
+          },
+          {
+            "name": "OUT",
+            "pct": "50%"
+          }
+        ],
+        "resOverflow": {
+          "innerH": 664,
+          "scrollH": 664,
+          "innerW": 390,
+          "scrollW": 390
+        },
+        "frames": 5017,
+        "avgFrameMs": 16.68,
+        "slowFrames": 1,
+        "drift": [
+          {
+            "perfElapsed": 5002.2,
+            "rtDelta": 5015.51
+          },
+          {
+            "perfElapsed": 10002.2,
+            "rtDelta": 10007.8
+          },
+          {
+            "perfElapsed": 15002.1,
+            "rtDelta": 15000.09
+          },
+          {
+            "perfElapsed": 20002.2,
+            "rtDelta": 20015.6
+          },
+          {
+            "perfElapsed": 25002.3,
+            "rtDelta": 25007.89
+          },
+          {
+            "perfElapsed": 30002.1,
+            "rtDelta": 30000.18
+          },
+          {
+            "perfElapsed": 35002.1,
+            "rtDelta": 35015.69
+          },
+          {
+            "perfElapsed": 40002.1,
+            "rtDelta": 40007.98
+          },
+          {
+            "perfElapsed": 45002.2,
+            "rtDelta": 45006.08
+          },
+          {
+            "perfElapsed": 50002.2,
+            "rtDelta": 50015.78
+          },
+          {
+            "perfElapsed": 55002.1,
+            "rtDelta": 55008.07
+          },
+          {
+            "perfElapsed": 60002.1,
+            "rtDelta": 60011.97
+          },
+          {
+            "perfElapsed": 65002.2,
+            "rtDelta": 65015.87
+          },
+          {
+            "perfElapsed": 70002.1,
+            "rtDelta": 70008.16
+          },
+          {
+            "perfElapsed": 75002.1,
+            "rtDelta": 75017.87
+          },
+          {
+            "perfElapsed": 80002.1,
+            "rtDelta": 80015.96
+          }
+        ],
+        "comboGeomSamples": [],
+        "tapCount": 1034
+      },
+      "takenShots": [],
+      "resultShot": "track-spam75ms-390-result.webp",
+      "errs": []
+    }
+  ],
+  "flows": {
+    "beforeQuit": {
+      "active": "rtPlay",
+      "now": 4227.061224489796
+    },
+    "afterQuit": {
+      "active": "rtMenu",
+      "now": null
+    },
+    "firstScore": 100,
+    "retryStarted": {
+      "active": "rtPlay",
+      "now": 14.689342403626362,
+      "notesLen": 22
+    },
+    "errs": []
+  }
+}

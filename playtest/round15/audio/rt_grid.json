@@ -1,0 +1,32 @@
+{
+  "track": {
+    "totalStarts": 13758,
+    "maxAbsErrMs": 0,
+    "offGridCount": 0
+  },
+  "p1": {
+    "totalStarts": 2352,
+    "maxAbsErrMs": 0,
+    "offGridCount": 0
+  },
+  "p2": {
+    "totalStarts": 3202,
+    "maxAbsErrMs": 0,
+    "offGridCount": 0
+  },
+  "p3": {
+    "totalStarts": 3102,
+    "maxAbsErrMs": 0,
+    "offGridCount": 0
+  },
+  "p4": {
+    "totalStarts": 2722,
+    "maxAbsErrMs": 0,
+    "offGridCount": 0
+  },
+  "p5": {
+    "totalStarts": 3902,
+    "maxAbsErrMs": 0,
+    "offGridCount": 0
+  }
+}
